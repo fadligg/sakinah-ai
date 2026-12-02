@@ -1,0 +1,38 @@
+[
+  {
+    "id": "konselor-uin-sgd",
+    "name": "Layanan Konseling Mahasiswa UIN Sunan Gunung Djati Bandung",
+    "category": "Konselor Kampus / UIN",
+    "description": "Pendampingan konseling akademik dan psikologis bagi mahasiswa di lingkungan UIN SGD Bandung.",
+    "contact": "[Isi nomor/tautan resmi unit konseling kampus setelah verifikasi tim]",
+    "availability": "Jam kerja (Senin–Jumat)",
+    "last_verified": "2026-12-02 (Menunggu verifikasi kontak resmi)"
+  },
+  {
+    "id": "puskesmas-terdekat",
+    "name": "Layanan Kesehatan Jiwa Puskesmas Terdekat",
+    "category": "Puskesmas / Layanan Primer",
+    "description": "Konsultasi awal kesehatan mental dan rujukan ke fasilitas kesehatan lanjutan dengan BPJS atau umum.",
+    "contact": "Kunjungi Puskesmas sesuai domisili atau hubungi 119 untuk informasi fasilitas kesehatan",
+    "availability": "Jam layanan Puskesmas setempat",
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "psikolog-muslim",
+    "name": "Direktori Psikolog Klinis / Psikolog Muslim",
+    "category": "Psikolog Profesional",
+    "description": "Konsultasi psikologis terstruktur bersama psikolog klinis berizin (SIPP) dengan pendekatan ramah nilai Islam.",
+    "contact": "Cari psikolog klinis terverifikasi melalui direktori HIMPSI / Ikatan Psikolog Klinis (IPK) Indonesia",
+    "availability": "Sesuai jadwal praktik masing-masing profesional",
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "hotline-darurat",
+    "name": "Layanan Darurat & Krisis Kesehatan Jiwa",
+    "category": "Hotline Darurat",
+    "description": "Gunakan layanan ini apabila kamu atau orang terdekat berada dalam kondisi darurat atau berisiko menyakiti diri.",
+    "contact": "Emergency 112 / Layanan Kesehatan 119 (ext. 8 bila tersedia) atau segera menuju IGD Rumah Sakit terdekat",
+    "availability": "24 Jam",
+    "last_verified": "2026-12-02 (Pastikan verifikasi berkala)"
+  }
+]

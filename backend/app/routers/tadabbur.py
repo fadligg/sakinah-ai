@@ -1,0 +1,47 @@
+from fastapi import APIRouter, HTTPException
+from app.schemas import (
+    TadabburChatRequest,
+    TadabburChatResponse,
+    TadabburSearchRequest,
+    TadabburSearchResponse,
+    TadabburSyncResponse,
+)
+from app.services.opensource_rag_sync import sync_corpus_from_opensource_apis
+from app.services.rag_service import rag_service
+from app.services.tadabbur_chat_service import generate_tadabbur_chat_reply
+
+router = APIRouter(prefix="/api/v1/tadabbur", tags=["Tadabbur RAG"])
+
+
+@router.post("/chat", response_model=TadabburChatResponse)
+async def chat_tadabbur(payload: TadabburChatRequest) -> TadabburChatResponse:
+    """
+    Endpoint percakapan bergaya ChatGPT dengan dasar RAG Al-Qur'an & Hadis
+    serta safety guardrails sebelum generasi teks.
+    """
+    return await generate_tadabbur_chat_reply(payload.messages, top_k=payload.top_k)
+
+
+@router.post("/search", response_model=TadabburSearchResponse)
+def search_tadabbur(payload: TadabburSearchRequest) -> TadabburSearchResponse:
+    """Mengambil ayat, hadis, atau doa yang relevan dari korpus terkurasi."""
+    results = rag_service.search(payload.query, top_k=payload.top_k)
+    return TadabburSearchResponse(
+        query=payload.query,
+        total_found=len(results),
+        results=results,
+        note="Seluruh rujukan diambil dari korpus terkurasi Sakinah-AI (EQuran.id API v2 & fawazahmed0/hadith-api) beserta metadata sumbernya.",
+    )
+
+
+@router.post("/sync", response_model=TadabburSyncResponse)
+def sync_tadabbur_corpus() -> TadabburSyncResponse:
+    """Menyinkronkan ulang korpus RAG dari API open-source Al-Qur'an dan Hadis."""
+    try:
+        summary = sync_corpus_from_opensource_apis()
+        return TadabburSyncResponse(**summary)
+    except Exception as exc:
+        raise HTTPException(
+            status_code=503,
+            detail=f"Gagal menyinkronkan dari API eksternal; korpus lokal tetap digunakan. ({exc})",
+        ) from exc

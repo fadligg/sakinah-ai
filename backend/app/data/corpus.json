@@ -1,0 +1,391 @@
+[
+  {
+    "id": "qs-al-insyirah-5-6",
+    "type": "quran",
+    "title": "QS. Al-Insyirah: 5–6",
+    "arabic_text": "فَاِنَّ مَعَ الْعُسْرِ يُسْرًاۙ ۝ اِنَّ مَعَ الْعُسْرِ يُسْرًاۗ",
+    "translation_id": "Maka, sesungguhnya beserta kesulitan ada kemudahan. Sesungguhnya beserta kesulitan ada kemudahan.",
+    "emotion_tags": [
+      "cemas",
+      "kewalahan",
+      "lelah",
+      "stres",
+      "beban",
+      "kuliah",
+      "skripsi",
+      "tugas",
+      "sedih"
+    ],
+    "reflection_note": "Kesulitan tidak pernah berdiri sendirian; Allah menyertakan jalan keluar dan kelapangan bersama ujian tersebut.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Insyirah [94]: 5, 6",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/94"
+    }
+  },
+  {
+    "id": "qs-ar-rad-28",
+    "type": "quran",
+    "title": "QS. Ar-Ra'd: 28",
+    "arabic_text": "الَّذِيْنَ اٰمَنُوْا وَتَطْمَىِٕنُّ قُلُوْبُهُمْ بِذِكْرِ اللّٰهِ ۗ اَلَا بِذِكْرِ اللّٰهِ تَطْمَىِٕنُّ الْقُلُوْبُ ۗ",
+    "translation_id": "(Yaitu) orang-orang yang beriman dan hati mereka menjadi tenteram dengan mengingat Allah. Ingatlah, bahwa hanya dengan mengingat Allah hati akan selalu tenteram.",
+    "emotion_tags": [
+      "gelisah",
+      "cemas",
+      "takut",
+      "overthinking",
+      "tenang",
+      "dzikir",
+      "pikiran"
+    ],
+    "reflection_note": "Mengingat Allah (dzikir) menjadi jangkar ketenangan batin ketika pikiran terasa ramai dan tidak menentu.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Ar-Ra'd [13]: 28",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/13"
+    }
+  },
+  {
+    "id": "qs-ad-duha-3",
+    "type": "quran",
+    "title": "QS. Ad-Duha: 3",
+    "arabic_text": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰىۗ",
+    "translation_id": "Tuhanmu (Nabi Muhammad) tidak meninggalkan dan tidak (pula) membencimu.",
+    "emotion_tags": [
+      "sedih",
+      "kesepian",
+      "kecewa",
+      "merasa gagal",
+      "putus asa",
+      "ditinggalkan",
+      "patah hati"
+    ],
+    "reflection_note": "Saat diri merasa sendirian atau tidak berharga, ayat ini meneguhkan bahwa rahmat Allah tidak pernah memutus harapan hamba-Nya.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Ad-Duha [93]: 3",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/93"
+    }
+  },
+  {
+    "id": "qs-al-isra-28",
+    "type": "quran",
+    "title": "QS. Al-Isra: 28 (Prinsip Qaulan Maisura)",
+    "arabic_text": "وَاِمَّا تُعْرِضَنَّ عَنْهُمُ ابْتِغَاۤءَ رَحْمَةٍ مِّنْ رَّبِّكَ تَرْجُوْهَا فَقُلْ لَّهُمْ قَوْلًا مَّيْسُوْرًا",
+    "translation_id": "Jika (tidak mampu membantu sehingga) engkau (terpaksa) berpaling dari mereka untuk memperoleh rahmat dari Tuhanmu yang engkau harapkan, ucapkanlah kepada mereka perkataan yang lemah lembut.",
+    "emotion_tags": [
+      "marah",
+      "tersinggung",
+      "komunikasi",
+      "lembut",
+      "keluarga",
+      "teman",
+      "konflik"
+    ],
+    "reflection_note": "Dasar pendekatan Qaulan Maisura: berbicara dengan lemah lembut dan penuh empati, termasuk kepada diri sendiri saat sedang berproses.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Isra' [17]: 28",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/17"
+    }
+  },
+  {
+    "id": "qs-al-baqarah-286",
+    "type": "quran",
+    "title": "QS. Al-Baqarah: 286",
+    "arabic_text": "لَا يُكَلِّفُ اللّٰهُ نَفْسًا اِلَّا وُسْعَهَا ۗ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ اِنْ نَّسِيْنَآ اَوْ اَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ اِصْرًا كَمَا حَمَلْتَهٗ عَلَى الَّذِيْنَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهٖۚ وَاعْفُ عَنَّاۗ وَاغْفِرْ لَنَاۗ وَارْحَمْنَا ۗ اَنْتَ مَوْلٰىنَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكٰفِرِيْنَ ࣖ",
+    "translation_id": "Allah tidak membebani seseorang, kecuali menurut kesanggupannya. Baginya ada sesuatu (pahala) dari (kebajikan) yang diusahakannya dan terhadapnya ada (pula) sesuatu (siksa) atas (kejahatan) yang diperbuatnya. (Mereka berdoa,) “Wahai Tuhan kami, janganlah Engkau hukum kami jika kami lupa atau kami salah. Wahai Tuhan kami, janganlah Engkau bebani kami dengan beban yang berat sebagaimana Engkau bebankan kepada orang-orang sebelum kami. Wahai Tuhan kami, janganlah Engkau pikulkan kepada kami apa yang tidak sanggup kami memikulnya. Maafkanlah kami, ampunilah kami, dan rahmatilah kami. Engkaulah pelindung kami. Maka, tolonglah kami dalam menghadapi kaum kafir.”",
+    "emotion_tags": [
+      "beban",
+      "berat",
+      "lelah",
+      "kewalahan",
+      "kuliah",
+      "skripsi",
+      "stres",
+      "tidak sanggup"
+    ],
+    "reflection_note": "Pengingat bahwa Allah mengukur beban sesuai kesanggupan hamba-Nya dan selalu membuka pintu doa memohon kelapangan.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Baqarah [2]: 286",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/2"
+    }
+  },
+  {
+    "id": "qs-az-zumar-53",
+    "type": "quran",
+    "title": "QS. Az-Zumar: 53",
+    "arabic_text": "۞ قُلْ يٰعِبَادِيَ الَّذِيْنَ اَسْرَفُوْا عَلٰٓى اَنْفُسِهِمْ لَا تَقْنَطُوْا مِنْ رَّحْمَةِ اللّٰهِ ۗاِنَّ اللّٰهَ يَغْفِرُ الذُّنُوْبَ جَمِيْعًا ۗاِنَّهٗ هُوَ الْغَفُوْرُ الرَّحِيْمُ",
+    "translation_id": "Katakanlah (Nabi Muhammad), “Wahai hamba-hamba-Ku yang melampaui batas (dengan menzalimi) dirinya sendiri, janganlah berputus asa dari rahmat Allah. Sesungguhnya Allah mengampuni dosa semuanya. Sesungguhnya Dialah Yang Maha Pengampun lagi Maha Penyayang.",
+    "emotion_tags": [
+      "putus asa",
+      "menyesal",
+      "bersalah",
+      "dosa",
+      "sedih",
+      "kecewa",
+      "harapan"
+    ],
+    "reflection_note": "Menumbuhkan husnudzon bahwa rahmat Allah jauh lebih luas daripada rasa bersalah dan kekeliruan masa lalu.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Az-Zumar [39]: 53",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/39"
+    }
+  },
+  {
+    "id": "qs-at-talaq-3",
+    "type": "quran",
+    "title": "QS. At-Talaq: 3 (Prinsip Tawakal)",
+    "arabic_text": "وَّيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۗ وَمَنْ يَّتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهٗ ۗاِنَّ اللّٰهَ بَالِغُ اَمْرِهٖۗ قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْرًا",
+    "translation_id": "dan menganugerahkan kepadanya rezeki dari arah yang tidak dia duga. Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya. Sesungguhnya Allahlah yang menuntaskan urusan-Nya. Sungguh, Allah telah membuat ketentuan bagi setiap sesuatu.",
+    "emotion_tags": [
+      "cemas",
+      "khawatir",
+      "masa depan",
+      "tawakal",
+      "rezeki",
+      "karir",
+      "lulus",
+      "overthinking"
+    ],
+    "reflection_note": "Meneguhkan prinsip tawakal: berikhtiar sebaik mungkin lalu mempercayakan kecukupan dan hasil akhirnya kepada Allah.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah At-Talaq [65]: 3",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/65"
+    }
+  },
+  {
+    "id": "qs-al-baqarah-153",
+    "type": "quran",
+    "title": "QS. Al-Baqarah: 153",
+    "arabic_text": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اسْتَعِيْنُوْا بِالصَّبْرِ وَالصَّلٰوةِ ۗ اِنَّ اللّٰهَ مَعَ الصّٰبِرِيْنَ",
+    "translation_id": "Wahai orang-orang yang beriman, mohonlah pertolongan (kepada Allah) dengan sabar dan salat. Sesungguhnya Allah beserta orang-orang yang sabar.",
+    "emotion_tags": [
+      "sabar",
+      "sholat",
+      "ujian",
+      "lelah",
+      "stres",
+      "kuat",
+      "pertolongan"
+    ],
+    "reflection_note": "Sabar dan sholat menjadi ruang jeda spiritual untuk memulihkan ketenangan hati di tengah tekanan hidup.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Baqarah [2]: 153",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/2"
+    }
+  },
+  {
+    "id": "qs-ali-imran-139",
+    "type": "quran",
+    "title": "QS. Ali 'Imran: 139",
+    "arabic_text": "وَلَا تَهِنُوْا وَلَا تَحْزَنُوْا وَاَنْتُمُ الْاَعْلَوْنَ اِنْ كُنْتُمْ مُّؤْمِنِيْنَ",
+    "translation_id": "Janganlah kamu (merasa) lemah dan jangan (pula) bersedih hati, padahal kamu paling tinggi (derajatnya) jika kamu orang-orang mukmin.",
+    "emotion_tags": [
+      "lemah",
+      "sedih",
+      "rendah diri",
+      "insecure",
+      "gagal",
+      "kecewa",
+      "semangat"
+    ],
+    "reflection_note": "Dorongan agar tidak larut dalam rasa rendah diri atau kesedihan berkepanjangan, sambil tetap menjaga harapan dan keimanan.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Ali 'Imran [3]: 139",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/3"
+    }
+  },
+  {
+    "id": "qs-yusuf-87",
+    "type": "quran",
+    "title": "QS. Yusuf: 87",
+    "arabic_text": "يٰبَنِيَّ اذْهَبُوْا فَتَحَسَّسُوْا مِنْ يُّوْسُفَ وَاَخِيْهِ وَلَا تَا۟يْـَٔسُوْا مِنْ رَّوْحِ اللّٰهِ ۗاِنَّهٗ لَا يَا۟يْـَٔسُ مِنْ رَّوْحِ اللّٰهِ اِلَّا الْقَوْمُ الْكٰفِرُوْنَ",
+    "translation_id": "Wahai anak-anakku, pergi dan carilah berita tentang Yusuf beserta saudaranya. Janganlah kamu berputus asa dari rahmat Allah. Sesungguhnya tidak ada yang berputus asa dari rahmat Allah, kecuali kaum yang kafir.”",
+    "emotion_tags": [
+      "putus asa",
+      "harapan",
+      "sedih",
+      "menunggu",
+      "doa",
+      "lelah"
+    ],
+    "reflection_note": "Mengajarkan untuk terus bergerak mencari jalan keluar dengan penuh harap dan tidak berputus asa dari rahmat Allah.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Yusuf [12]: 87",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/12"
+    }
+  },
+  {
+    "id": "qs-ibrahim-7",
+    "type": "quran",
+    "title": "QS. Ibrahim: 7",
+    "arabic_text": "وَاِذْ تَاَذَّنَ رَبُّكُمْ لَىِٕنْ شَكَرْتُمْ لَاَزِيْدَنَّكُمْ وَلَىِٕنْ كَفَرْتُمْ اِنَّ عَذَابِيْ لَشَدِيْدٌ",
+    "translation_id": "(Ingatlah) ketika Tuhanmu memaklumkan, “Sesungguhnya jika kamu bersyukur, niscaya Aku akan menambah (nikmat) kepadamu, tetapi jika kamu mengingkari (nikmat-Ku), sesungguhnya azab-Ku benar-benar sangat keras.”",
+    "emotion_tags": [
+      "syukur",
+      "nikmat",
+      "tenang",
+      "bahagia",
+      "cukup",
+      "membandingkan diri"
+    ],
+    "reflection_note": "Menyadari nikmat-nikmat kecil yang sering terlupa membantu meredakan rasa kurang saat membandingkan diri dengan orang lain.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Ibrahim [14]: 7",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/14"
+    }
+  },
+  {
+    "id": "qs-al-fath-4",
+    "type": "quran",
+    "title": "QS. Al-Fath: 4 (As-Sakinah)",
+    "arabic_text": "هُوَ الَّذِيْٓ اَنْزَلَ السَّكِيْنَةَ فِيْ قُلُوْبِ الْمُؤْمِنِيْنَ لِيَزْدَادُوْٓا اِيْمَانًا مَّعَ اِيْمَانِهِمْ ۗوَلِلّٰهِ جُنُوْدُ السَّمٰوٰتِ وَالْاَرْضِۗ وَكَانَ اللّٰهُ عَلِيْمًا حَكِيْمًاۙ",
+    "translation_id": "Dialah yang telah menurunkan ketenangan ke dalam hati orang-orang mukmin untuk menambah keimanan atas keimanan mereka (yang telah ada). Milik Allahlah bala tentara langit dan bumi dan Allah Maha Mengetahui lagi Maha Bijaksana.",
+    "emotion_tags": [
+      "sakinah",
+      "ketenangan",
+      "cemas",
+      "panik",
+      "gelisah",
+      "hati",
+      "tidur"
+    ],
+    "reflection_note": "Allah-lah sumber ketenangan (as-sakinah) yang diturunkan ke dalam hati ketika situasi terasa menggentarkan.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Fath [48]: 4",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/48"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-2038",
+    "type": "hadith",
+    "title": "HR. Tirmidzi No. 2038 — Anjuran Berobat & Ikhtiar Medis",
+    "arabic_text": "حَدَّثَنَا بِشْرُ بْنُ مُعَاذٍ الْعَقَدِيُّ، قال حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ زِيَادِ بْنِ عِلاَقَةَ، عَنْ أُسَامَةَ بْنِ شَرِيكٍ، قَالَ قَالَتِ الأَعْرَابُ يَا رَسُولَ اللَّهِ أَلاَ نَتَدَاوَى قَالَ ‏\"‏ نَعَمْ يَا عِبَادَ اللَّهِ تَدَاوَوْا فَإِنَّ اللَّهَ لَمْ يَضَعْ دَاءً إِلاَّ وَضَعَ لَهُ شِفَاءً أَوْ قَالَ دَوَاءً إِلاَّ دَاءً وَاحِدًا ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ وَمَا هُوَ قَالَ ‏\"‏ الْهَرَمُ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى وَفِي الْبَابِ عَنِ ابْنِ مَسْعُودٍ وَأَبِي هُرَيْرَةَ وَأَبِي خُزَامَةَ عَنْ أَبِيهِ وَابْنِ عَبَّاسٍ ‏.‏ وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Bisyr bin Mu'adz Al 'Aqadi], telah menceritakan kepada kami [Abu 'Awanah] dari [Ziyad bin Ilaqah] dari [Usamah bin Syarik] ia berkata; Para orang Arab baduwi berkata, \"Wahai Rasulullah, Tidakkah kami ini harus berobat (jika sakit)?\" Beliau menjawab: \"Iya wahai sekalian hamba Allah, Berobatlah sesungguhnya Allah tidak menciptakan suatu penyakit melainkan menciptakan juga obat untuknya kecuali satu penyakit.\" Mereka bertanya, \"Penyakit apakah itu wahai Rasulullah?\" Beliau menjawab: \"Yaitu penyakit tua (pikun).\" Abu Isa berkata; Hadits semakna diriwayatkan dari Ibnu Mas'ud, Abu Hurairah, Abu Khuzaimah dari bapaknya dan Ibnu Abbas. Dan ini merupakan hadits hasan shahih",
+    "emotion_tags": [
+      "sakit",
+      "ikhtiar",
+      "medis",
+      "psikolog",
+      "bantuan",
+      "cemas",
+      "stigma",
+      "terapi"
+    ],
+    "reflection_note": "Menegaskan prinsip Tawazun: mencari pertolongan medis atau psikolog adalah bagian dari ikhtiar yang dianjurkan syariat, berjalan beriringan dengan doa.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 2038",
+      "authenticity": "Hasan Sahih (at-Tirmidzi) / Sahih (Al-Albani & Syakir)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/2038.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-6369",
+    "type": "dua",
+    "title": "HR. Bukhari No. 6369 — Doa Perlindungan dari Gelisah & Sedih",
+    "arabic_text": "حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا سُلَيْمَانُ، قَالَ حَدَّثَنِي عَمْرُو بْنُ أَبِي عَمْرٍو، قَالَ سَمِعْتُ أَنَسًا، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ ‏\"‏‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Khalid bin Makhlad] telah menceritakan kepada kami [Sulaiman] dia berkata; telah menceritakan kepadaku ['Amru bin Abu 'Amru] dia berkata; saya mendengar [Anas bin Malik] dia berkata; Nabi shallallahu 'alaihi wasallam mengucapkan: \"ALLAHUMMA INII A'UUDZUBIKA MINAL HAMMI WAL HAZANI WAL 'AJZI WAL KASALI WALJUBNI WALBUKHLI WADLALA'ID DAINI WAGHALABATIR RIJAALI (Ya Allah, aku berlindung kepada-Mu dari rasa sedih dan duka cita, lemah dan malas, pengecut dan kikir dan terlilit hutang serta dikuasai musuh)",
+    "emotion_tags": [
+      "sedih",
+      "gelisah",
+      "cemas",
+      "doa",
+      "lelah",
+      "lemah",
+      "tidur",
+      "overthinking"
+    ],
+    "reflection_note": "Doa ma'tsur Nabi SAW untuk memohon perlindungan dari al-hamm (kekhawatiran masa depan) dan al-hazan (kesedihan atas masa lalu).",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 6369",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6369.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-5641",
+    "type": "hadith",
+    "title": "HR. Bukhari No. 5641 — Penghapus Dosa di Balik Lelah & Sedih",
+    "arabic_text": "حَدَّثَنِي عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ عَمْرٍو، حَدَّثَنَا زُهَيْرُ بْنُ مُحَمَّدٍ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَلْحَلَةَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، وَعَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلاَ وَصَبٍ وَلاَ هَمٍّ وَلاَ حُزْنٍ وَلاَ أَذًى وَلاَ غَمٍّ حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلاَّ كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ ‏\"‏‏.‏",
+    "translation_id": "Telah menceritakan kepadaku [Abdullah bin Muhammad] telah menceritakan kepada kami [Abdul Malik bin 'Amru] telah menceritakan kepada kami [Zuhair bin Muhammad] dari [Muhammad bin 'Amru bin Halhalah] dari ['Atha` bin Yasar] dari [Abu Sa'id Al Khudri] dan dari [Abu Hurairah] dari Nabi shallallahu 'alaihi wasallam beliau bersabda: \"Tidaklah seorang muslim tertimpa suatu penyakit dan keletihan, kehawatiran dan kesedihan, dan tidak juga gangguan dan kesusahan bahkan duri yang melukainya melainkan Allah akan menghapus kesalahan-kesalahannya",
+    "emotion_tags": [
+      "lelah",
+      "letih",
+      "sedih",
+      "khawatir",
+      "susah",
+      "ujian",
+      "burnout",
+      "stres"
+    ],
+    "reflection_note": "Setiap kelelahan, kekhawatiran, dan kesedihan yang dirasakan tidak pernah sia-sia di sisi Allah; semuanya bernilai penggugur dosa bila disikapi dengan sabar.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 5641",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/5641.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-6116",
+    "type": "hadith",
+    "title": "HR. Bukhari No. 6116 — Wasiat Menahan Amarah",
+    "arabic_text": "حَدَّثَنِي يَحْيَى بْنُ يُوسُفَ، أَخْبَرَنَا أَبُو بَكْرٍ ـ هُوَ ابْنُ عَيَّاشٍ ـ عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَجُلاً، قَالَ لِلنَّبِيِّ صلى الله عليه وسلم أَوْصِنِي‏.‏ قَالَ ‏\"‏ لاَ تَغْضَبْ ‏\"‏‏.‏ فَرَدَّدَ مِرَارًا، قَالَ ‏\"‏ لاَ تَغْضَبْ ‏\"‏‏.‏",
+    "translation_id": "Telah menceritakan kepadaku [Yahya bin Yusuf] telah mengabarkan kepada kami [Abu Bakr yaitu Ibnu Ayyasy] dari [Abu Hashin] dari [Abu Shalih] dari [Abu Hurairah] radliallahu 'anhu bahwa seorang laki-laki berkata kepada Nabi shallallahu 'alaihi wasallam; \"Berilah aku wasiat?\" beliau bersabda: \"Janganlah kamu marah.\" Laki-laki itu mengulangi kata-katanya, beliau tetap bersabda: \"Janganlah kamu marah",
+    "emotion_tags": [
+      "marah",
+      "emosi",
+      "kesal",
+      "kecewa",
+      "konflik",
+      "keluarga",
+      "teman"
+    ],
+    "reflection_note": "Nasihat ringkas namun mendalam untuk memberi jeda sebelum bereaksi ketika amarah atau kekesalan sedang memuncak.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 6116",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6116.json"
+    }
+  }
+]
