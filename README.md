@@ -1,6 +1,6 @@
 # Sakinah-AI: Islamic Mental Wellness Assistant
 
-Prototipe aplikasi web edukasi kesehatan mental dengan nilai Islam dan AI pendamping refleksi (Project Akhir ICT dan Islam — Teknik Informatika UIN Sunan Gunung Djati Bandung).
+Prototipe aplikasi web edukasi kesehatan mental dengan nilai Islam dan AI pendamping refleksi.
 
 ## Struktur Proyek
 - `backend/`: Python FastAPI (Triage & Safety Guardrails, AI Reframing, RAG Tadabbur dari korpus terkurasi, serta API Konten Edukasi & Direktori Bantuan).
