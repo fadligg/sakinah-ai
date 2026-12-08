@@ -2,15 +2,15 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { HeartHandshake, Menu, X } from "lucide-react";
+import { HeartHandshake, Menu, MoonStar, Sparkles, X } from "lucide-react";
 import { useState } from "react";
 
 const NAV_ITEMS = [
   { href: "/", label: "Beranda" },
-  { href: "/edukasi", label: "Edukasi" },
-  { href: "/jurnal", label: "Jurnal Muhasabah" },
+  { href: "/edukasi", label: "Edukasi Jiwa" },
+  { href: "/jurnal", label: "Jurnal Refleksi AI" },
   { href: "/tadabbur", label: "Tadabbur" },
-  { href: "/tracker", label: "Sakinah Tracker" },
+  { href: "/tracker", label: "Dzikir & Tenang" },
 ];
 
 export function Navbar() {
@@ -18,89 +18,124 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-sakinah-sage bg-sakinah-forest text-white shadow-sm">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
-        <Link href="/" className="flex items-center gap-2.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-sakinah-gold/20 text-sakinah-gold font-display text-lg font-bold border border-sakinah-gold/40">
-            S
-          </span>
-          <div>
-            <p className="font-display text-lg font-semibold leading-tight tracking-tight">
-              Sakinah-AI
-            </p>
-            <p className="text-[11px] text-emerald-200/80">
-              Islamic Mental Wellness Assistant
-            </p>
-          </div>
-        </Link>
-
-        <nav className="hidden items-center gap-1 md:flex">
-          {NAV_ITEMS.map((item) => {
-            const active = pathname === item.href;
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`rounded-lg px-3 py-2 text-sm transition ${
-                  active
-                    ? "bg-white/15 font-medium text-white"
-                    : "text-emerald-100/85 hover:bg-white/10 hover:text-white"
-                }`}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-          <Link
-            href="/bantuan"
-            className="ml-2 inline-flex items-center gap-1.5 rounded-lg bg-sakinah-gold px-3.5 py-2 text-sm font-semibold text-sakinah-forestDark transition hover:bg-amber-400"
-          >
-            <HeartHandshake className="h-4 w-4" />
-            Butuh Bantuan?
+    <header className="sticky top-3 z-50 mx-auto w-full max-w-6xl px-4 sm:top-4 sm:px-6">
+      <div className="glass-panel rounded-2xl px-4 py-3 sm:px-5">
+        <div className="flex items-center justify-between gap-4">
+          <Link href="/" className="group flex items-center gap-3">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/70 bg-gradient-to-br from-[#2C6E58]/15 via-white/60 to-[#C5A059]/20 text-[#2C6E58] shadow-sm transition group-hover:scale-105">
+              <MoonStar className="h-5 w-5 text-[#2C6E58]" strokeWidth={1.6} />
+            </span>
+            <div>
+              <p className="font-display text-lg font-semibold leading-tight tracking-tight text-[#1E2D2A]">
+                Sakinah<span className="text-[#2C6E58]">-AI</span>
+              </p>
+              <p className="text-[11px] font-medium text-[#4A5D58]">
+                Pendamping Jiwa &amp; Refleksi Islami
+              </p>
+            </div>
           </Link>
-        </nav>
 
-        <button
-          type="button"
-          onClick={() => setOpen((prev) => !prev)}
-          aria-label="Toggle Menu"
-          className="rounded-lg p-2 text-emerald-100 hover:bg-white/10 md:hidden"
-        >
-          {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
-      </div>
-
-      {open && (
-        <div className="border-t border-white/10 bg-sakinah-forestDark px-4 py-3 md:hidden">
-          <div className="flex flex-col gap-1.5">
+          <nav
+            aria-label="Navigasi utama"
+            className="hidden items-center gap-0.5 lg:flex"
+          >
             {NAV_ITEMS.map((item) => {
               const active = pathname === item.href;
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  onClick={() => setOpen(false)}
-                  className={`rounded-lg px-3 py-2 text-sm ${
+                  className={`whitespace-nowrap rounded-xl px-3 py-2 text-[13px] transition xl:px-3.5 xl:text-sm ${
                     active
-                      ? "bg-white/15 font-medium text-white"
-                      : "text-emerald-100/85 hover:bg-white/10"
+                      ? "border border-white/75 bg-white/65 font-semibold text-[#1E2D2A] shadow-sm"
+                      : "text-[#4A5D58] hover:bg-white/45 hover:text-[#1E2D2A]"
                   }`}
                 >
                   {item.label}
                 </Link>
               );
             })}
+          </nav>
+
+          <div className="hidden items-center gap-2 lg:flex">
             <Link
               href="/bantuan"
-              onClick={() => setOpen(false)}
-              className="mt-1 inline-flex items-center justify-center gap-1.5 rounded-lg bg-sakinah-gold px-3.5 py-2.5 text-sm font-semibold text-sakinah-forestDark"
+              title="Direktori Bantuan Profesional"
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-medium transition ${
+                pathname === "/bantuan"
+                  ? "border-[#C5A059]/60 bg-[#C5A059]/15 text-[#1E2D2A]"
+                  : "border-white/60 bg-white/40 text-[#4A5D58] hover:bg-white/65 hover:text-[#1E2D2A]"
+              }`}
             >
-              <HeartHandshake className="h-4 w-4" />
-              Butuh Bantuan Sekarang?
+              <HeartHandshake className="h-4 w-4 text-[#C5A059]" strokeWidth={1.6} />
+              <span>Bantuan</span>
+            </Link>
+            <Link
+              href="/tadabbur"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#2C6E58] px-4 py-2 text-sm font-semibold text-[#F9F6F0] shadow-emerald-glow transition hover:bg-[#215443]"
+            >
+              <Sparkles className="h-4 w-4 text-[#E8D5B5]" strokeWidth={1.6} />
+              <span>Mulai Refleksi</span>
             </Link>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setOpen((prev) => !prev)}
+            aria-label="Toggle Menu"
+            className="rounded-xl border border-white/60 bg-white/50 p-2 text-[#1E2D2A] transition hover:bg-white/75 lg:hidden"
+          >
+            {open ? (
+              <X className="h-5 w-5" strokeWidth={1.6} />
+            ) : (
+              <Menu className="h-5 w-5" strokeWidth={1.6} />
+            )}
+          </button>
         </div>
-      )}
+
+        {open && (
+          <div className="mt-3 border-t border-white/60 pt-3 lg:hidden">
+            <div className="flex flex-col gap-1.5">
+              {NAV_ITEMS.map((item) => {
+                const active = pathname === item.href;
+                return (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setOpen(false)}
+                    className={`rounded-xl px-3.5 py-2.5 text-sm transition ${
+                      active
+                        ? "border border-white/70 bg-white/65 font-semibold text-[#1E2D2A]"
+                        : "text-[#4A5D58] hover:bg-white/45 hover:text-[#1E2D2A]"
+                    }`}
+                  >
+                    {item.label}
+                  </Link>
+                );
+              })}
+              <Link
+                href="/bantuan"
+                onClick={() => setOpen(false)}
+                className="inline-flex items-center gap-2 rounded-xl px-3.5 py-2.5 text-sm text-[#4A5D58] hover:bg-white/45 hover:text-[#1E2D2A]"
+              >
+                <HeartHandshake
+                  className="h-4 w-4 text-[#C5A059]"
+                  strokeWidth={1.6}
+                />
+                <span>Direktori Bantuan Profesional</span>
+              </Link>
+              <Link
+                href="/tadabbur"
+                onClick={() => setOpen(false)}
+                className="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-[#2C6E58] px-4 py-2.5 text-sm font-semibold text-[#F9F6F0] shadow-emerald-glow"
+              >
+                <Sparkles className="h-4 w-4 text-[#E8D5B5]" strokeWidth={1.6} />
+                <span>Mulai Refleksi AI</span>
+              </Link>
+            </div>
+          </div>
+        )}
+      </div>
     </header>
   );
 }

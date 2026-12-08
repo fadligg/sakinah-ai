@@ -16,16 +16,19 @@ export default function BantuanPage() {
   }, []);
 
   return (
-    <div className="space-y-8">
-      <div className="space-y-2">
-        <div className="inline-flex items-center gap-2 rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-900">
-          <HeartHandshake className="h-3.5 w-3.5" />
-          Direktori Bantuan Profesional & Darurat
+    <div className="space-y-8 pb-6">
+      <div className="glass-panel rounded-3xl p-6 sm:p-8 space-y-3">
+        <div className="inline-flex items-center gap-2 rounded-full border border-[#C5A059]/45 bg-[#E8D5B5]/35 px-3.5 py-1 text-xs font-semibold text-[#1E2D2A]">
+          <HeartHandshake
+            className="h-3.5 w-3.5 text-[#C5A059]"
+            strokeWidth={1.6}
+          />
+          <span>Direktori Bantuan Profesional &amp; Darurat</span>
         </div>
-        <h1 className="font-display text-3xl font-bold text-sakinah-ink">
-          Dukungan Manusia & Layanan Terverifikasi
+        <h1 className="font-display text-3xl font-semibold text-[#1E2D2A] sm:text-4xl">
+          Dukungan Manusia &amp; Layanan Terverifikasi
         </h1>
-        <p className="max-w-2xl text-sm text-sakinah-muted">
+        <p className="max-w-2xl text-sm leading-relaxed text-[#4A5D58]">
           Sesuai prinsip <em>Tawazun</em>, mencari pertolongan konselor,
           psikolog, atau tenaga kesehatan adalah bentuk ikhtiar yang bijak dan
           aman.
@@ -36,31 +39,37 @@ export default function BantuanPage() {
         {resources.map((item) => (
           <div
             key={item.id}
-            className="flex flex-col justify-between rounded-2xl border border-sakinah-sage bg-white p-6 shadow-sm"
+            className="glass-card-interactive flex flex-col justify-between rounded-3xl p-6 sm:p-7"
           >
             <div>
-              <span className="rounded-md bg-sakinah-forest/10 px-2.5 py-1 text-xs font-semibold text-sakinah-forest">
+              <span className="inline-block rounded-full border border-[#C5A059]/40 bg-[#C5A059]/12 px-3 py-1 text-xs font-semibold text-[#1E2D2A]">
                 {item.category}
               </span>
-              <h2 className="mt-3 font-display text-xl font-semibold text-sakinah-ink">
+              <h2 className="mt-4 font-display text-xl font-semibold text-[#1E2D2A]">
                 {item.name}
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-sakinah-muted">
+              <p className="mt-2 text-sm leading-relaxed text-[#4A5D58]">
                 {item.description}
               </p>
             </div>
 
-            <div className="mt-5 space-y-2 border-t border-sakinah-sage/70 pt-4 text-xs">
-              <p className="flex items-start gap-2 text-sakinah-ink font-medium">
-                <PhoneCall className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sakinah-forest" />
+            <div className="mt-5 space-y-2 border-t border-white/60 pt-4 text-xs">
+              <p className="flex items-start gap-2 font-medium text-[#1E2D2A]">
+                <PhoneCall
+                  className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#2C6E58]"
+                  strokeWidth={1.6}
+                />
                 <span>{item.contact}</span>
               </p>
-              <p className="text-sakinah-muted">
+              <p className="text-[#4A5D58]">
                 Jam layanan: {item.availability}
               </p>
-              <p className="flex items-center gap-1.5 text-[11px] text-sakinah-muted">
-                <CalendarCheck className="h-3.5 w-3.5" />
-                Terakhir diperiksa: {item.last_verified}
+              <p className="flex items-center gap-1.5 text-[11px] text-[#4A5D58]">
+                <CalendarCheck
+                  className="h-3.5 w-3.5 text-[#C5A059]"
+                  strokeWidth={1.6}
+                />
+                <span>Terakhir diperiksa: {item.last_verified}</span>
               </p>
             </div>
           </div>
