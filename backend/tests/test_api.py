@@ -492,3 +492,25 @@ def test_journal_handles_llm_is_off_topic_flag(monkeypatch) -> None:
     data = resp.json()
     assert data["is_off_topic"] is True
     assert data["analysis_card"] is None
+
+
+def test_postgres_sql_adaptation_and_production_guards(monkeypatch) -> None:
+    from app.database import adapt_sql, is_postgres_configured
+    from app.services.auth_service import _get_signing_secret
+
+    assert adapt_sql("SELECT * FROM users WHERE email = ?", True) == "SELECT * FROM users WHERE email = %s"
+    assert adapt_sql("SELECT * FROM users WHERE email = ?", False) == "SELECT * FROM users WHERE email = ?"
+
+    monkeypatch.setattr(settings, "database_url", "postgresql://postgres:pw@host:6543/postgres")
+    assert is_postgres_configured() is True
+    monkeypatch.setattr(settings, "database_url", "")
+    assert is_postgres_configured() is False
+
+    # Production blocks /tadabbur/sync and requires AUTH_SECRET_KEY
+    monkeypatch.setattr(settings, "app_env", "production")
+    sync_resp = client.post("/api/v1/tadabbur/sync")
+    assert sync_resp.status_code == 403
+
+    monkeypatch.setattr(settings, "auth_secret_key", "")
+    with pytest.raises(RuntimeError):
+        _get_signing_secret()

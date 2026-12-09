@@ -1,4 +1,5 @@
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, status
+from app.config import settings
 from app.schemas import (
     TadabburChatRequest,
     TadabburChatResponse,
@@ -46,6 +47,11 @@ def search_tadabbur(payload: TadabburSearchRequest) -> TadabburSearchResponse:
 @router.post("/sync", response_model=TadabburSyncResponse)
 def sync_tadabbur_corpus() -> TadabburSyncResponse:
     """Menyinkronkan ulang korpus RAG dari API open-source Al-Qur'an dan Hadis."""
+    if settings.app_env == "production":
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Endpoint sync korpus hanya tersedia pada mode development lokal.",
+        )
     try:
         summary = sync_corpus_from_opensource_apis()
         return TadabburSyncResponse(**summary)

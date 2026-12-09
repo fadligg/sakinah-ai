@@ -3,14 +3,14 @@ import hashlib
 import hmac
 import json
 import secrets
-import sqlite3
 import time
 from collections import defaultdict, deque
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Any
 from fastapi import HTTPException, Request, status
 from app.config import settings
-from app.database import get_connection
+from app.database import DbIntegrityError, get_connection
 from app.schemas import UserPublic
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -23,6 +23,10 @@ def _get_signing_secret() -> bytes:
     global _CACHED_SECRET
     if settings.auth_secret_key.strip():
         return settings.auth_secret_key.strip().encode("utf-8")
+    if settings.app_env == "production":
+        raise RuntimeError(
+            "AUTH_SECRET_KEY wajib diisi pada environment production."
+        )
     if _CACHED_SECRET is not None:
         return _CACHED_SECRET
 
@@ -152,7 +156,7 @@ class SlidingWindowRateLimiter:
 auth_rate_limiter = SlidingWindowRateLimiter()
 
 
-def _row_to_user(row: sqlite3.Row) -> UserPublic:
+def _row_to_user(row: Any) -> UserPublic:
     return UserPublic(
         id=row["id"],
         display_name=row["display_name"],
@@ -181,7 +185,7 @@ def create_user(
                 (user_id, display_name, email.lower(), pw_hash, preferred_focus, created_at),
             )
             conn.commit()
-    except sqlite3.IntegrityError as exc:
+    except DbIntegrityError as exc:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
             detail="Email sudah terdaftar. Silakan masuk atau gunakan email lain.",

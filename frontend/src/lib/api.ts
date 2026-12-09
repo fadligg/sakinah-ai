@@ -15,14 +15,27 @@ import {
   UserProfile,
 } from "./types";
 
-const CONFIGURED_API_BASE =
-  process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") || "http://localhost:8000";
+const RAW_API_URL = process.env.NEXT_PUBLIC_API_URL?.trim().replace(/\/$/, "");
 
 function getApiBase(): string {
-  if (typeof window !== "undefined" && window.location.hostname === "127.0.0.1") {
-    return CONFIGURED_API_BASE.replace("://localhost", "://127.0.0.1");
+  // Di production Vercel tanpa NEXT_PUBLIC_API_URL (atau bernilai "same-origin"),
+  // gunakan path relatif "" agar melewati Next.js rewrite /api/v1/* (1 domain, cookie HttpOnly aman).
+  if (RAW_API_URL === "same-origin") {
+    return "";
   }
-  return CONFIGURED_API_BASE;
+  if (RAW_API_URL) {
+    if (typeof window !== "undefined" && window.location.hostname === "127.0.0.1") {
+      return RAW_API_URL.replace("://localhost", "://127.0.0.1");
+    }
+    return RAW_API_URL;
+  }
+  if (process.env.NODE_ENV === "production") {
+    return "";
+  }
+  if (typeof window !== "undefined" && window.location.hostname === "127.0.0.1") {
+    return "http://127.0.0.1:8000";
+  }
+  return "http://localhost:8000";
 }
 
 async function extractErrorMessage(res: Response, fallback: string): Promise<string> {

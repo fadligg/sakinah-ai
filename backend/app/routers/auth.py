@@ -20,6 +20,10 @@ from app.services.auth_service import (
 router = APIRouter(prefix="/api/v1/auth", tags=["Authentication & Privacy"])
 
 
+def _cookie_secure() -> bool:
+    return settings.app_env == "production" or settings.session_cookie_samesite == "none"
+
+
 def _set_session_cookie(response: Response, user_id: str) -> None:
     token = create_session_token(user_id)
     response.set_cookie(
@@ -27,8 +31,8 @@ def _set_session_cookie(response: Response, user_id: str) -> None:
         value=token,
         max_age=settings.session_expire_hours * 3600,
         httponly=True,
-        samesite="lax",
-        secure=settings.app_env == "production",
+        samesite=settings.session_cookie_samesite,
+        secure=_cookie_secure(),
         path="/",
     )
 
@@ -37,8 +41,8 @@ def _clear_session_cookie(response: Response) -> None:
     response.delete_cookie(
         key=settings.session_cookie_name,
         httponly=True,
-        samesite="lax",
-        secure=settings.app_env == "production",
+        samesite=settings.session_cookie_samesite,
+        secure=_cookie_secure(),
         path="/",
     )
 

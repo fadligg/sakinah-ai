@@ -1,9 +1,20 @@
 import sqlite3
 from pathlib import Path
+from typing import Any, Sequence
 from app.config import settings
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
 DEFAULT_DB_PATH = DATA_DIR / "sakinah_users.db"
+_PG_INITIALIZED = False
+
+
+class DbIntegrityError(Exception):
+    """Error integritas unik/foreign-key yang seragam untuk SQLite maupun PostgreSQL."""
+
+
+def is_postgres_configured() -> bool:
+    url = settings.database_url.strip().lower()
+    return url.startswith("postgres://") or url.startswith("postgresql://")
 
 
 def get_db_path() -> Path:
@@ -12,20 +23,76 @@ def get_db_path() -> Path:
     return DEFAULT_DB_PATH
 
 
-def get_connection() -> sqlite3.Connection:
-    db_path = get_db_path()
-    db_path.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(db_path, timeout=10.0)
-    conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA foreign_keys = ON;")
-    return conn
+def adapt_sql(sql: str, postgres: bool) -> str:
+    """Mengubah placeholder '?' (SQLite) menjadi '%s' saat memakai PostgreSQL."""
+    return sql.replace("?", "%s") if postgres else sql
+
+
+class DatabaseSession:
+    """Wrapper sinkron seragam untuk SQLite lokal dan PostgreSQL (Supabase)."""
+
+    def __init__(self) -> None:
+        self.postgres = is_postgres_configured()
+        self._conn: Any = None
+        self._integrity_exc: type[Exception] = sqlite3.IntegrityError
+
+    def __enter__(self) -> "DatabaseSession":
+        if self.postgres:
+            import psycopg
+            from psycopg.rows import dict_row
+
+            self._integrity_exc = psycopg.IntegrityError
+            # prepare_threshold=None wajib untuk Supabase Transaction Pooler (port 6543 / PgBouncer)
+            self._conn = psycopg.connect(
+                settings.database_url.strip(),
+                row_factory=dict_row,
+                connect_timeout=10,
+                prepare_threshold=None,
+            )
+        else:
+            db_path = get_db_path()
+            db_path.parent.mkdir(parents=True, exist_ok=True)
+            conn = sqlite3.connect(db_path, timeout=10.0)
+            conn.row_factory = sqlite3.Row
+            conn.execute("PRAGMA foreign_keys = ON;")
+            self._conn = conn
+        return self
+
+    def __exit__(self, exc_type, exc_val, exc_tb) -> None:
+        if self._conn is not None:
+            if exc_type is not None:
+                try:
+                    self._conn.rollback()
+                except Exception:
+                    pass
+            self._conn.close()
+            self._conn = None
+
+    def execute(self, sql: str, params: Sequence[Any] = ()) -> Any:
+        adapted = adapt_sql(sql, self.postgres)
+        try:
+            return self._conn.execute(adapted, tuple(params))
+        except self._integrity_exc as exc:
+            raise DbIntegrityError(str(exc)) from exc
+
+    def commit(self) -> None:
+        self._conn.commit()
+
+
+def get_connection() -> DatabaseSession:
+    return DatabaseSession()
 
 
 def init_db() -> None:
-    """Inisialisasi tabel users dan journal_entries secara aman (idempoten)."""
-    with get_connection() as conn:
-        conn.execute("PRAGMA journal_mode = WAL;")
-        conn.execute(
+    """Inisialisasi tabel users dan journal_entries secara idempoten."""
+    global _PG_INITIALIZED
+    if is_postgres_configured() and _PG_INITIALIZED:
+        return
+
+    with get_connection() as db:
+        if not db.postgres:
+            db.execute("PRAGMA journal_mode = WAL;")
+        db.execute(
             """
             CREATE TABLE IF NOT EXISTS users (
                 id TEXT PRIMARY KEY,
@@ -37,7 +104,7 @@ def init_db() -> None:
             );
             """
         )
-        conn.execute(
+        db.execute(
             """
             CREATE TABLE IF NOT EXISTS journal_entries (
                 id TEXT PRIMARY KEY,
@@ -52,10 +119,13 @@ def init_db() -> None:
             );
             """
         )
-        conn.execute(
+        db.execute(
             """
             CREATE INDEX IF NOT EXISTS idx_journal_user_created
             ON journal_entries (user_id, created_at DESC);
             """
         )
-        conn.commit()
+        db.commit()
+
+    if is_postgres_configured():
+        _PG_INITIALIZED = True
