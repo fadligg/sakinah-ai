@@ -25,15 +25,15 @@ if __name__ == "__main__":
             print(f"  - {source}")
 
         print("\n📊 Expected breakdown:")
-        print("  - Ayat Al-Qur'an: 35")
-        print("  - Hadis: 10")
+        print("  - Ayat Al-Qur'an: 50")
+        print("  - Hadis: 20")
         print("  - Doa: 15")
-        print(f"  - Total: {result['total_items']} (expected: 60)")
+        print(f"  - Total: {result['total_items']} (expected: 85)")
 
-        if result['total_items'] == 60:
+        if result['total_items'] == 85:
             print("\n✅ Count matches expected!")
         else:
-            print(f"\n⚠️  Count mismatch: got {result['total_items']}, expected 60")
+            print(f"\n⚠️  Count mismatch: got {result['total_items']}, expected 85")
 
     except Exception as e:
         print(f"\n❌ Error during sync: {e}")

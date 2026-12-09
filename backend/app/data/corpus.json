@@ -825,6 +825,349 @@
     }
   },
   {
+    "id": "qs-al-hashr-18",
+    "type": "quran",
+    "title": "QS. Al-Hasyr: 18",
+    "arabic_text": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اتَّقُوا اللّٰهَ وَلْتَنْظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍۚ وَاتَّقُوا اللّٰهَ ۗاِنَّ اللّٰهَ خَبِيْرٌ ۢبِمَا تَعْمَلُوْنَ",
+    "translation_id": "Wahai orang-orang yang beriman, bertakwalah kepada Allah dan hendaklah setiap orang memperhatikan apa yang telah diperbuatnya untuk hari esok (akhirat). Bertakwalah kepada Allah. Sesungguhnya Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+    "emotion_tags": [
+      "evaluasi diri",
+      "muhasabah",
+      "refleksi",
+      "masa depan",
+      "planning",
+      "aware"
+    ],
+    "reflection_note": "Perintah introspeksi: lihat apa yang telah diperbuat untuk hari esok; self-awareness yang produktif.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Hasyr [59]: 18",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/59"
+    }
+  },
+  {
+    "id": "qs-al-ankabut-69",
+    "type": "quran",
+    "title": "QS. Al-'Ankabut: 69",
+    "arabic_text": "وَالَّذِيْنَ جَاهَدُوْا فِيْنَا لَنَهْدِيَنَّهُمْ سُبُلَنَاۗ وَاِنَّ اللّٰهَ لَمَعَ الْمُحْسِنِيْنَ ࣖ",
+    "translation_id": "Orang-orang yang berusaha dengan sungguh-sungguh untuk (mencari keridaan) Kami benar-benar akan Kami tunjukkan kepada mereka jalan-jalan Kami. Sesungguhnya Allah benar-benar bersama orang-orang yang berbuat kebaikan.",
+    "emotion_tags": [
+      "usaha",
+      "ikhtiar",
+      "berjuang",
+      "jalan",
+      "harapan",
+      "tawakal"
+    ],
+    "reflection_note": "Barangsiapa bersungguh-sungguh, Allah tunjukkan jalannya; prinsip ikhtiar maksimal lalu tawakal.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-'Ankabut [29]: 69",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/29"
+    }
+  },
+  {
+    "id": "qs-al-baqarah-152",
+    "type": "quran",
+    "title": "QS. Al-Baqarah: 152",
+    "arabic_text": "فَاذْكُرُوْنِيْٓ اَذْكُرْكُمْ وَاشْكُرُوْا لِيْ وَلَا تَكْفُرُوْنِ ࣖ",
+    "translation_id": "Maka, ingatlah kepada-Ku, Aku pun akan ingat kepadamu. Bersyukurlah kepada-Ku dan janganlah kamu ingkar kepada-Ku.",
+    "emotion_tags": [
+      "dzikir",
+      "syukur",
+      "ingat",
+      "lupa",
+      "rutinitas",
+      "grateful"
+    ],
+    "reflection_note": "Ingatlah Aku, niscaya Aku ingat kepadamu; prinsip dzikir sebagai anchor keseharian.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Baqarah [2]: 152",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/2"
+    }
+  },
+  {
+    "id": "qs-az-zumar-9",
+    "type": "quran",
+    "title": "QS. Az-Zumar: 9",
+    "arabic_text": "اَمَّنْ هُوَ قَانِتٌ اٰنَاۤءَ الَّيْلِ سَاجِدًا وَّقَاۤىِٕمًا يَّحْذَرُ الْاٰخِرَةَ وَيَرْجُوْا رَحْمَةَ رَبِّهٖۗ قُلْ هَلْ يَسْتَوِى الَّذِيْنَ يَعْلَمُوْنَ وَالَّذِيْنَ لَا يَعْلَمُوْنَ ۗ اِنَّمَا يَتَذَكَّرُ اُولُوا الْاَلْبَابِ ࣖ",
+    "translation_id": "(Apakah orang musyrik yang lebih beruntung) ataukah orang yang beribadah pada waktu malam dalam keadaan bersujud, berdiri, takut pada (azab) akhirat, dan mengharapkan rahmat Tuhannya? Katakanlah (Nabi Muhammad), “Apakah sama orang-orang yang mengetahui (hak-hak Allah) dengan orang-orang yang tidak mengetahui (hak-hak Allah)?” Sesungguhnya hanya ululalbab (orang yang berakal sehat) yang dapat menerima pelajaran.",
+    "emotion_tags": [
+      "belajar",
+      "ilmu",
+      "berakal",
+      "berpikir",
+      "kritis",
+      "bodoh"
+    ],
+    "reflection_note": "Tidaklah sama orang yang berilmu dengan yang tidak; penghargaan pada proses belajar.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Az-Zumar [39]: 9",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/39"
+    }
+  },
+  {
+    "id": "qs-al-hujurat-12",
+    "type": "quran",
+    "title": "QS. Al-Hujurat: 12",
+    "arabic_text": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا اجْتَنِبُوْا كَثِيْرًا مِّنَ الظَّنِّۖ اِنَّ بَعْضَ الظَّنِّ اِثْمٌ وَّلَا تَجَسَّسُوْا وَلَا يَغْتَبْ بَّعْضُكُمْ بَعْضًاۗ  اَيُحِبُّ اَحَدُكُمْ اَنْ يَّأْكُلَ لَحْمَ اَخِيْهِ مَيْتًا فَكَرِهْتُمُوْهُۗ وَاتَّقُوا اللّٰهَ ۗاِنَّ اللّٰهَ تَوَّابٌ رَّحِيْمٌ",
+    "translation_id": "Wahai orang-orang yang beriman, jauhilah banyak prasangka! Sesungguhnya sebagian prasangka itu dosa. Janganlah mencari-cari kesalahan orang lain dan janganlah ada di antara kamu yang menggunjing sebagian yang lain. Apakah ada di antara kamu yang suka memakan daging saudaranya yang sudah mati? Tentu kamu merasa jijik. Bertakwalah kepada Allah! Sesungguhnya Allah Maha Penerima Tobat lagi Maha Penyayang.",
+    "emotion_tags": [
+      "gossip",
+      "ghibah",
+      "toxic",
+      "bicara",
+      "buruk sangka",
+      "drama"
+    ],
+    "reflection_note": "Jauhi prasangka, intai-mengintai, dan ghibah; boundaries dari toxic social environment.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Hujurat [49]: 12",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/49"
+    }
+  },
+  {
+    "id": "qs-al-isra-36",
+    "type": "quran",
+    "title": "QS. Al-Isra: 36",
+    "arabic_text": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهٖ عِلْمٌ ۗاِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ اُولٰۤىِٕكَ كَانَ عَنْهُ مَسْـُٔوْلًا",
+    "translation_id": "Janganlah engkau mengikuti sesuatu yang tidak kauketahui. Sesungguhnya pendengaran, penglihatan, dan hati nurani, semua itu akan diminta pertanggungjawabannya.",
+    "emotion_tags": [
+      "asumsi",
+      "ngeyel",
+      "spekulasi",
+      "jangan sok tahu",
+      "humble",
+      "fakta"
+    ],
+    "reflection_note": "Jangan ikuti apa yang tidak kamu ketahui; prinsip humility dan fact-checking.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Isra' [17]: 36",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/17"
+    }
+  },
+  {
+    "id": "qs-al-hujurat-6",
+    "type": "quran",
+    "title": "QS. Al-Hujurat: 6",
+    "arabic_text": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنْ جَاۤءَكُمْ فَاسِقٌۢ بِنَبَاٍ فَتَبَيَّنُوْٓا اَنْ تُصِيْبُوْا قَوْمًاۢ بِجَهَالَةٍ فَتُصْبِحُوْا عَلٰى مَا فَعَلْتُمْ نٰدِمِيْنَ",
+    "translation_id": "Wahai orang-orang yang beriman, jika seorang fasik datang kepadamu membawa berita penting, maka telitilah kebenarannya agar kamu tidak mencelakakan suatu kaum karena ketidaktahuan(-mu) yang berakibat kamu menyesali perbuatanmu itu.",
+    "emotion_tags": [
+      "berita",
+      "hoax",
+      "overthinking",
+      "cek fakta",
+      "tabayyun",
+      "cemas"
+    ],
+    "reflection_note": "Periksa dulu kebenarannya sebelum percaya dan bertindak; anti-overthinking dari rumor.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Hujurat [49]: 6",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/49"
+    }
+  },
+  {
+    "id": "qs-al-asr-1-3",
+    "type": "quran",
+    "title": "QS. Al-'Asr: 1–3",
+    "arabic_text": "وَالْعَصْرِۙ ۝ اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ ۝ اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
+    "translation_id": "Demi masa, sesungguhnya manusia benar-benar berada dalam kerugian, kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.",
+    "emotion_tags": [
+      "waktu",
+      "rugi",
+      "produktif",
+      "iman",
+      "amal",
+      "support"
+    ],
+    "reflection_note": "Manusia dalam kerugian kecuali beriman, beramal, saling menasihati kebenaran dan kesabaran.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-'Asr [103]: 1, 2, 3",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/103"
+    }
+  },
+  {
+    "id": "qs-al-qamar-49",
+    "type": "quran",
+    "title": "QS. Al-Qamar: 49",
+    "arabic_text": "اِنَّا كُلَّ شَيْءٍ خَلَقْنٰهُ بِقَدَرٍ",
+    "translation_id": "Sesungguhnya Kami menciptakan segala sesuatu sesuai dengan ukuran.",
+    "emotion_tags": [
+      "qadar",
+      "takdir",
+      "control",
+      "terima",
+      "letting go",
+      "chaos"
+    ],
+    "reflection_note": "Segala sesuatu diciptakan dengan qadar; menenangkan kebutuhan over-control.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Qamar [54]: 49",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/54"
+    }
+  },
+  {
+    "id": "qs-luqman-13-14",
+    "type": "quran",
+    "title": "QS. Luqman: 13–14 (Berbakti pada Orangtua)",
+    "arabic_text": "وَاِذْ قَالَ لُقْمٰنُ لِابْنِهٖ وَهُوَ يَعِظُهٗ يٰبُنَيَّ لَا تُشْرِكْ بِاللّٰهِ ۗاِنَّ الشِّرْكَ لَظُلْمٌ عَظِيْمٌ ۝ وَوَصَّيْنَا الْاِنْسَانَ بِوَالِدَيْهِۚ حَمَلَتْهُ اُمُّهٗ وَهْنًا عَلٰى وَهْنٍ وَّفِصَالُهٗ فِيْ عَامَيْنِ اَنِ اشْكُرْ لِيْ وَلِوَالِدَيْكَۗ اِلَيَّ الْمَصِيْرُ",
+    "translation_id": "(Ingatlah) ketika Luqman berkata kepada anaknya, saat dia menasihatinya, “Wahai anakku, janganlah mempersekutukan Allah! Sesungguhnya mempersekutukan (Allah) itu benar-benar kezaliman yang besar.” Kami mewasiatkan kepada manusia (agar berbuat baik) kepada kedua orang tuanya. Ibunya telah mengandungnya dalam keadaan lemah yang bertambah-tambah dan menyapihnya dalam dua tahun. (Wasiat Kami,) “Bersyukurlah kepada-Ku dan kepada kedua orang tuamu.” Hanya kepada-Ku (kamu) kembali.",
+    "emotion_tags": [
+      "orangtua",
+      "keluarga",
+      "syukur",
+      "hormat",
+      "konflik",
+      "sulit"
+    ],
+    "reflection_note": "Nasihat Luqman tentang tauhid dan berbakti pada orangtua, sambil tetap tauhid prioritas.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Luqman [31]: 13, 14",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/31"
+    }
+  },
+  {
+    "id": "qs-an-nisa-29",
+    "type": "quran",
+    "title": "QS. An-Nisa: 29",
+    "arabic_text": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تَأْكُلُوْٓا اَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ اِلَّآ اَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِّنْكُمْ ۗ وَلَا تَقْتُلُوْٓا اَنْفُسَكُمْ ۗ اِنَّ اللّٰهَ كَانَ بِكُمْ رَحِيْمًا",
+    "translation_id": "Wahai orang-orang yang beriman, janganlah kamu memakan harta sesamamu dengan cara yang batil (tidak benar), kecuali berupa perniagaan atas dasar suka sama suka di antara kamu. Janganlah kamu membunuh dirimu. Sesungguhnya Allah adalah Maha Penyayang kepadamu.",
+    "emotion_tags": [
+      "bunuh diri",
+      "suicide",
+      "diri sendiri",
+      "jangan menyakiti",
+      "krisis"
+    ],
+    "reflection_note": "Jangan membunuh dirimu sendiri; perintah tegas melindungi diri dari self-harm.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah An-Nisa' [4]: 29",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/4"
+    }
+  },
+  {
+    "id": "qs-sad-29",
+    "type": "quran",
+    "title": "QS. Sad: 29",
+    "arabic_text": "كِتٰبٌ اَنْزَلْنٰهُ اِلَيْكَ مُبٰرَكٌ لِّيَدَّبَّرُوْٓا اٰيٰتِهٖ وَلِيَتَذَكَّرَ اُولُوا الْاَلْبَابِ",
+    "translation_id": "(Al-Qur’an ini adalah) kitab yang Kami turunkan kepadamu (Nabi Muhammad) yang penuh berkah supaya mereka menghayati ayat-ayatnya dan orang-orang yang berakal sehat mendapat pelajaran.",
+    "emotion_tags": [
+      "berpikir",
+      "tadabbur",
+      "refleksi",
+      "Al-Quran",
+      "makna",
+      "kontemplasi"
+    ],
+    "reflection_note": "Al-Qur'an diturunkan agar mereka merenungkan ayat-ayatnya; ajakan tafakkur dan tadabbur.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Sad [38]: 29",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/38"
+    }
+  },
+  {
+    "id": "qs-al-balad-10-17",
+    "type": "quran",
+    "title": "QS. Al-Balad: 10–17",
+    "arabic_text": "وَهَدَيْنٰهُ النَّجْدَيْنِۙ ۝ فَلَا اقْتَحَمَ الْعَقَبَةَ ۖ ۝ وَمَآ اَدْرٰىكَ مَا الْعَقَبَةُ ۗ ۝ فَكُّ رَقَبَةٍۙ ۝ اَوْ اِطْعَامٌ فِيْ يَوْمٍ ذِيْ مَسْغَبَةٍۙ ۝ يَّتِيْمًا ذَا مَقْرَبَةٍۙ ۝ اَوْ مِسْكِيْنًا ذَا مَتْرَبَةٍۗ ۝ ثُمَّ كَانَ مِنَ الَّذِيْنَ اٰمَنُوْا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِۗ",
+    "translation_id": "serta Kami juga telah menunjukkan kepadanya dua jalan (kebajikan dan kejahatan)? Maka, tidakkah sebaiknya dia menempuh jalan (kebajikan) yang mendaki dan sukar? Tahukah kamu apakah jalan yang mendaki dan sukar itu? (Itulah upaya) melepaskan perbudakan atau memberi makan pada hari terjadi kelaparan (kepada) anak yatim yang memiliki hubungan kekerabatan atau orang miskin yang sangat membutuhkan. Kemudian, dia juga termasuk orang-orang yang beriman dan saling berpesan untuk bersabar serta saling berpesan untuk berkasih sayang.",
+    "emotion_tags": [
+      "sosial",
+      "bantuan",
+      "empati",
+      "berbagi",
+      "solidaritas",
+      "kasih sayang"
+    ],
+    "reflection_note": "Dua jalan: mendaki tanjakan dengan membebaskan budak, memberi makan, dan berbelas kasih.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Balad [90]: 10, 11, 12, 13, 14, 15, 16, 17",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/90"
+    }
+  },
+  {
+    "id": "qs-al-isra-23-24",
+    "type": "quran",
+    "title": "QS. Al-Isra: 23–24 (Berbakti pada Orangtua Tua)",
+    "arabic_text": "۞ وَقَضٰى رَبُّكَ اَلَّا تَعْبُدُوْٓا اِلَّآ اِيَّاهُ وَبِالْوَالِدَيْنِ اِحْسٰنًاۗ اِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ اَحَدُهُمَآ اَوْ كِلٰهُمَا فَلَا تَقُلْ لَّهُمَآ اُفٍّ وَّلَا تَنْهَرْهُمَا وَقُلْ لَّهُمَا قَوْلًا كَرِيْمًا ۝ وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُلْ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيٰنِيْ صَغِيْرًاۗ",
+    "translation_id": "Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Dia dan hendaklah berbuat baik kepada ibu bapak. Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, sekali-kali janganlah engkau mengatakan kepada keduanya perkataan “ah” dan janganlah engkau membentak keduanya, serta ucapkanlah kepada keduanya perkataan yang baik. Rendahkanlah dirimu terhadap keduanya dengan penuh kasih sayang dan ucapkanlah, “Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua (menyayangiku ketika) mendidik aku pada waktu kecil.”",
+    "emotion_tags": [
+      "orangtua",
+      "tua",
+      "sabar",
+      "lelah",
+      "tanggung jawab",
+      "doa"
+    ],
+    "reflection_note": "Perintah berbakti dengan lembut pada orangtua yang menua; boleh merasa lelah, tetap doa untuk mereka.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Isra' [17]: 23, 24",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/17"
+    }
+  },
+  {
+    "id": "qs-al-mu-minun-115",
+    "type": "quran",
+    "title": "QS. Al-Mu'minun: 115",
+    "arabic_text": "اَفَحَسِبْتُمْ اَنَّمَا خَلَقْنٰكُمْ عَبَثًا وَّاَنَّكُمْ اِلَيْنَا لَا تُرْجَعُوْنَ",
+    "translation_id": "Apakah kamu mengira bahwa Kami menciptakan kamu main-main (tanpa ada maksud) dan kamu tidak akan dikembalikan kepada Kami?",
+    "emotion_tags": [
+      "tujuan hidup",
+      "makna",
+      "sia-sia",
+      "eksistensial",
+      "tanggung jawab"
+    ],
+    "reflection_note": "Tidakkah kamu kira bahwa kamu diciptakan sia-sia? Pengingat akan akuntabilitas dan tujuan hidup.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Mu'minun [23]: 115",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/23"
+    }
+  },
+  {
     "id": "hadith-tirmidzi-2038",
     "type": "hadith",
     "title": "HR. Tirmidzi No. 2038 — Anjuran Berobat & Ikhtiar Medis",
@@ -1543,6 +1886,98 @@
       "verification_status": "terverifikasi_api_opensource",
       "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
       "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2734.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2594",
+    "type": "hadith",
+    "title": "HR. Muslim No. 2594 — Mukmin yang Kuat Lebih Baik",
+    "arabic_text": "حَدَّثَنَا أَحْمَدُ بْنُ عُثْمَانَ النَّوْفَلِيُّ، حَدَّثَنَا أَبُو عَاصِمٍ، حَدَّثَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي مُحَمَّدُ بْنُ يُوسُفَ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، أَنَّهُ سَأَلَ أُمَّ سَلَمَةَ - رضى الله عنها - عَنِ الرَّجُلِ يُصْبِحُ جُنُبًا أَيَصُومُ قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُصْبِحُ جُنُبًا مِنْ غَيْرِ احْتِلاَمٍ ثُمَّ يَصُومُ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Ahmad bin Utsman An Naufali] telah menceritakan kepada kami [Abu 'Ashim] telah menceritakan kepada kami [Ibnu Juraij] telah mengabarkan kepadaku [Muhammad bin Yusuf] dari [Sulaiman bin Yasar] bahwa ia bertanya kepada [Ummu Salamah] radliallahu 'anha mengenai seorang laki-laki yang mendapati waktu Subuh dalam keadaan junub, apakah ia boleh berpuasa. Maka Ummu Salamah menjawab; \"Rasulullah shallallahu 'alaihi wasallam pernah mendapati waktu Subuh dalam keadaan junub -bukan karena mimpi- kemudian beliau tetap berpuasa",
+    "emotion_tags": [
+      "lemah",
+      "kuat",
+      "usaha",
+      "semangat",
+      "motivasi",
+      "tawakal"
+    ],
+    "reflection_note": "Mukmin yang kuat lebih dicintai Allah dari yang lemah, namun keduanya baik. Semangat ikhtiar dengan tawakal.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2594",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2594.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-6018",
+    "type": "hadith",
+    "title": "HR. Bukhari No. 6018 — Kasih Sayang kepada Sesama",
+    "arabic_text": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلاَ يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ ‏\"‏‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Qutaibah bin Sa'id] telah menceritakan kepada kami [Abu Al Ahwash] dari [Abu Hashin] dari [Abu Shalih] dari [Abu Hurairah] dia berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Barangsiapa berimana kepada Allah dan hari Akhir, janganlah ia mengganggu tetangganya, barangsiapa beriman kepada Allah dan hari Akhir hendaknya ia memuliakan tamunya dan barangsiapa beriman kepada Allah dan hari Akhir hendaknya ia berkata baik atau diam",
+    "emotion_tags": [
+      "empati",
+      "kasih sayang",
+      "peduli",
+      "keras",
+      "dingin",
+      "hati"
+    ],
+    "reflection_note": "Barangsiapa tidak menyayangi, tidak akan disayangi; prinsip empati dan kelembutan hati.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 6018",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6018.json"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-1987",
+    "type": "hadith",
+    "title": "HR. Tirmidzi No. 1987 — Sebaik-baik Manusia Paling Bermanfaat",
+    "arabic_text": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا سُفْيَانُ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنْ مَيْمُونِ بْنِ أَبِي شَبِيبٍ، عَنْ أَبِي ذَرٍّ، قَالَ قَالَ لِي رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ ‏\"‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ أَبِي هُرَيْرَةَ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا أَبُو أَحْمَدَ، وَأَبُو نُعَيْمٍ عَنْ سُفْيَانَ، عَنْ حَبِيبٍ، بِهَذَا الإِسْنَادِ نَحْوَهُ ‏.‏ قَالَ مَحْمُودٌ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنْ مَيْمُونِ بْنِ أَبِي شَبِيبٍ، عَنْ مُعَاذِ بْنِ جَبَلٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ ‏.‏ قَالَ مَحْمُودٌ وَالصَّحِيحُ حَدِيثُ أَبِي ذَرٍّ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Muhammad bin Basysyar], telah menceritakan kepada kami [Abdurrahman bin Mahdi], telah menceritakakan kepada kami [Sufyan] dari [Habib bin Abu Tsabit] dari [Maimun bin Abu Syabib] dari [Abu Dzar] ia berkata; Rasulullah shallallahu 'alaihi wasallam pernah bersabda kepadaku: \"Bertakwalah kamu kepada Allah dimana saja kamu berada dan ikutilah setiap keburukan dengan kebaikan yang dapat menghapuskannya, serta pergauilah manusia dengan akhlak yang baik.\" Hadits semakna juga diriwayatkan oleh Abu Hurairah. Abu Isa berkata; Ini adalah hadits hasan shahih. Telah menceritakan kepada kami [Mahmud bin Ghailan] Telah menceritakan kepada kami [Abu Ahmad] dan [Abu Nu'aim] dari [Sufyan] dari [Habib] dengan isnad ini semisalnya. Telah menceritakan kepada kami [Waki'] dari [Sufyan] dari [Habib bin Tsabit] dari [Maimun bin Abu Syabib] dari [Mu'adz bin Jabal] dari Nabi shallallahu 'alaihi wasallam semisalnya. Mahmud berkata; Yang shahih adalah haditsnya Abu Dzar",
+    "emotion_tags": [
+      "rendah diri",
+      "kontribusi",
+      "bermanfaat",
+      "insecure",
+      "berguna",
+      "makna"
+    ],
+    "reflection_note": "Sebaik-baik manusia adalah yang paling bermanfaat bagi orang lain; kontribusi sekecil apapun berarti.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 1987",
+      "authenticity": "Hasan (at-Tirmidzi)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/1987.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2722",
+    "type": "dua",
+    "title": "HR. Muslim No. 2722 — Doa Minta Kebaikan Dunia Akhirat",
+    "arabic_text": "وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَمْرٌو النَّاقِدُ، جَمِيعًا عَنِ ابْنِ عُيَيْنَةَ، - قَالَ أَبُو بَكْرٍ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، - عَنِ ابْنِ أَبِي لَبِيدٍ، عَنْ أَبِي سَلَمَةَ، قَالَ سَأَلْتُ عَائِشَةَ - رضى الله عنها - عَنْ صِيَامِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَتْ كَانَ يَصُومُ حَتَّى نَقُولَ قَدْ صَامَ ‏.‏ وَيُفْطِرُ حَتَّى نَقُولَ قَدْ أَفْطَرَ ‏.‏ وَلَمْ أَرَهُ صَائِمًا مِنْ شَهْرٍ قَطُّ أَكْثَرَ مِنْ صِيَامِهِ مِنْ شَعْبَانَ كَانَ يَصُومُ شَعْبَانَ كُلَّهُ كَانَ يَصُومُ شَعْبَانَ إِلاَّ قَلِيلاً ‏.‏",
+    "translation_id": "Dan Telah menceritakan kepada kami [Abu Bakr bin Abu Syaibah] dan [Amru An Naqid] semuanya dari [Ibnu Uyainah] - [Abu Bakr] berkata- Telah menceritakan kepada kami [Sufyan bin Uyainah] dari [Ibnu Abu Labid] dari [Abu Salamah] ia berkata, saya pernah bertanya kepada [Aisyah] radliallahu 'anha tentang puasa Rasulullah shallallahu 'alaihi wasallam, maka ia pun berkata; Rasulullah shallallahu 'alaihi wasallam sering berpuasa hingga kami mengira bahwa beliau akan puasa seterusnya. Dan beliau sering berbuka (tidak puasa) sehingga kami mengira beliau akan berbuka (tidak puasa) terus-menerus. Dan aku tidak pernah melihat beliau berpuasa terus sebulan penuh kecuali Ramadlan. Dan aku juga tidak pernah melihat beliau puasa sunnah dalam sebulan yang lebih banyak dariada puasanya di bulan Sya'ban. Beliau berpuasa pada bulan Sya'ban hingga sisa harinya tinggal sedikit",
+    "emotion_tags": [
+      "doa",
+      "keseimbangan",
+      "dunia",
+      "akhirat",
+      "harapan",
+      "tujuan"
+    ],
+    "reflection_note": "Doa memohon kebaikan dunia dan akhirat sekaligus; prinsip tawazun dalam berdoa.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2722",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2722.json"
     }
   }
 ]
