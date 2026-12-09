@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Loader2, ShieldCheck, UserPlus } from "lucide-react";
 import { useAuth } from "@/components/AuthProvider";
+import { PasswordInput } from "@/components/PasswordInput";
 import { registerUser } from "@/lib/api";
 
 export default function DaftarPage() {
@@ -14,6 +15,7 @@ export default function DaftarPage() {
   const [displayName, setDisplayName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -24,6 +26,10 @@ export default function DaftarPage() {
       setError(
         "Kata sandi minimal 8 karakter dan harus mengandung kombinasi huruf serta angka."
       );
+      return;
+    }
+    if (password !== confirmPassword) {
+      setError("Konfirmasi kata sandi tidak cocok dengan kata sandi.");
       return;
     }
 
@@ -108,16 +114,32 @@ export default function DaftarPage() {
             >
               Kata Sandi
             </label>
-            <input
+            <PasswordInput
               id="reg-password"
-              type="password"
               required
               minLength={8}
               autoComplete="new-password"
               value={password}
-              onChange={(e) => setPassword(e.target.value)}
+              onChange={setPassword}
               placeholder="Minimal 8 karakter (huruf & angka)"
-              className="glass-input mt-1.5 w-full rounded-xl px-3.5 py-2.5 text-sm"
+            />
+          </div>
+
+          <div>
+            <label
+              htmlFor="reg-confirm-password"
+              className="block text-xs font-semibold text-[#1E2D2A]"
+            >
+              Konfirmasi Kata Sandi
+            </label>
+            <PasswordInput
+              id="reg-confirm-password"
+              required
+              minLength={8}
+              autoComplete="new-password"
+              value={confirmPassword}
+              onChange={setConfirmPassword}
+              placeholder="Ulangi kata sandi di atas"
             />
           </div>
 

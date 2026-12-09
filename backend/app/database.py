@@ -99,11 +99,16 @@ def init_db() -> None:
                 display_name TEXT NOT NULL,
                 email TEXT NOT NULL UNIQUE,
                 password_hash TEXT NOT NULL,
-                preferred_focus TEXT NOT NULL DEFAULT 'Ketenangan Hati & Ibadah',
                 created_at TEXT NOT NULL
             );
             """
         )
+        if db.postgres:
+            db.execute("ALTER TABLE users DROP COLUMN IF EXISTS preferred_focus;")
+        else:
+            cols = db.execute("PRAGMA table_info(users);").fetchall()
+            if any(col["name"] == "preferred_focus" for col in cols):
+                db.execute("ALTER TABLE users DROP COLUMN preferred_focus;")
         db.execute(
             """
             CREATE TABLE IF NOT EXISTS journal_entries (

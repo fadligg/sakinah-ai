@@ -403,10 +403,11 @@ def test_auth_register_login_personalization_and_isolation(monkeypatch) -> None:
 
     pref_resp = client.patch(
         "/api/v1/auth/preferences",
-        json={"display_name": "Kak Alya", "preferred_focus": "Ketenangan Hati & Ibadah"},
+        json={"display_name": "Kak Alya"},
     )
     assert pref_resp.status_code == 200
     assert pref_resp.json()["display_name"] == "Kak Alya"
+    assert "preferred_focus" not in pref_resp.json()
 
     del_acc = client.delete("/api/v1/auth/me")
     assert del_acc.status_code == 200

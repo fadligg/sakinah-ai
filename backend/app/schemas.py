@@ -140,13 +140,8 @@ class RegisterRequest(BaseModel):
     display_name: str = Field(..., min_length=2, max_length=50)
     email: str = Field(..., min_length=5, max_length=120)
     password: str = Field(..., min_length=8, max_length=128)
-    preferred_focus: str = Field(
-        default="Ketenangan Hati & Ibadah",
-        min_length=2,
-        max_length=60,
-    )
 
-    @field_validator("display_name", "preferred_focus")
+    @field_validator("display_name")
     @classmethod
     def _clean_text(cls, value: str) -> str:
         cleaned = " ".join(value.strip().split())
@@ -182,9 +177,8 @@ class LoginRequest(BaseModel):
 
 class UpdatePreferencesRequest(BaseModel):
     display_name: str = Field(..., min_length=2, max_length=50)
-    preferred_focus: str = Field(..., min_length=2, max_length=60)
 
-    @field_validator("display_name", "preferred_focus")
+    @field_validator("display_name")
     @classmethod
     def _clean_pref_text(cls, value: str) -> str:
         cleaned = " ".join(value.strip().split())
@@ -197,7 +191,6 @@ class UserPublic(BaseModel):
     id: str
     display_name: str
     email: str
-    preferred_focus: str
     created_at: str
 
 

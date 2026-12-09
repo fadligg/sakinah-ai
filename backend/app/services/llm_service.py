@@ -41,7 +41,6 @@ def _local_prototype_reflection(
     mood_hint: str | None = None,
     baseline_tier: JournalRiskLevel = "aman",
     display_name: str | None = None,
-    preferred_focus: str | None = None,
 ) -> dict:
     """
     Fallback aman untuk prototipe ketika LLM API tidak aktif atau gagal.
@@ -146,7 +145,6 @@ async def analyze_journal_with_llm(
     mood_hint: str | None = None,
     baseline_tier: JournalRiskLevel = "aman",
     display_name: str | None = None,
-    preferred_focus: str | None = None,
 ) -> dict:
     """
     Layer 3: Memanggil LLM API (berkunci, Ollama lokal, atau free keyless LLM)
@@ -185,7 +183,6 @@ async def analyze_journal_with_llm(
             mood_hint,
             baseline_tier,
             display_name=display_name,
-            preferred_focus=preferred_focus,
         )
 
     raw_tier = str(parsed.get("risk_level", "")).strip().lower()

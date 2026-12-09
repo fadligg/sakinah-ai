@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Loader2, LockKeyhole, LogIn, ShieldCheck } from "lucide-react";
 import { useAuth } from "@/components/AuthProvider";
+import { PasswordInput } from "@/components/PasswordInput";
 import { loginUser } from "@/lib/api";
 
 export default function MasukPage() {
@@ -76,15 +77,13 @@ export default function MasukPage() {
             >
               Kata Sandi
             </label>
-            <input
+            <PasswordInput
               id="login-password"
-              type="password"
               required
               autoComplete="current-password"
               value={password}
-              onChange={(e) => setPassword(e.target.value)}
+              onChange={setPassword}
               placeholder="Masukkan kata sandi"
-              className="glass-input mt-1.5 w-full rounded-xl px-3.5 py-2.5 text-sm"
             />
           </div>
 

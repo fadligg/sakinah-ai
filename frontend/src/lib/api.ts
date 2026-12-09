@@ -108,7 +108,6 @@ export async function fetchCurrentUser(): Promise<UserProfile | null> {
 
 export async function updatePreferences(payload: {
   display_name: string;
-  preferred_focus?: string;
 }): Promise<UserProfile> {
   const res = await fetch(`${getApiBase()}/api/v1/auth/preferences`, {
     method: "PATCH",
@@ -116,7 +115,6 @@ export async function updatePreferences(payload: {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       display_name: payload.display_name,
-      preferred_focus: payload.preferred_focus ?? "Ketenangan Hati & Ibadah",
     }),
   });
   if (!res.ok) {

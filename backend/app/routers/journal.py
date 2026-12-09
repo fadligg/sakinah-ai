@@ -166,7 +166,6 @@ async def analyze_journal(
         payload.mood_hint,
         baseline_tier=pre_llm_tier,
         display_name=current_user.display_name if current_user else None,
-        preferred_focus=current_user.preferred_focus if current_user else None,
     )
     if llm_result.get("is_off_topic") and pre_llm_tier == "aman":
         return _build_off_topic_response("domain_guardrail_llm")

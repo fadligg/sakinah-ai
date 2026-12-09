@@ -161,7 +161,6 @@ def _row_to_user(row: Any) -> UserPublic:
         id=row["id"],
         display_name=row["display_name"],
         email=row["email"],
-        preferred_focus=row["preferred_focus"],
         created_at=row["created_at"],
     )
 
@@ -170,7 +169,6 @@ def create_user(
     display_name: str,
     email: str,
     password: str,
-    preferred_focus: str = "Ketenangan Hati & Ibadah",
 ) -> UserPublic:
     user_id = secrets.token_hex(16)
     created_at = datetime.now(timezone.utc).isoformat()
@@ -179,10 +177,10 @@ def create_user(
         with get_connection() as conn:
             conn.execute(
                 """
-                INSERT INTO users (id, display_name, email, password_hash, preferred_focus, created_at)
-                VALUES (?, ?, ?, ?, ?, ?)
+                INSERT INTO users (id, display_name, email, password_hash, created_at)
+                VALUES (?, ?, ?, ?, ?)
                 """,
-                (user_id, display_name, email.lower(), pw_hash, preferred_focus, created_at),
+                (user_id, display_name, email.lower(), pw_hash, created_at),
             )
             conn.commit()
     except DbIntegrityError as exc:
@@ -195,7 +193,6 @@ def create_user(
         id=user_id,
         display_name=display_name,
         email=email.lower(),
-        preferred_focus=preferred_focus,
         created_at=created_at,
     )
 
@@ -231,16 +228,15 @@ def get_user_by_id(user_id: str) -> UserPublic | None:
 def update_user_preferences(
     user_id: str,
     display_name: str,
-    preferred_focus: str,
 ) -> UserPublic:
     with get_connection() as conn:
         conn.execute(
             """
             UPDATE users
-            SET display_name = ?, preferred_focus = ?
+            SET display_name = ?
             WHERE id = ?
             """,
-            (display_name, preferred_focus, user_id),
+            (display_name, user_id),
         )
         conn.commit()
         row = conn.execute("SELECT * FROM users WHERE id = ?", (user_id,)).fetchone()

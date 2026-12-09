@@ -1,14 +1,16 @@
 -- Skema PostgreSQL untuk Supabase (Sakinah-AI)
--- Jalankan di Supabase SQL Editor (opsional, atau otomatis dibuat oleh init_db()).
+-- Jalankan di Supabase SQL Editor (opsional, atau otomatis dibuat/disesuaikan oleh init_db()).
 
 CREATE TABLE IF NOT EXISTS public.users (
     id TEXT PRIMARY KEY,
     display_name TEXT NOT NULL,
     email TEXT NOT NULL UNIQUE,
     password_hash TEXT NOT NULL,
-    preferred_focus TEXT NOT NULL DEFAULT 'Ketenangan Hati & Ibadah',
     created_at TEXT NOT NULL
 );
+
+-- Jika tabel users sudah terlanjur dibuat sebelumnya, hapus kolom preferred_focus:
+ALTER TABLE public.users DROP COLUMN IF EXISTS preferred_focus;
 
 CREATE TABLE IF NOT EXISTS public.journal_entries (
     id TEXT PRIMARY KEY,

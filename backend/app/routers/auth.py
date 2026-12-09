@@ -59,7 +59,6 @@ def register(payload: RegisterRequest, request: Request, response: Response) -> 
         display_name=payload.display_name,
         email=payload.email,
         password=payload.password,
-        preferred_focus=payload.preferred_focus,
     )
     _set_session_cookie(response, user.id)
     return AuthResponse(user=user, message="Akun berhasil dibuat. Selamat datang di Sakinah-AI.")
@@ -99,7 +98,6 @@ def update_preferences(
     return update_user_preferences(
         user_id=current_user.id,
         display_name=payload.display_name,
-        preferred_focus=payload.preferred_focus,
     )
 
 
