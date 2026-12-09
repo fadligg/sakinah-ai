@@ -64,46 +64,43 @@ export const FALLBACK_EDUCATION: EducationArticle[] = [
 export const FALLBACK_HELP_DIRECTORY: HelpResource[] = [
   {
     id: "konselor-uin-sgd",
-    name: "Layanan Konseling Mahasiswa UIN Sunan Gunung Djati Bandung",
+    name: "Layanan Konseling Mahasiswa UIN Sunan Gunung Djati Bandung (Unit Layanan Psikologi / ULP)",
     category: "Konselor Kampus / UIN",
     description:
-      "Pendampingan konseling akademik dan psikologis bagi mahasiswa di lingkungan UIN SGD Bandung.",
-    contact: "[Isi nomor/tautan resmi unit konseling kampus setelah verifikasi tim]",
-    availability: "Jam kerja (Senin–Jumat)",
-    last_verified: "2026-12-02 (Menunggu verifikasi kontak resmi)",
+      "Pendampingan konseling psikologis, akademik, spiritual, dan karier bagi mahasiswa di lingkungan UIN SGD Bandung melalui Unit Layanan Psikologi (ULP), didukung Unit Layanan Konseling (ULK) FDK dan Career Development Center (CDC).",
+    contact: "https://www.instagram.com/ulpuinbandung/ | 0896800202555 / 0882000975052",
+    availability: "Senin–Jumat (08.00–16.00 WIB)",
+    last_verified: "2026-12-09",
   },
   {
     id: "puskesmas-terdekat",
-    name: "Layanan Kesehatan Jiwa Puskesmas Terdekat",
+    name: "Layanan Kesehatan Jiwa Puskesmas Terdekat (UPTD Puskesmas Cipadung)",
     category: "Puskesmas / Layanan Primer",
     description:
-      "Konsultasi awal kesehatan mental dan rujukan ke fasilitas kesehatan lanjutan dengan BPJS atau umum.",
-    contact:
-      "Kunjungi Puskesmas sesuai domisili atau hubungi 119 untuk informasi fasilitas kesehatan",
-    availability: "Jam layanan Puskesmas setempat",
-    last_verified: "2026-12-02",
+      "Konsultasi psikologi klinis langsung tanpa surat rujukan dan rujukan ke rumah sakit/psikiater jika diperlukan (gratis dengan BPJS Kesehatan tanpa harus terdaftar di puskesmas yang sama, atau Rp15.000 untuk pasien umum).",
+    contact: "(022) 7837166 / 0858-7611-3612",
+    availability: "Senin–Kamis (07.30–12.30 WIB), Jumat–Sabtu (07.30–11.00 WIB)",
+    last_verified: "2026-12-09",
   },
   {
     id: "psikolog-muslim",
-    name: "Direktori Psikolog Klinis / Psikolog Muslim",
+    name: "Direktori Psikolog Klinis / Psikolog Muslim (Bandung & Online)",
     category: "Psikolog Profesional",
     description:
-      "Konsultasi psikologis terstruktur bersama psikolog klinis berizin (SIPP) dengan pendekatan ramah nilai Islam.",
-    contact:
-      "Cari psikolog klinis terverifikasi melalui direktori HIMPSI / Ikatan Psikolog Klinis (IPK) Indonesia",
-    availability: "Sesuai jadwal praktik masing-masing profesional",
-    last_verified: "2026-12-02",
+      "Konsultasi psikologis terstruktur bersama psikolog klinis berizin (STR/SIPP aktif) baik secara tatap muka di area Bandung Timur maupun daring dengan pendekatan ramah nilai Islam.",
+    contact: "https://ipkindonesia.or.id | https://qalboo.app | https://relasiconsulting.com",
+    availability: "Senin–Sabtu (dengan perjanjian)",
+    last_verified: "2026-12-09",
   },
   {
     id: "hotline-darurat",
-    name: "Layanan Darurat & Krisis Kesehatan Jiwa",
+    name: "Layanan Darurat & Krisis Kesehatan Jiwa (Nasional & Bandung)",
     category: "Hotline Darurat",
     description:
-      "Gunakan layanan ini apabila kamu atau orang terdekat berada dalam kondisi darurat atau berisiko menyakiti diri.",
-    contact:
-      "Emergency 112 / Layanan Kesehatan 119 (ext. 8 bila tersedia) atau segera menuju IGD Rumah Sakit terdekat",
+      "Gunakan layanan ini apabila kamu atau orang terdekat berada dalam kondisi darurat, mengalami krisis psikologis berat, atau berisiko menyakiti diri.",
+    contact: "119 ext. 8 / 112 | https://healing119.id | 0813-8007-3120",
     availability: "24 Jam",
-    last_verified: "2026-12-02 (Pastikan verifikasi berkala)",
+    last_verified: "2026-12-09",
   },
 ];
 
