@@ -1,4 +1,20 @@
 export type RiskLevel = "ringan" | "krisis";
+export type JournalRiskLevel = "aman" | "waspada" | "risiko_tinggi" | "krisis";
+export type JournalTrend = "membaik" | "stabil" | "meningkat";
+
+export interface JournalHistorySignal {
+  risk_level: JournalRiskLevel;
+  risk_score: number;
+}
+
+export interface CumulativeJournalStatus {
+  cumulative_level: JournalRiskLevel;
+  cumulative_score: number;
+  entries_counted: number;
+  trend: JournalTrend;
+  summary_note: string;
+  recommendation: string;
+}
 
 export interface AnalysisCard {
   primary_emotion: string;
@@ -18,13 +34,17 @@ export interface HelpResource {
 }
 
 export interface JournalAnalyzeResponse {
-  risk_level: RiskLevel;
+  risk_level: JournalRiskLevel | "ringan";
+  risk_score?: number;
   triage_reason: string;
+  triage_source?: string;
+  is_off_topic?: boolean;
   stop_self_reflection: boolean;
   analysis_card: AnalysisCard | null;
   empathic_message: string | null;
   help_resources: HelpResource[];
   suggested_tadabbur_query: string | null;
+  cumulative_status?: CumulativeJournalStatus | null;
   disclaimer: string;
 }
 
@@ -86,6 +106,24 @@ export interface JournalHistoryEntry {
   mood_hint: string;
   text: string;
   response: JournalAnalyzeResponse;
+}
+
+export interface UserProfile {
+  id: string;
+  display_name: string;
+  email: string;
+  preferred_focus: string;
+  created_at: string;
+}
+
+export interface AuthResponse {
+  user: UserProfile;
+  message: string;
+}
+
+export interface JournalHistoryResponse {
+  entries: JournalHistoryEntry[];
+  cumulative_status?: CumulativeJournalStatus | null;
 }
 
 export interface TrackerLogEntry {

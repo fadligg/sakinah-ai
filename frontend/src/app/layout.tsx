@@ -12,6 +12,7 @@ import "@fontsource/amiri/400.css";
 import "@fontsource/amiri/700.css";
 import "./globals.css";
 import { AmbientBackground } from "@/components/AmbientBackground";
+import { AuthProvider } from "@/components/AuthProvider";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 
@@ -29,12 +30,14 @@ export default function RootLayout({
   return (
     <html lang="id">
       <body className="relative flex min-h-screen flex-col font-sans text-[#1E2D2A] antialiased selection:bg-[#2C6E58]/20 selection:text-[#1E2D2A]">
-        <AmbientBackground />
-        <Navbar />
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-8 sm:px-6 sm:pt-10">
-          {children}
-        </main>
-        <Footer />
+        <AuthProvider>
+          <AmbientBackground />
+          <Navbar />
+          <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-8 sm:px-6 sm:pt-10">
+            {children}
+          </main>
+          <Footer />
+        </AuthProvider>
       </body>
     </html>
   );

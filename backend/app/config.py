@@ -6,7 +6,11 @@ class Settings(BaseSettings):
 
     app_name: str = "Sakinah-AI Backend"
     app_env: str = "development"
-    cors_origins: str = "http://localhost:3000"
+    cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
+    auth_secret_key: str = ""
+    session_cookie_name: str = "sakinah_session"
+    session_expire_hours: int = 168  # 7 hari
+    db_path: str = ""
     llm_api_url: str = "https://api.groq.com/openai/v1/chat/completions"
     llm_api_key: str = ""
     llm_model: str = "llama-3.3-70b-versatile"

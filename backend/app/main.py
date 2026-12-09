@@ -1,7 +1,10 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.config import settings
-from app.routers import content, journal, tadabbur
+from app.database import init_db
+from app.routers import auth, content, journal, tadabbur
+
+init_db()
 
 app = FastAPI(
     title=settings.app_name,
@@ -17,6 +20,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(auth.router)
 app.include_router(journal.router)
 app.include_router(tadabbur.router)
 app.include_router(content.router)

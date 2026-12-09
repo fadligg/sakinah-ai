@@ -16,6 +16,7 @@ import {
   User,
 } from "lucide-react";
 import { chatTadabbur } from "@/lib/api";
+import { useAuth } from "./AuthProvider";
 import {
   ChatMessage,
   HelpResource,
@@ -50,6 +51,13 @@ const MODE_LABELS: Record<
   rag_composer_lokal: "Refleksi RAG Terkurasi",
   safety_guardrail: "Safety Guardrail Aktif",
 };
+
+function sanitizeChatDisplay(text: string): string {
+  return text
+    .replace(/\*\*(.+?)\*\*/g, "$1")
+    .replace(/\*\*/g, "")
+    .replace(/^\s{0,3}#{1,6}\s+/gm, "");
+}
 
 function SourceCard({ item }: { item: TadabburItem }) {
   return (
@@ -95,6 +103,7 @@ interface TadabburChatBoxProps {
 }
 
 export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
+  const { user } = useAuth();
   const [messages, setMessages] = useState<UiChatEntry[]>([]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
@@ -152,7 +161,7 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
           disclaimer: resp.disclaimer,
         },
       ]);
-      setExpandedSources((prev) => ({ ...prev, [assistantId]: true }));
+      setExpandedSources((prev) => ({ ...prev, [assistantId]: false }));
     } catch {
       setMessages((prev) => [
         ...prev,
@@ -243,7 +252,9 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
                 بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
               </p>
               <h3 className="font-display text-xl font-semibold text-[#1E2D2A] sm:text-2xl">
-                Assalamu&apos;alaikum, ceritakan apa yang sedang hatimu rasakan
+                {user
+                  ? `Assalamu'alaikum ${user.display_name}, ceritakan apa yang sedang hatimu rasakan`
+                  : "Assalamu'alaikum, ceritakan apa yang sedang hatimu rasakan"}
               </h3>
               <p className="mx-auto max-w-lg text-sm leading-relaxed text-[#4A5D58]">
                 Tuliskan kegelisahan, lelah, atau pertanyaanmu tanpa ragu. Kamu
@@ -269,7 +280,7 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
           <div className="space-y-5">
             {messages.map((msg) => {
               const isUser = msg.role === "user";
-              const sourcesOpen = expandedSources[msg.id] ?? true;
+              const sourcesOpen = expandedSources[msg.id] ?? false;
 
               return (
                 <div
@@ -311,7 +322,9 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
                       </div>
                     )}
 
-                    <div className="whitespace-pre-line">{msg.content}</div>
+                    <div className="whitespace-pre-line">
+                      {isUser ? msg.content : sanitizeChatDisplay(msg.content)}
+                    </div>
 
                     {msg.stopSelfReflection &&
                       msg.helpResources &&
@@ -360,13 +373,15 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
                           }
                           className="flex w-full items-center justify-between text-xs font-semibold text-[#2C6E58]"
                         >
-                          <span className="inline-flex items-center gap-1.5">
+                          <span className="inline-flex items-center gap-1.5 text-left">
                             <BookMarked
-                              className="h-3.5 w-3.5 text-[#C5A059]"
+                              className="h-3.5 w-3.5 shrink-0 text-[#C5A059]"
                               strokeWidth={1.6}
                             />
-                            Dasar Rujukan RAG ({msg.sources.length} Sumber
-                            Terverifikasi)
+                            <span>
+                              Lihat Detail Rujukan RAG ({msg.sources.length} Sumber · Utama:{" "}
+                              {msg.sources[0]?.title})
+                            </span>
                           </span>
                           {sourcesOpen ? (
                             <ChevronUp className="h-4 w-4" strokeWidth={1.6} />

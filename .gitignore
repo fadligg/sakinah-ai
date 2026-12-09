@@ -7,6 +7,11 @@ __pycache__/
 .pytest_cache/
 backend/.env
 .env
+backend/app/data/*.db*
+backend/app/data/.app_secret.key
+*.db
+*.db-shm
+*.db-wal
 
 # Node / Frontend
 frontend/node_modules/

@@ -1,11 +1,13 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 from app.schemas import (
     TadabburChatRequest,
     TadabburChatResponse,
     TadabburSearchRequest,
     TadabburSearchResponse,
     TadabburSyncResponse,
+    UserPublic,
 )
+from app.services.auth_service import get_optional_current_user
 from app.services.opensource_rag_sync import sync_corpus_from_opensource_apis
 from app.services.rag_service import rag_service
 from app.services.tadabbur_chat_service import generate_tadabbur_chat_reply
@@ -14,12 +16,19 @@ router = APIRouter(prefix="/api/v1/tadabbur", tags=["Tadabbur RAG"])
 
 
 @router.post("/chat", response_model=TadabburChatResponse)
-async def chat_tadabbur(payload: TadabburChatRequest) -> TadabburChatResponse:
+async def chat_tadabbur(
+    payload: TadabburChatRequest,
+    current_user: UserPublic | None = Depends(get_optional_current_user),
+) -> TadabburChatResponse:
     """
     Endpoint percakapan bergaya ChatGPT dengan dasar RAG Al-Qur'an & Hadis
     serta safety guardrails sebelum generasi teks.
     """
-    return await generate_tadabbur_chat_reply(payload.messages, top_k=payload.top_k)
+    return await generate_tadabbur_chat_reply(
+        payload.messages,
+        top_k=payload.top_k,
+        display_name=current_user.display_name if current_user else None,
+    )
 
 
 @router.post("/search", response_model=TadabburSearchResponse)
