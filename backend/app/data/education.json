@@ -54,5 +54,97 @@
     "references": [
       "Panduan Triage dan Safety Guardrails Sakinah-AI"
     ]
+  },
+  {
+    "id": "burnout-mahasiswa",
+    "title": "Mengenali dan Mencegah Burnout pada Mahasiswa",
+    "category": "Literasi Kesehatan Mental",
+    "summary": "Burnout akademik bukan tanda kelemahan, melainkan sinyal bahwa beban melampaui kapasitas pemulihan.",
+    "content": [
+      "Burnout ditandai dengan kelelahan emosional berkepanjangan, sinisme terhadap tugas akademik, dan penurunan performa meski sudah berusaha keras. Ini berbeda dari stres biasa yang membaik setelah istirahat.",
+      "Prinsip Islam mengajarkan keseimbangan (Tawazun) antara ibadah, belajar, dan istirahat. Hadis tentang hak tubuh (HR. Muslim 2564) menegaskan bahwa tubuh dan mata punya hak untuk diistirahatkan.",
+      "Strategi pencegahan: atur prioritas realistis, jadwalkan istirahat rutin, jangan ragu minta perpanjangan deadline jika memang tidak sanggup, dan cari dukungan dari teman atau konselor kampus."
+    ],
+    "references": [
+      "HR. Muslim No. 2564 — Hak Tubuh untuk Istirahat",
+      "QS. Al-Qasas [28]: 77 — Keseimbangan Dunia-Akhirat"
+    ]
+  },
+  {
+    "id": "boundary-setting",
+    "title": "Menetapkan Batasan Sehat dalam Hubungan (Boundary Setting)",
+    "category": "Keterampilan Sosial",
+    "summary": "Menetapkan batasan adalah bentuk self-respect dan cara menjaga kesehatan mental dalam relasi.",
+    "content": [
+      "Boundary atau batasan adalah garis yang kita tetapkan untuk melindungi waktu, energi, emosi, dan nilai-nilai diri dari tuntutan berlebihan orang lain. Ini bukan berarti egois, melainkan menjaga agar hubungan tetap sehat dan saling menghormati.",
+      "Dalam Islam, prinsip Qaulan Maisura (QS. Al-Isra: 28) mengajarkan untuk berbicara lembut namun jelas. Kita bisa menolak permintaan dengan sopan tanpa merasa bersalah berlebihan.",
+      "Contoh boundary sehat: menolak ajakan ketika butuh istirahat, membatasi waktu media sosial, tidak membalas chat di luar jam tertentu, atau memilih tidak terlibat dalam drama orang lain."
+    ],
+    "references": [
+      "QS. Al-Isra [17]: 28 — Prinsip Qaulan Maisura",
+      "QS. An-Nur [24]: 61 — Boundaries Sosial dalam Syariat"
+    ]
+  },
+  {
+    "id": "grief-dan-kehilangan",
+    "title": "Memahami Proses Duka dan Kehilangan (Grief)",
+    "category": "Literasi Kesehatan Mental",
+    "summary": "Kesedihan atas kehilangan adalah proses alami yang butuh waktu, bukan tanda lemahnya iman.",
+    "content": [
+      "Duka (grief) adalah respons emosional terhadap kehilangan: kematian orang terdekat, putus hubungan, gagal mencapai target, atau perubahan besar dalam hidup. Proses ini bisa melibatkan fase penyangkalan, marah, tawar-menawar, sedih mendalam, hingga penerimaan.",
+      "Islam tidak melarang menangis atau bersedih. Nabi Muhammad SAW menangis saat kehilangan putranya. Yang dilarang adalah berputus asa dari rahmat Allah (QS. Yusuf: 87).",
+      "Strategi sehat: izinkan diri merasakan emosi, jangan terburu-buru 'move on', ceritakan pada orang yang dipercaya, perbanyak doa, dan beri waktu untuk pulih secara bertahap."
+    ],
+    "references": [
+      "QS. Yusuf [12]: 87 — Jangan Berputus Asa",
+      "QS. Al-Baqarah [2]: 155-157 — Ujian dan Kesabaran",
+      "Hadis Nabi SAW menangis saat kehilangan putra (HR. Bukhari)"
+    ]
+  },
+  {
+    "id": "perfectionism-islam",
+    "title": "Perfeksionisme dari Perspektif Islam: Ihsan vs. Perfeksionisme Neurotik",
+    "category": "Refleksi Islami",
+    "summary": "Ihsan adalah berusaha sebaik mungkin dengan ikhlas, bukan menuntut hasil sempurna tanpa cacat.",
+    "content": [
+      "Perfeksionisme neurotik adalah standar tidak realistis yang membuat seseorang takut gagal, menunda pekerjaan, dan tidak pernah merasa cukup baik. Ini berbeda dari Ihsan, yang berarti berbuat baik dengan sepenuh hati sesuai kemampuan.",
+      "Allah berfirman: 'Allah tidak membebani seseorang kecuali sesuai kesanggupannya' (QS. Al-Baqarah: 286). Ayat ini anti-perfeksionisme: Allah tahu kita tidak sempurna dan memberi keringanan.",
+      "Nabi SAW bersabda: 'Permudahlah, jangan persulit' (HR. Bukhari 6502). Ini berlaku juga pada diri sendiri: beri ruang untuk trial-error, belajar dari kesalahan, dan terima bahwa 'cukup baik' itu cukup."
+    ],
+    "references": [
+      "QS. Al-Baqarah [2]: 286",
+      "QS. Al-Muzzammil [73]: 20 — Keringanan dari Allah",
+      "HR. Bukhari No. 6502 — Memudahkan, Bukan Mempersulit"
+    ]
+  },
+  {
+    "id": "social-media-fomo",
+    "title": "Media Sosial, FOMO, dan Kesehatan Mental",
+    "category": "Keterampilan Sosial",
+    "summary": "FOMO (Fear of Missing Out) dipicu perbandingan sosial; Islam mengajarkan cukup dengan rezeki sendiri dan fokus pada proses.",
+    "content": [
+      "Media sosial sering menampilkan highlight reel kehidupan orang lain, memicu perasaan tertinggal, iri, atau tidak cukup baik. FOMO membuat kita cemas bahwa orang lain lebih sukses, lebih bahagia, atau lebih produktif.",
+      "Islam mengajarkan: 'Jangan iri pada apa yang Allah berikan kepada sebagian kalian atas sebagian yang lain' (QS. An-Nisa: 32). Setiap orang punya porsi usaha dan rezeki masing-masing.",
+      "Strategi: batasi waktu media sosial, unfollow akun yang memicu insecurity, ingat bahwa postingan bukan realitas utuh, dan fokus pada gratitude journal untuk mensyukuri nikmat sendiri."
+    ],
+    "references": [
+      "QS. An-Nisa [4]: 32 — Jangan Iri pada Rezeki Orang Lain",
+      "QS. Ibrahim [14]: 7 — Syukur Menambah Nikmat"
+    ]
+  },
+  {
+    "id": "trauma-informed-care",
+    "title": "Pendekatan Trauma-Informed: Memahami Luka Emosional yang Tersembunyi",
+    "category": "Literasi Kesehatan Mental",
+    "summary": "Trauma masa lalu bisa memengaruhi respons emosional saat ini; pemahaman ini membantu diri sendiri dan orang lain dengan lebih bijak.",
+    "content": [
+      "Trauma adalah luka emosional dari pengalaman yang sangat menyakitkan atau menakutkan: kekerasan, penelantaran, kehilangan mendadak, atau peristiwa yang mengancam keselamatan. Dampaknya bisa muncul bertahun-tahun kemudian dalam bentuk kecemasan, flashback, atau respons defensif berlebihan.",
+      "Pendekatan trauma-informed berarti: (1) menyadari bahwa perilaku 'sulit' seseorang mungkin respons dari luka lama, (2) tidak menghakimi, (3) menciptakan rasa aman dalam interaksi, dan (4) memberdayakan orang tersebut untuk mencari bantuan profesional jika perlu.",
+      "Dalam Islam, prinsip Rahmah (kasih sayang) dan Qaulan Maisura (tutur kata lembut) sejalan dengan pendekatan ini. Kita tidak tahu apa yang orang lain lalui, maka bersikaplah dengan empati."
+    ],
+    "references": [
+      "QS. Al-Isra [17]: 28 — Qaulan Maisura",
+      "Prinsip Rahmah dalam Interaksi Sosial"
+    ]
   }
 ]

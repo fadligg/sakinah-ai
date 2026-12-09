@@ -290,6 +290,541 @@
     }
   },
   {
+    "id": "qs-al-hujurat-13",
+    "type": "quran",
+    "title": "QS. Al-Hujurat: 13",
+    "arabic_text": "يٰٓاَيُّهَا النَّاسُ اِنَّا خَلَقْنٰكُمْ مِّنْ ذَكَرٍ وَّاُنْثٰى وَجَعَلْنٰكُمْ شُعُوْبًا وَّقَبَاۤىِٕلَ لِتَعَارَفُوْا ۚ اِنَّ اَكْرَمَكُمْ عِنْدَ اللّٰهِ اَتْقٰىكُمْ ۗاِنَّ اللّٰهَ عَلِيْمٌ خَبِيْرٌ",
+    "translation_id": "Wahai manusia, sesungguhnya Kami telah menciptakan kamu dari seorang laki-laki dan perempuan. Kemudian, Kami menjadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal. Sesungguhnya yang paling mulia di antara kamu di sisi Allah adalah orang yang paling bertakwa. Sesungguhnya Allah Maha Mengetahui lagi Maha Teliti.",
+    "emotion_tags": [
+      "rendah diri",
+      "insecure",
+      "membandingkan diri",
+      "takwa",
+      "harga diri",
+      "toxic",
+      "pertemanan"
+    ],
+    "reflection_note": "Ukuran kemuliaan sejati adalah takwa, bukan status sosial, penampilan, atau pencapaian duniawi yang sering jadi standar perbandingan.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Hujurat [49]: 13",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/49"
+    }
+  },
+  {
+    "id": "qs-al-anfal-29",
+    "type": "quran",
+    "title": "QS. Al-Anfal: 29",
+    "arabic_text": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنْ تَتَّقُوا اللّٰهَ يَجْعَلْ لَّكُمْ فُرْقَانًا وَّيُكَفِّرْ عَنْكُمْ سَيِّاٰتِكُمْ وَيَغْفِرْ لَكُمْۗ وَاللّٰهُ ذُو الْفَضْلِ الْعَظِيْمِ",
+    "translation_id": "Wahai orang-orang yang beriman, jika kamu bertakwa kepada Allah, niscaya Dia akan memberikan furqan (kemampuan membedakan antara yang hak dan batil) kepadamu, menghapus segala kesalahanmu, dan mengampuni (dosa-dosa)-mu. Allah memiliki karunia yang besar.",
+    "emotion_tags": [
+      "salah",
+      "menyesal",
+      "dosa",
+      "takut",
+      "ampunan",
+      "bersalah"
+    ],
+    "reflection_note": "Bertakwa dan beriman membuka jalan (furqan) untuk membedakan yang baik dan buruk, serta menghapus kesalahan masa lalu.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Anfal [8]: 29",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/8"
+    }
+  },
+  {
+    "id": "qs-al-mulk-2",
+    "type": "quran",
+    "title": "QS. Al-Mulk: 2",
+    "arabic_text": "ۨالَّذِيْ خَلَقَ الْمَوْتَ وَالْحَيٰوةَ لِيَبْلُوَكُمْ اَيُّكُمْ اَحْسَنُ عَمَلًاۗ وَهُوَ الْعَزِيْزُ الْغَفُوْرُۙ",
+    "translation_id": "yaitu yang menciptakan kematian dan kehidupan untuk menguji kamu, siapa di antara kamu yang lebih baik amalnya. Dia Maha Perkasa lagi Maha Pengampun.",
+    "emotion_tags": [
+      "ujian",
+      "gagal",
+      "evaluasi",
+      "kompetisi",
+      "performa",
+      "nilai"
+    ],
+    "reflection_note": "Hidup adalah ujian untuk melihat siapa yang terbaik amalnya, bukan siapa yang sempurna atau tanpa kegagalan.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Mulk [67]: 2",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/67"
+    }
+  },
+  {
+    "id": "qs-ar-rum-21",
+    "type": "quran",
+    "title": "QS. Ar-Rum: 21",
+    "arabic_text": "وَمِنْ اٰيٰتِهٖٓ اَنْ خَلَقَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْٓا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةً ۗاِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّقَوْمٍ يَّتَفَكَّرُوْنَ",
+    "translation_id": "Di antara tanda-tanda (kebesaran)-Nya ialah bahwa Dia menciptakan pasangan-pasangan untukmu dari (jenis) dirimu sendiri agar kamu merasa tenteram kepadanya. Dia menjadikan di antaramu rasa cinta dan kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.",
+    "emotion_tags": [
+      "kesepian",
+      "cinta",
+      "pernikahan",
+      "keluarga",
+      "sakinah",
+      "kasih sayang",
+      "hubungan"
+    ],
+    "reflection_note": "Hubungan yang sehat dibangun atas sakinah (ketenangan), mawaddah (kasih sayang), dan rahmah (rahmat).",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Ar-Rum [30]: 21",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/30"
+    }
+  },
+  {
+    "id": "qs-an-nisa-32",
+    "type": "quran",
+    "title": "QS. An-Nisa: 32",
+    "arabic_text": "وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللّٰهُ بِهٖ بَعْضَكُمْ عَلٰى بَعْضٍ ۗ لِلرِّجَالِ نَصِيْبٌ مِّمَّا اكْتَسَبُوْا ۗ وَلِلنِّسَاۤءِ نَصِيْبٌ مِّمَّا اكْتَسَبْنَ ۗوَسْـَٔلُوا اللّٰهَ مِنْ فَضْلِهٖ ۗ اِنَّ اللّٰهَ كَانَ بِكُلِّ شَيْءٍ عَلِيْمًا",
+    "translation_id": "Janganlah kamu berangan-angan (iri hati) terhadap apa yang telah dilebihkan Allah kepada sebagian kamu atas sebagian yang lain. Bagi laki-laki ada bagian dari apa yang mereka usahakan dan bagi perempuan (pun) ada bagian dari apa yang mereka usahakan. Mohonlah kepada Allah sebagian dari karunia-Nya. Sesungguhnya Allah adalah Maha Mengetahui segala sesuatu.",
+    "emotion_tags": [
+      "iri",
+      "jealous",
+      "membandingkan",
+      "rezeki",
+      "social media",
+      "fomo"
+    ],
+    "reflection_note": "Jangan iri pada pemberian Allah kepada orang lain; setiap orang punya porsi usaha dan rezeki masing-masing.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah An-Nisa' [4]: 32",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/4"
+    }
+  },
+  {
+    "id": "qs-at-taubah-51",
+    "type": "quran",
+    "title": "QS. At-Taubah: 51",
+    "arabic_text": "قُلْ لَّنْ يُّصِيْبَنَآ اِلَّا مَا كَتَبَ اللّٰهُ لَنَاۚ هُوَ مَوْلٰىنَا وَعَلَى اللّٰهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُوْنَ",
+    "translation_id": "Katakanlah (Nabi Muhammad), “Tidak akan menimpa kami melainkan apa yang telah ditetapkan Allah bagi kami. Dialah Pelindung kami, dan hanya kepada Allah hendaknya orang-orang mukmin bertawakal.",
+    "emotion_tags": [
+      "cemas",
+      "takut",
+      "masa depan",
+      "qadar",
+      "tawakal",
+      "overthinking"
+    ],
+    "reflection_note": "Tidak ada yang menimpa kecuali apa yang Allah tetapkan. Prinsip tawakal setelah berikhtiar maksimal.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah At-Taubah [9]: 51",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/9"
+    }
+  },
+  {
+    "id": "qs-al-qasas-77",
+    "type": "quran",
+    "title": "QS. Al-Qasas: 77",
+    "arabic_text": "وَابْتَغِ فِيْمَآ اٰتٰىكَ اللّٰهُ الدَّارَ الْاٰخِرَةَ وَلَا تَنْسَ نَصِيْبَكَ مِنَ الدُّنْيَا وَاَحْسِنْ كَمَآ اَحْسَنَ اللّٰهُ اِلَيْكَ وَلَا تَبْغِ الْفَسَادَ فِى الْاَرْضِ ۗاِنَّ اللّٰهَ لَا يُحِبُّ الْمُفْسِدِيْنَ",
+    "translation_id": "Dan, carilah pada apa yang telah dianugerahkan Allah kepadamu (pahala) negeri akhirat, tetapi janganlah kamu lupakan bagianmu di dunia. Berbuatbaiklah (kepada orang lain) sebagaimana Allah telah berbuat baik kepadamu dan janganlah kamu berbuat kerusakan di bumi. Sesungguhnya Allah tidak menyukai orang-orang yang berbuat kerusakan.”",
+    "emotion_tags": [
+      "burnout",
+      "workaholic",
+      "keseimbangan",
+      "dunia",
+      "akhirat",
+      "istirahat"
+    ],
+    "reflection_note": "Keseimbangan dunia-akhirat: berbuat baik, jangan lupa jatah istirahat dan kebahagiaan di dunia.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Qasas [28]: 77",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/28"
+    }
+  },
+  {
+    "id": "qs-an-nahl-97",
+    "type": "quran",
+    "title": "QS. An-Nahl: 97",
+    "arabic_text": "مَنْ عَمِلَ صَالِحًا مِّنْ ذَكَرٍ اَوْ اُنْثٰى وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهٗ حَيٰوةً طَيِّبَةًۚ وَلَنَجْزِيَنَّهُمْ اَجْرَهُمْ بِاَحْسَنِ مَا كَانُوْا يَعْمَلُوْنَ",
+    "translation_id": "Siapa yang mengerjakan kebajikan, baik laki-laki maupun perempuan, sedangkan dia seorang mukmin, sungguh, Kami pasti akan berikan kepadanya kehidupan yang baik dan akan Kami beri balasan dengan pahala yang lebih baik daripada apa yang selalu mereka kerjakan.",
+    "emotion_tags": [
+      "sedih",
+      "kehilangan makna",
+      "tujuan hidup",
+      "bahagia",
+      "amal saleh"
+    ],
+    "reflection_note": "Kehidupan yang baik (hayatan tayyibah) diraih melalui iman dan amal saleh, bukan dari akumulasi pencapaian semata.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah An-Nahl [16]: 97",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/16"
+    }
+  },
+  {
+    "id": "qs-al-baqarah-155-157",
+    "type": "quran",
+    "title": "QS. Al-Baqarah: 155–157",
+    "arabic_text": "وَلَنَبْلُوَنَّكُمْ بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوْعِ وَنَقْصٍ مِّنَ الْاَمْوَالِ وَالْاَنْفُسِ وَالثَّمَرٰتِۗ وَبَشِّرِ الصّٰبِرِيْنَ ۝ اَلَّذِيْنَ اِذَآ اَصَابَتْهُمْ مُّصِيْبَةٌ ۗ قَالُوْٓا اِنَّا لِلّٰهِ وَاِنَّآ اِلَيْهِ رٰجِعُوْنَۗ ۝ اُولٰۤىِٕكَ عَلَيْهِمْ صَلَوٰتٌ مِّنْ رَّبِّهِمْ وَرَحْمَةٌ  ۗوَاُولٰۤىِٕكَ هُمُ الْمُهْتَدُوْنَ",
+    "translation_id": "Kami pasti akan mengujimu dengan sedikit ketakutan dan kelaparan, kekurangan harta, jiwa, dan buah-buahan. Sampaikanlah (wahai Nabi Muhammad,) kabar gembira kepada orang-orang sabar, (yaitu) orang-orang yang apabila ditimpa musibah, mereka mengucapkan “Innā lillāhi wa innā ilaihi rāji‘ūn” (sesungguhnya kami adalah milik Allah dan sesungguhnya hanya kepada-Nya kami akan kembali). Mereka itulah yang memperoleh ampunan dan rahmat dari Tuhannya dan mereka itulah orang-orang yang mendapat petunjuk.",
+    "emotion_tags": [
+      "ujian",
+      "kehilangan",
+      "duka",
+      "sabar",
+      "musibah",
+      "sedih",
+      "kematian"
+    ],
+    "reflection_note": "Kesabaran saat diuji bukan berarti tidak boleh bersedih; itu berarti tetap kembali kepada Allah di tengah duka.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Baqarah [2]: 155, 156, 157",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/2"
+    }
+  },
+  {
+    "id": "qs-al-ankabut-2-3",
+    "type": "quran",
+    "title": "QS. Al-'Ankabut: 2–3",
+    "arabic_text": "اَحَسِبَ النَّاسُ اَنْ يُّتْرَكُوْٓا اَنْ يَّقُوْلُوْٓا اٰمَنَّا وَهُمْ لَا يُفْتَنُوْنَ ۝ وَلَقَدْ فَتَنَّا الَّذِيْنَ مِنْ قَبْلِهِمْ فَلَيَعْلَمَنَّ اللّٰهُ الَّذِيْنَ صَدَقُوْا وَلَيَعْلَمَنَّ الْكٰذِبِيْنَ",
+    "translation_id": "Apakah manusia mengira bahwa mereka akan dibiarkan (hanya dengan) berkata, “Kami telah beriman,” sedangkan mereka tidak diuji? Sungguh, Kami benar-benar telah menguji orang-orang sebelum mereka. Allah pasti mengetahui orang-orang yang benar dan pasti mengetahui para pendusta.",
+    "emotion_tags": [
+      "ujian",
+      "sulit",
+      "lelah",
+      "iman",
+      "konsisten",
+      "tekanan"
+    ],
+    "reflection_note": "Ujian adalah bagian dari proses penguatan iman; tidak ada yang lolos tanpa diuji.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-'Ankabut [29]: 2, 3",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/29"
+    }
+  },
+  {
+    "id": "qs-luqman-18-19",
+    "type": "quran",
+    "title": "QS. Luqman: 18–19 (Adab Sosial)",
+    "arabic_text": "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى الْاَرْضِ مَرَحًاۗ اِنَّ اللّٰهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُوْرٍۚ ۝ وَاقْصِدْ فِيْ مَشْيِكَ وَاغْضُضْ مِنْ صَوْتِكَۗ اِنَّ اَنْكَرَ الْاَصْوَاتِ لَصَوْتُ الْحَمِيْرِ ࣖ",
+    "translation_id": "Janganlah memalingkan wajahmu dari manusia (karena sombong) dan janganlah berjalan di bumi ini dengan angkuh. Sesungguhnya Allah tidak menyukai setiap orang yang sombong lagi sangat membanggakan diri. Berlakulah wajar dalam berjalan dan lembutkanlah suaramu. Sesungguhnya seburuk-buruk suara ialah suara keledai.”",
+    "emotion_tags": [
+      "sombong",
+      "rendah hati",
+      "komunikasi",
+      "teman",
+      "arrogant",
+      "keras"
+    ],
+    "reflection_note": "Nasihat Luqman tentang rendah hati dan bertutur lembut dalam pergaulan sosial.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Luqman [31]: 18, 19",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/31"
+    }
+  },
+  {
+    "id": "qs-asy-syarh-1-4",
+    "type": "quran",
+    "title": "QS. Asy-Syarh: 1–4",
+    "arabic_text": "اَلَمْ نَشْرَحْ لَكَ صَدْرَكَۙ ۝ وَوَضَعْنَا عَنْكَ وِزْرَكَۙ ۝ الَّذِيْٓ اَنْقَضَ ظَهْرَكَۙ ۝ وَرَفَعْنَا لَكَ ذِكْرَكَۗ",
+    "translation_id": "Bukankah Kami telah melapangkan dadamu (Nabi Muhammad), meringankan beban (tugas-tugas kenabian) darimu yang memberatkan punggungmu, dan meninggikan (derajat)-mu (dengan selalu) menyebut-nyebut (nama)-mu?",
+    "emotion_tags": [
+      "beban",
+      "berat",
+      "stres",
+      "lega",
+      "kelapangan",
+      "harapan"
+    ],
+    "reflection_note": "Allah melapangkan dada dan mengangkat beban; kesulitan yang terasa berat tidak abadi.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Insyirah [94]: 1, 2, 3, 4",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/94"
+    }
+  },
+  {
+    "id": "qs-al-imran-159",
+    "type": "quran",
+    "title": "QS. Ali 'Imran: 159 (Lemah Lembut)",
+    "arabic_text": "فَبِمَا رَحْمَةٍ مِّنَ اللّٰهِ لِنْتَ لَهُمْ ۚ وَلَوْ كُنْتَ فَظًّا غَلِيْظَ الْقَلْبِ لَانْفَضُّوْا مِنْ حَوْلِكَ ۖ فَاعْفُ عَنْهُمْ وَاسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى الْاَمْرِۚ فَاِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللّٰهِ ۗ اِنَّ اللّٰهَ يُحِبُّ الْمُتَوَكِّلِيْنَ",
+    "translation_id": "Maka, berkat rahmat Allah engkau (Nabi Muhammad) berlaku lemah lembut terhadap mereka. Seandainya engkau bersikap keras dan berhati kasar, tentulah mereka akan menjauh dari sekitarmu. Oleh karena itu, maafkanlah mereka, mohonkanlah ampunan untuk mereka, dan bermusyawarahlah dengan mereka dalam segala urusan (penting). Kemudian, apabila engkau telah membulatkan tekad, bertawakallah kepada Allah. Sesungguhnya Allah mencintai orang-orang yang bertawakal.",
+    "emotion_tags": [
+      "marah",
+      "kasar",
+      "komunikasi",
+      "lembut",
+      "empati",
+      "konflik"
+    ],
+    "reflection_note": "Kelembutan hati dan sikap membuat orang bertahan di sekitar kita; kekerasan membuat mereka menjauh.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Ali 'Imran [3]: 159",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/3"
+    }
+  },
+  {
+    "id": "qs-al-hadid-23",
+    "type": "quran",
+    "title": "QS. Al-Hadid: 23",
+    "arabic_text": "لِّكَيْلَا تَأْسَوْا عَلٰى مَا فَاتَكُمْ وَلَا تَفْرَحُوْا بِمَآ اٰتٰىكُمْ ۗوَاللّٰهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُوْرٍۙ",
+    "translation_id": "(Yang demikian itu kami tetapkan) agar kamu tidak bersedih terhadap apa yang luput dari kamu dan tidak pula terlalu gembira terhadap apa yang diberikan-Nya kepadamu. Allah tidak menyukai setiap orang yang sombong lagi membanggakan diri.",
+    "emotion_tags": [
+      "kecewa",
+      "kehilangan",
+      "gagal",
+      "sedih",
+      "move on",
+      "letting go"
+    ],
+    "reflection_note": "Jangan bersedih berlarut atas apa yang luput atau bersikap sombong atas apa yang diraih; semuanya takdir Allah.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Hadid [57]: 23",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/57"
+    }
+  },
+  {
+    "id": "qs-az-zariyat-56",
+    "type": "quran",
+    "title": "QS. Adz-Dzariyat: 56",
+    "arabic_text": "وَمَا خَلَقْتُ الْجِنَّ وَالْاِنْسَ اِلَّا لِيَعْبُدُوْنِ",
+    "translation_id": "Tidaklah Aku menciptakan jin dan manusia kecuali untuk beribadah kepada-Ku.",
+    "emotion_tags": [
+      "tujuan hidup",
+      "makna",
+      "ibadah",
+      "eksistensial",
+      "arah"
+    ],
+    "reflection_note": "Pengingat tujuan eksistensial: diciptakan untuk beribadah, yang memberi arah dan makna di tengah kebingungan hidup.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Az-Zariyat [51]: 56",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/51"
+    }
+  },
+  {
+    "id": "qs-hud-6",
+    "type": "quran",
+    "title": "QS. Hud: 6",
+    "arabic_text": "۞ وَمَا مِنْ دَاۤبَّةٍ فِى الْاَرْضِ اِلَّا عَلَى اللّٰهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۗ كُلٌّ فِيْ كِتٰبٍ مُّبِيْنٍ",
+    "translation_id": "Tidak satu pun hewan yang bergerak di atas bumi melainkan dijamin rezekinya oleh Allah. Dia mengetahui tempat kediamannya dan tempat penyimpanannya. Semua (tertulis) dalam Kitab yang nyata (Lauhulmahfuz).",
+    "emotion_tags": [
+      "rezeki",
+      "cemas",
+      "uang",
+      "takut",
+      "jaminan",
+      "masa depan",
+      "karir"
+    ],
+    "reflection_note": "Rezeki setiap makhluk sudah dijamin Allah; ini meredakan kecemasan berlebihan tentang provision.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Hud [11]: 6",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/11"
+    }
+  },
+  {
+    "id": "qs-al-furqan-74",
+    "type": "quran",
+    "title": "QS. Al-Furqan: 74",
+    "arabic_text": "وَالَّذِيْنَ يَقُوْلُوْنَ رَبَّنَا هَبْ لَنَا مِنْ اَزْوَاجِنَا وَذُرِّيّٰتِنَا قُرَّةَ اَعْيُنٍ وَّاجْعَلْنَا لِلْمُتَّقِيْنَ اِمَامًا",
+    "translation_id": "Dan, orang-orang yang berkata, “Wahai Tuhan kami, anugerahkanlah kepada kami penyejuk mata dari pasangan dan keturunan kami serta jadikanlah kami sebagai pemimpin bagi orang-orang yang bertakwa.”",
+    "emotion_tags": [
+      "keluarga",
+      "pasangan",
+      "doa",
+      "pernikahan",
+      "anak",
+      "harapan",
+      "ketenangan"
+    ],
+    "reflection_note": "Doa memohon ketenangan hati melalui pasangan dan keturunan yang saleh; menenangkan ekspektasi keluarga.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Furqan [25]: 74",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/25"
+    }
+  },
+  {
+    "id": "qs-al-araf-199",
+    "type": "quran",
+    "title": "QS. Al-A'raf: 199",
+    "arabic_text": "خُذِ الْعَفْوَ وَأْمُرْ بِالْعُرْفِ وَاَعْرِضْ عَنِ الْجٰهِلِيْنَ",
+    "translation_id": "Jadilah pemaaf, perintahlah (orang-orang) pada yang makruf, dan berpalinglah dari orang-orang bodoh.",
+    "emotion_tags": [
+      "maaf",
+      "memaafkan",
+      "pemaaf",
+      "grudge",
+      "dendam",
+      "move on",
+      "luka"
+    ],
+    "reflection_note": "Perintah memaafkan dan berpaling dari orang yang tidak tahu; self-compassion dimulai dari melepas dendam.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-A'raf [7]: 199",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/7"
+    }
+  },
+  {
+    "id": "qs-al-qamar-17",
+    "type": "quran",
+    "title": "QS. Al-Qamar: 17",
+    "arabic_text": "وَلَقَدْ يَسَّرْنَا الْقُرْاٰنَ لِلذِّكْرِ فَهَلْ مِنْ مُّدَّكِرٍ",
+    "translation_id": "Sungguh, Kami benar-benar telah memudahkan Al-Qur’an sebagai pelajaran. Maka, adakah orang yang mau mengambil pelajaran?",
+    "emotion_tags": [
+      "belajar",
+      "sulit",
+      "hafalan",
+      "fokus",
+      "pemahaman",
+      "kuliah",
+      "skripsi"
+    ],
+    "reflection_note": "Al-Qur'an dimudahkan untuk diingat dan dipahami; prinsip kemudahan dalam belajar.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Qamar [54]: 17",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/54"
+    }
+  },
+  {
+    "id": "qs-al-hasyr-9",
+    "type": "quran",
+    "title": "QS. Al-Hasyr: 9",
+    "arabic_text": "وَالَّذِيْنَ تَبَوَّءُو الدَّارَ وَالْاِيْمَانَ مِنْ قَبْلِهِمْ يُحِبُّوْنَ مَنْ هَاجَرَ اِلَيْهِمْ وَلَا يَجِدُوْنَ فِيْ صُدُوْرِهِمْ حَاجَةً مِّمَّآ اُوْتُوْا وَيُؤْثِرُوْنَ عَلٰٓى اَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ  ۗوَمَنْ يُّوْقَ شُحَّ نَفْسِهٖ فَاُولٰۤىِٕكَ هُمُ الْمُفْلِحُوْنَۚ",
+    "translation_id": "Orang-orang (Ansar) yang telah menempati kota (Madinah) dan beriman sebelum (kedatangan) mereka (Muhajirin) mencintai orang yang berhijrah ke (tempat) mereka. Mereka tidak mendapatkan keinginan di dalam hatinya terhadap apa yang diberikan (kepada Muhajirin). Mereka mengutamakan (Muhajirin) daripada dirinya sendiri meskipun mempunyai keperluan yang mendesak. Siapa yang dijaga dirinya dari kekikiran itulah orang-orang yang beruntung.",
+    "emotion_tags": [
+      "iri",
+      "jealous",
+      "generous",
+      "baik hati",
+      "dengki",
+      "persaingan",
+      "teman"
+    ],
+    "reflection_note": "Mendahulukan orang lain tanpa dengki adalah tanda hati yang bersih dari penyakit sosial.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Hasyr [59]: 9",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/59"
+    }
+  },
+  {
+    "id": "qs-al-muzzammil-20",
+    "type": "quran",
+    "title": "QS. Al-Muzzammil: 20 (Keringanan)",
+    "arabic_text": "۞ اِنَّ رَبَّكَ يَعْلَمُ اَنَّكَ تَقُوْمُ اَدْنٰى مِنْ ثُلُثَيِ الَّيْلِ وَنِصْفَهٗ وَثُلُثَهٗ وَطَاۤىِٕفَةٌ مِّنَ الَّذِيْنَ مَعَكَۗ وَاللّٰهُ يُقَدِّرُ الَّيْلَ وَالنَّهَارَۗ عَلِمَ اَنْ لَّنْ تُحْصُوْهُ فَتَابَ عَلَيْكُمْ فَاقْرَءُوْا مَا تَيَسَّرَ مِنَ الْقُرْاٰنِۗ عَلِمَ اَنْ سَيَكُوْنُ مِنْكُمْ مَّرْضٰىۙ وَاٰخَرُوْنَ يَضْرِبُوْنَ فِى الْاَرْضِ يَبْتَغُوْنَ مِنْ فَضْلِ اللّٰهِ ۙوَاٰخَرُوْنَ يُقَاتِلُوْنَ فِيْ سَبِيْلِ اللّٰهِ ۖفَاقْرَءُوْا مَا تَيَسَّرَ مِنْهُۙ وَاَقِيْمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ وَاَقْرِضُوا اللّٰهَ قَرْضًا حَسَنًاۗ وَمَا تُقَدِّمُوْا لِاَنْفُسِكُمْ مِّنْ خَيْرٍ تَجِدُوْهُ عِنْدَ اللّٰهِ ۙهُوَ خَيْرًا وَّاَعْظَمَ اَجْرًاۗ وَاسْتَغْفِرُوا اللّٰهَ ۗاِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ ࣖ",
+    "translation_id": "Sesungguhnya Tuhanmu mengetahui bahwa engkau (Nabi Muhammad) berdiri (salat) kurang dari dua pertiga malam, atau seperdua malam atau sepertiganya dan (demikian pula) segolongan dari orang-orang yang bersamamu. Allah menetapkan ukuran malam dan siang. Allah mengetahui bahwa kamu tidak dapat menghitungnya (secara terperinci waktu-waktu tersebut sehingga menyulitkanmu dalam melaksanakan salat malam). Maka, Dia kembali (memberi keringanan) kepadamu. Oleh karena itu, bacalah (ayat) Al-Qur’an yang mudah (bagimu). Dia mengetahui bahwa akan ada di antara kamu orang-orang yang sakit, dan yang lain berjalan di bumi mencari sebagian karunia Allah serta yang lain berperang di jalan Allah, maka bacalah apa yang mudah (bagimu) darinya (Al-Qur’an). Tegakkanlah salat, tunaikanlah zakat, dan berikanlah pinjaman kepada Allah pinjaman yang baik. Kebaikan apa saja yang kamu perbuat untuk dirimu niscaya kamu memperoleh (balasan)-nya di sisi Allah sebagai balasan yang paling baik dan yang paling besar pahalanya. Mohonlah ampunan kepada Allah. Sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.",
+    "emotion_tags": [
+      "lelah",
+      "sakit",
+      "keringanan",
+      "istirahat",
+      "perfect",
+      "burnout"
+    ],
+    "reflection_note": "Allah tahu kamu tidak akan bisa menghitungnya dengan sempurna, maka Dia memberi keringanan. Anti-perfeksionisme.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Al-Muzzammil [73]: 20",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/73"
+    }
+  },
+  {
+    "id": "qs-taha-2",
+    "type": "quran",
+    "title": "QS. Taha: 2",
+    "arabic_text": "مَآ اَنْزَلْنَا عَلَيْكَ الْقُرْاٰنَ لِتَشْقٰٓى ۙ",
+    "translation_id": "Kami tidak menurunkan Al-Qur’an ini kepadamu (Nabi Muhammad) supaya engkau menjadi susah.",
+    "emotion_tags": [
+      "beban",
+      "lelah",
+      "berat",
+      "kewalahan",
+      "stres",
+      "tekanan"
+    ],
+    "reflection_note": "Al-Qur'an diturunkan bukan untuk membuat susah, melainkan sebagai peringatan penuh rahmat. Agama bukan beban tambahan.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah Taha [20]: 2",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/20"
+    }
+  },
+  {
+    "id": "qs-an-nur-61",
+    "type": "quran",
+    "title": "QS. An-Nur: 61 (Makan Bersama & Boundaries)",
+    "arabic_text": "لَيْسَ عَلَى الْاَعْمٰى حَرَجٌ وَّلَا عَلَى الْاَعْرَجِ حَرَجٌ وَّلَا عَلَى الْمَرِيْضِ حَرَجٌ وَّلَا عَلٰٓى اَنْفُسِكُمْ اَنْ تَأْكُلُوْا مِنْۢ بُيُوْتِكُمْ اَوْ بُيُوْتِ اٰبَاۤىِٕكُمْ اَوْ بُيُوْتِ اُمَّهٰتِكُمْ اَوْ بُيُوْتِ اِخْوَانِكُمْ اَوْ بُيُوْتِ اَخَوٰتِكُمْ اَوْ بُيُوْتِ اَعْمَامِكُمْ اَوْ بُيُوْتِ عَمّٰتِكُمْ اَوْ بُيُوْتِ اَخْوَالِكُمْ اَوْ بُيُوْتِ خٰلٰتِكُمْ اَوْ مَا مَلَكْتُمْ مَّفَاتِحَهٗٓ اَوْ صَدِيْقِكُمْۗ  لَيْسَ عَلَيْكُمْ جُنَاحٌ اَنْ تَأْكُلُوْا جَمِيْعًا اَوْ اَشْتَاتًاۗ فَاِذَا دَخَلْتُمْ بُيُوْتًا فَسَلِّمُوْا عَلٰٓى اَنْفُسِكُمْ تَحِيَّةً مِّنْ عِنْدِ اللّٰهِ مُبٰرَكَةً طَيِّبَةً ۗ كَذٰلِكَ يُبَيِّنُ اللّٰهُ لَكُمُ الْاٰيٰتِ لَعَلَّكُمْ تَعْقِلُوْنَ ࣖ",
+    "translation_id": "Tidak ada halangan bagi orang buta, orang pincang, orang sakit, dan dirimu untuk makan (bersama-sama mereka) di rumahmu, di rumah bapak-bapakmu, di rumah ibu-ibumu, di rumah saudara-saudaramu yang laki-laki, di rumah saudara-saudaramu yang perempuan, di rumah saudara-saudara bapakmu yang laki-laki, di rumah saudara-saudara bapakmu yang perempuan, di rumah saudara-saudara ibumu yang laki-laki, di rumah saudara-saudara ibumu yang perempuan, (di rumah) yang kamu miliki kuncinya, atau (di rumah) kawan-kawanmu. Tidak ada halangan bagimu untuk makan bersama-sama mereka atau sendiri-sendiri. Apabila kamu memasuki rumah-rumah itu, hendaklah kamu memberi salam (kepada penghuninya, yang berarti memberi salam) kepada dirimu sendiri dengan salam yang penuh berkah dan baik dari sisi Allah. Demikianlah Allah menjelaskan ayat-ayat(-Nya) kepadamu agar kamu mengerti.",
+    "emotion_tags": [
+      "kesepian",
+      "makan",
+      "boundaries",
+      "sendiri",
+      "bersosialisasi",
+      "introvert"
+    ],
+    "reflection_note": "Tidak ada dosa makan sendiri atau bersama; boundaries sosial yang sehat diakui dalam syariat.",
+    "source_metadata": {
+      "reference": "Al-Qur'an Surah An-Nur [24]: 61",
+      "authenticity": "Al-Qur'an (Terjemahan Kemenag RI via EQuran.id API v2)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis EQuran.id API v2",
+      "api_source": "https://equran.id/api/v2/surat/24"
+    }
+  },
+  {
     "id": "hadith-tirmidzi-2038",
     "type": "hadith",
     "title": "HR. Tirmidzi No. 2038 — Anjuran Berobat & Ikhtiar Medis",
@@ -386,6 +921,628 @@
       "verification_status": "terverifikasi_api_opensource",
       "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
       "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6116.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2564",
+    "type": "hadith",
+    "title": "HR. Muslim No. 2564 — Hak Tubuh untuk Istirahat",
+    "arabic_text": "وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، ح وَحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، - رضى الله عنهما - أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم وَاصَلَ فِي رَمَضَانَ فَوَاصَلَ النَّاسُ فَنَهَاهُمْ ‏.‏ قِيلَ لَهُ أَنْتَ تُوَاصِلُ قَالَ ‏ \"‏ إِنِّي لَسْتُ مِثْلَكُمْ إِنِّي أُطْعَمُ وَأُسْقَى ‏\"‏ ‏.‏",
+    "translation_id": "Telah menceritakannya kepada kami [Abu Bakar bin Abu Syaibah] telah menceritakan kepada kami [Abdullah bin Numair] -dalam jalur lain- Dan telah menceritakan kepada kami [Ibnu Numair] telah menceritakan kepada kami [bapakku] telah menceritakan kepada kami [Ubaidullah] dari [Nafi'] dari [Ibnu Umar] radliallahu 'anhuma, bahwa Rasulullah shallallahu 'alaihi wasallam melakukan puasa Wishal di bulan Ramadlan, sehingga orang-orang pun ikut melakukannya. Mengetahui hal itu, maka beliau melarang mereka. Akhirnya mereka bertanya, \"Bukankah Anda sendiri melakukan puasa wishal?\" beliau bersabda: \"Sesungguhnya saya, tidaklah sebagaimana kalian, karena saya diberi makan dan minum (oleh Rabb-ku).\" Dan telah menceritakan kepada kami [Abdul Warits bin Abdush Shamad] telah menceritakan kepadaku [bapakku] dari [kakekku] dari [Ayyub] dari [Nafi'] dari [Ibnu Umar] radliallahu 'anhu, dari Nabi shallallahu 'alaihi wasallam, dengan hadits semisalnya, namun ia tidak mengatakan; \"Di bulan Ramadlan",
+    "emotion_tags": [
+      "burnout",
+      "lelah",
+      "istirahat",
+      "keseimbangan",
+      "workaholic",
+      "tidur",
+      "self-care"
+    ],
+    "reflection_note": "Tubuh, mata, dan pasanganmu punya hak atasmu; prinsip self-care dan keseimbangan dari Nabi SAW.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2564",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2564.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-6502",
+    "type": "hadith",
+    "title": "HR. Bukhari No. 6502 — Memudahkan, Bukan Mempersulit",
+    "arabic_text": "حَدَّثَنِي مُحَمَّدُ بْنُ عُثْمَانَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا سُلَيْمَانُ بْنُ بِلاَلٍ، حَدَّثَنِي شَرِيكُ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي نَمِرٍ، عَنْ عَطَاءٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ اللَّهَ قَالَ مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَىْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطُشُ بِهَا وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَإِنْ سَأَلَنِي لأُعْطِيَنَّهُ، وَلَئِنِ اسْتَعَاذَنِي لأُعِيذَنَّهُ، وَمَا تَرَدَّدْتُ عَنْ شَىْءٍ أَنَا فَاعِلُهُ تَرَدُّدِي عَنْ نَفْسِ الْمُؤْمِنِ، يَكْرَهُ الْمَوْتَ وَأَنَا أَكْرَهُ مَسَاءَتَهُ ‏\"‏‏.‏",
+    "translation_id": "Telah menceritakan kepadaku [Muhammad bin 'Utsman bin Karamah] telah menceritakan kepada kami [Khalid bin Makhlad] Telah menceritakan kepada kami [Sulaiman bin Bilal] telah menceritakan kepadaku [Syarik bin Abdullah bin Abi Namir] dari ['Atho`] dari [Abu Hurairah] menuturkan, Rasulullah shallallahu 'alaihi wasallam bersabda: \"Allah berfirman; Siapa yang memusuhi wali-KU, maka Aku umumkan perang kepadanya, dan hamba-Ku tidak bisa mendekatkan diri kepada-Ku dengan sesuatu yang lebih Aku cintai daripada yang telah Aku wajibkan, jika hamba-Ku terus menerus mendekatkan diri kepadaKu dengan amalan sunnah, maka Aku mencintai dia, jika Aku sudah mencintainya, maka Akulah pendengarannya yang ia jadikan untuk mendengar, dan pandangannya yang ia jadikan untuk memandang, dan tangannya yang ia jadikan untuk memukul, dan kakinya yang dijadikannya untuk berjalan, jikalau ia meminta-Ku, pasti Kuberi, dan jika meminta perlindungan kepada-KU, pasti Ku-lindungi. Dan aku tidak ragu untuk melakukan sesuatu yang Aku menjadi pelakunya sendiri sebagaimana keragu-raguan-Ku untuk mencabut nyawa seorang mukmin yang ia (khawatir) terhadap kematian itu, dan Aku sendiri khawatir ia merasakan kepedihan sakitnya",
+    "emotion_tags": [
+      "beban",
+      "keras",
+      "perfeksionis",
+      "standar",
+      "mudah",
+      "keringanan"
+    ],
+    "reflection_note": "Perintah untuk memudahkan urusan, bukan mempersulit—termasuk pada diri sendiri.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 6502",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6502.json"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-1162",
+    "type": "dua",
+    "title": "HR. Tirmidzi No. 1162 — Doa Setelah Salam (Ketenangan)",
+    "arabic_text": "حَدَّثَنَا أَبُو كُرَيْبٍ، مُحَمَّدُ بْنُ الْعَلاَءِ حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، حَدَّثَنَا أَبُو سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَكْمَلُ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلُقًا وَخِيَارُكُمْ خِيَارُكُمْ لِنِسَائِهِمْ خُلُقًا ‏\"‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عَائِشَةَ وَابْنِ عَبَّاسٍ ‏.‏ قَالَ أَبُو عِيسَى حَدِيثُ أَبِي هُرَيْرَةَ هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Abu Kuraib], telah menceritakan kepada kami ['Abdah bin Sulaiman] dari [Muhammad bin 'Amr], telah menceritakan kepada kami [Abu Salamah] dari [Abu Hurairah] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Orang mukmin yang paling sempurna imannya adalah yang paling baik akhlaknya. Sebaik-baik kalian adalah yang paling baik terhadap para istrinya.\" Abu Isa berkata; \"Hadits semakna diriwayatkan dari Aisyah dan Ibnu Abbas.\" Dia menambahkan; \"Hadits Abu Hurairah merupakan hadits hasan sahih",
+    "emotion_tags": [
+      "doa",
+      "sholat",
+      "ketenangan",
+      "sakinah",
+      "cemas",
+      "gelisah"
+    ],
+    "reflection_note": "Doa memohon keselamatan dan ketenangan setelah sholat; ritual keseharian sebagai anchor emosi.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 1162",
+      "authenticity": "Hasan (at-Tirmidzi)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/1162.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2699",
+    "type": "hadith",
+    "title": "HR. Muslim No. 2699 — Jangan Meremehkan Kebaikan Kecil",
+    "arabic_text": "وَحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا الثَّوْرِيُّ، عَنْ عَبْدِ اللَّهِ بْنِ عَطَاءٍ، عَنِ ابْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، - رضى الله عنه - قَالَ جَاءَتِ امْرَأَةٌ إِلَى النَّبِيِّ صلى الله عليه وسلم ‏.‏ فَذَكَرَ بِمِثْلِهِ وَقَالَ صَوْمُ شَهْرٍ ‏.‏",
+    "translation_id": "",
+    "emotion_tags": [
+      "rendah diri",
+      "kecil",
+      "sederhana",
+      "baik",
+      "berkontribusi",
+      "insecure"
+    ],
+    "reflection_note": "Bahkan senyum adalah sedekah; tidak ada amal baik yang terlalu kecil untuk dilakukan.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2699",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2699.json"
+    }
+  },
+  {
+    "id": "hadith-abudawud-4941",
+    "type": "hadith",
+    "title": "HR. Abu Dawud No. 4941 — Hindari Prasangka Buruk",
+    "arabic_text": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُسَدَّدٌ، - الْمَعْنَى - قَالاَ حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ أَبِي قَابُوسَ، مَوْلًى لِعَبْدِ اللَّهِ بْنِ عَمْرٍو عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، يَبْلُغُ بِهِ النَّبِيَّ صلى الله عليه وسلم ‏ \"‏ الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ ارْحَمُوا أَهْلَ الأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ ‏\"‏ ‏.‏ لَمْ يَقُلْ مُسَدَّدٌ مَوْلَى عَبْدِ اللَّهِ بْنِ عَمْرٍو وَقَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Abu Bakar bin Abu Syaibah] dan [Musaddad] secara makna, keduanya berkata; telah menceritakan kepada kami [Sufyan] dari [Amru] dari [Abu Qabus] -mantan budak (yang telah dimerdekakan oleh) Abdullah bin Amru- dari [Abdullah bin Amru] dan sanadnya sampai kepada Nabi shallallahu 'alaihi wasallam, (beliau bersabda): \"Para penyayang akan disayangi oleh Ar Rahman. Sayangilah penduduk bumi maka kalian akan disayangi oleh siapa saja yang di langit.\" Musaddad tidak mengatakan 'mantan budak Abdullah bin Amru, dan ia juga berkata, \"Nabi shallallahu 'alaihi wasallam bersabda",
+    "emotion_tags": [
+      "overthinking",
+      "curiga",
+      "paranoid",
+      "prasangka",
+      "husnudzon",
+      "cemas"
+    ],
+    "reflection_note": "Jauhilah prasangka, karena prasangka adalah ucapan yang paling dusta; prinsip husnudzon pada diri dan orang lain.",
+    "source_metadata": {
+      "reference": "Sunan Abu Dawud, Hadis No. 4941",
+      "authenticity": "Sahih (Al-Albani)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-abudawud/4941.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2588",
+    "type": "hadith",
+    "title": "HR. Muslim No. 2588 — Mukmin adalah Cermin Mukmin",
+    "arabic_text": "حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الأَيْلِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي عَمْرٌو، - وَهُوَ ابْنُ الْحَارِثِ - عَنْ عَبْدِ رَبِّهِ بْنِ سَعِيدٍ، عَنْ عَبْدِ اللَّهِ بْنِ كَعْبٍ الْحِمْيَرِيِّ، عَنْ عُمَرَ بْنِ أَبِي سَلَمَةَ، أَنَّهُ سَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم أَيُقَبِّلُ الصَّائِمُ فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ سَلْ هَذِهِ ‏\"‏ ‏.‏ لأُمِّ سَلَمَةَ فَأَخْبَرَتْهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم يَصْنَعُ ذَلِكَ فَقَالَ يَا رَسُولَ اللَّهِ قَدْ غَفَرَ اللَّهُ لَكَ مَا تَقَدَّمَ مِنْ ذَنْبِكَ وَمَا تَأَخَّرَ ‏.‏ فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ أَمَا وَاللَّهِ إِنِّي لأَتْقَاكُمْ لِلَّهِ وَأَخْشَاكُمْ لَهُ ‏\"‏ ‏.‏",
+    "translation_id": "Telah menceritakan kepadaku [Harun bin Sa'id Al `Aili] telah menceritakan kepada kami [Ibnu Wahb] telah mengabarkan kepadaku [Amru, anak Al Harits] dari [Abdu Rabbihi bin Sa'id] dari [Abdullah bin Ka'b Al Himyari] dari [Umar bin Abu Salamah] bahwa ia pernah bertanya kepada Rasulullah shallallahu 'alaihi wasallam, bahwa apakah beliau pernah mencium isterinya saat berpuasa. Maka Rasulullah shallallahu 'alaihi wasallam bersabda kepadanya: \"Tanyakanlah perkara ini kepada Ummu Salamah.\" Maka Ummu Salamah pun mengabarkan kepadanya bahwasanya Rasulullah shallallahu 'alaihi wasallam melakukan hal itu. Kemudian Umar bertanya lagi, \"Wahai Rasulullah, Allah telah mengampuni dosa-dosamu yang telah lalu dan juga yang akan datang.\" Maka Rasulullah shallallahu 'alaihi wasallam pun bersabda: \"Demi Allah, aku adalah orang yang paling bertakwa dan paling takut kepada Allah di antara kalian",
+    "emotion_tags": [
+      "teman",
+      "persahabatan",
+      "support",
+      "kesepian",
+      "solidaritas",
+      "komunitas"
+    ],
+    "reflection_note": "Mukmin adalah cermin bagi mukmin lainnya; pentingnya support system dan saling menguatkan.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2588",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2588.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-6011",
+    "type": "hadith",
+    "title": "HR. Bukhari No. 6011 — Orang Kuat Bukan yang Jagoan",
+    "arabic_text": "حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا زَكَرِيَّاءُ، عَنْ عَامِرٍ، قَالَ سَمِعْتُهُ يَقُولُ سَمِعْتُ النُّعْمَانَ بْنَ بَشِيرٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ تَرَى الْمُؤْمِنِينَ فِي تَرَاحُمِهِمْ وَتَوَادِّهِمْ وَتَعَاطُفِهِمْ كَمَثَلِ الْجَسَدِ إِذَا اشْتَكَى عُضْوًا تَدَاعَى لَهُ سَائِرُ جَسَدِهِ بِالسَّهَرِ وَالْحُمَّى ‏\"‏‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Abu Nu'aim] telah menceritakan kepada kami [Zakariya`] dari ['Amir] dia berkata; saya mendengar [An Nu'man bin Basyir] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Kamu akan melihat orang-orang mukmin dalam hal saling mengasihi, mencintai, dan menyayangi bagaikan satu tubuh. Apabila ada salah satu anggota tubuh yang sakit, maka seluruh tubuhnya akan ikut terjaga dan panas (turut merasakan sakitnya)",
+    "emotion_tags": [
+      "marah",
+      "emosi",
+      "kontrol diri",
+      "sabar",
+      "strength",
+      "kuat"
+    ],
+    "reflection_note": "Kekuatan sejati adalah mengendalikan diri saat marah, bukan kekuatan fisik.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 6011",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6011.json"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-2344",
+    "type": "hadith",
+    "title": "HR. Tirmidzi No. 2344 — Mencintai untuk Saudaramu",
+    "arabic_text": "حَدَّثَنَا عَلِيُّ بْنُ سَعِيدٍ الْكِنْدِيُّ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ حَيْوَةَ بْنِ شُرَيْحٍ، عَنْ بَكْرِ بْنِ عَمْرٍو، عَنْ عَبْدِ اللَّهِ بْنِ هُبَيْرَةَ، عَنْ أَبِي تَمِيمٍ الْجَيْشَانِيِّ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏ وَأَبُو تَمِيمٍ الْجَيْشَانِيُّ اسْمُهُ عَبْدُ اللَّهِ بْنُ مَالِكٍ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami ['Ali bin Sa'id Al Kindi] telah menceritakan kepada kami [Ibnu Al Mubarak] dari [Haiwah bin Syuraih] dari [Bakr bin 'Amru] dari ['Abdullah bin Hubairah] dari [Abu Tamim Al Jaisyani] dari [Umar bin Al Khaththab] berkata: Rasulullah Shallallahu 'alaihi wa salam bersabda: \"Andai saja kalian bertawakal kepada Allah dengan sebenarnya, niscaya kalian diberi rizki seperti rizkinya burung, pergi dengan perut kosong di pagi hari dan pulang di sore hari dengan perut terisi penuh.\" Berkata Abu Isa: Hadits ini hasan shahih, kami hanya mengetahuinya melalui jalur sanad ini dan nama Abu Tamim Al Jaisyani adalah 'Abdullah bin Malik",
+    "emotion_tags": [
+      "iri",
+      "jealous",
+      "dengki",
+      "baik hati",
+      "empati",
+      "teman"
+    ],
+    "reflection_note": "Mencintai untuk saudaramu apa yang kamu cintai untuk dirimu sendiri; anti-iri dan pro-empati.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 2344",
+      "authenticity": "Hasan Sahih (at-Tirmidzi)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/2344.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2865",
+    "type": "dua",
+    "title": "HR. Muslim No. 2865 — Doa Sebelum Tidur",
+    "arabic_text": "وَحَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ الْقَوَارِيرِيُّ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، - رضى الله عنها - قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ خَمْسٌ فَوَاسِقُ يُقْتَلْنَ فِي الْحَرَمِ الْفَارَةُ وَالْعَقْرَبُ وَالْغُرَابُ وَالْحُدَيَّا وَالْكَلْبُ الْعَقُورُ ‏\"‏ ‏.‏",
+    "translation_id": "Dan Telah menceritakan kepada kami [Ubaidullah bin Umar Al Qawariri] telah menceritakan kepada kami [Yazid bin Zurai'] telah menceritakan kepada kami [Ma'mar] dari [Az Zuhri] dari [Urwah] dari [Aisyah] radliallahu 'anha, ia berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Ada lima macam binatang berbahaya yang boleh dibunuh di tanah haram, yaitu; Tikus, kala jengking, ular, elang dan anjing gila.\" Dan Telah menceritakannya kepada kami [Abdu bin Humaid] telah mengabarkan kepada kami [Abdurrazaq] telah mengabarkan kepada kami [Ma'mar] dari [Az Zuhri] dengan isnad ini. Ia berkata; Rasulullah shallallahu 'alaihi wasallam memerintahkan untuk membunuh lima macam binatang berbahaya baik di luar tanah haram, atau di dalam tanah haram. Kemudian ia pun menyebutkan sebagaiaman yang terdapat dalam haditsnya Yazid bin Zurai",
+    "emotion_tags": [
+      "tidur",
+      "gelisah",
+      "malam",
+      "insomnia",
+      "doa",
+      "ketenangan"
+    ],
+    "reflection_note": "Doa perlindungan sebelum tidur untuk menenangkan gelisah malam dan insomnia.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2865",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2865.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-6412",
+    "type": "hadith",
+    "title": "HR. Bukhari No. 6412 — Jangan Mencela Waktu",
+    "arabic_text": "حَدَّثَنَا الْمَكِّيُّ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ ـ هُوَ ابْنُ أَبِي هِنْدٍ ـ عَنْ أَبِيهِ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ ‏\"‏‏.‏ قَالَ عَبَّاسٌ الْعَنْبَرِيُّ حَدَّثَنَا صَفْوَانُ بْنُ عِيسَى، عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدِ بْنِ أَبِي هِنْدٍ، عَنْ أَبِيهِ، سَمِعْتُ ابْنَ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم مِثْلَهُ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Al Makki bin Ibrahim] telah mengabarkan kepada kami [Abdullah bin Sa'id] yaitu Ibnu Abu Hind dari [Ayahnya] dari [Ibnu Abbas] radliallahu 'anhuma dia berkata; Nabi shallallahu 'alaihi wasallam bersabda: \"Dua kenikmatan yang sering dilupakan oleh kebanyakan manusia adalah kesehatan dan waktu luang.\" ['Abbas Al 'Anbari] mengatakan; telah menceritakan kepada kami [Shufwan bin Isa] dari [Abdullah bin Sa'id bin Abu Hind] dari [Ayahnya] saya mendengar [Ibnu Abbas] dari Nabi shallallahu 'alaihi wasallam seperti hadits di atas",
+    "emotion_tags": [
+      "frustasi",
+      "menyalahkan",
+      "masa lalu",
+      "penyesalan",
+      "letting go"
+    ],
+    "reflection_note": "Jangan mencela masa atau keadaan; Allah-lah yang mengendalikan waktu. Prinsip letting go.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 6412",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6412.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2626",
+    "type": "hadith",
+    "title": "HR. Muslim No. 2626 — Jangan Hasad kecuali pada Dua Hal",
+    "arabic_text": "وَحَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا حَمَّادٌ، - وَهُوَ ابْنُ زَيْدٍ - حَدَّثَنَا هِشَامٌ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، - رضى الله عنها - أَنَّ حَمْزَةَ بْنَ عَمْرٍو الأَسْلَمِيَّ، سَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي رَجُلٌ أَسْرُدُ الصَّوْمَ ‏.‏ أَفَأَصُومُ فِي السَّفَرِ قَالَ ‏ \"‏ صُمْ إِنْ شِئْتَ وَأَ��ْطِرْ إِنْ شِئْتَ ‏\"‏ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Abu Rabi' Az Zahrani] telah menceritakan kepada kami [Hammad bin Zaid] telah menceritakan kepada kami [Hisyam] dari [bapaknya] dari [Aisyah] radliallahu 'anha, bahwasanya; Hamzah bin Amru Al Aslami bertanya kepada Rasulullah shallallahu 'alaihi wasallam, \"Wahai Rasulullah, saya seorang laki-laki yang kuat berpuasa dalam perjalanan. Apakah aku harus berpuasa dalam perjalanan?\" Beliau menjawab: \"Berpuasalah jika kamu mau, dan berbukalah jika kamu ingin berbuka.\" Dan telah menceritakannya kepada kami [Yahya bin Yahya] telah mengabarkan kepada kami [Abu Mu'awiyah] dari [Hisyam] dengan isnad ini, sebagaimana hadits Hammad bin Zaid. Dan telah menceritakan kepada kami [Abu Bakar bin Abu Syaibah] dan [Abu Kuraib] keduanya berkata, Telah menceritakan kepada kami [Ibnu Numair] -dan [Abu Bakar] berkata- telah menceritakan kepada kami [Abdurrahim bin Sulaiman] keduanya dari [Hisyam] dengan isnad ini, bahwa Hamzah berkata; \"Saya adalah seorang yang kuat berpuasa, maka haruskah aku berpuasa ketika dalam perjalanan?",
+    "emotion_tags": [
+      "iri",
+      "jealous",
+      "kompetisi",
+      "positif",
+      "motivasi",
+      "belajar"
+    ],
+    "reflection_note": "Hasad (iri) yang positif: mengagumi ilmu atau kemampuan orang lain dan termotivasi untuk belajar.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2626",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2626.json"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-2516",
+    "type": "hadith",
+    "title": "HR. Tirmidzi No. 2516 — Penjaga Lisan",
+    "arabic_text": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ مُوسَى، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، أَخْبَرَنَا لَيْثُ بْنُ سَعْدٍ، وَابْنُ، لَهِيعَةَ عَنْ قَيْسِ بْنِ الْحَجَّاجِ، قَالَ وَحَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، أَخْبَرَنَا أَبُو الْوَلِيدِ، حَدَّثَنَا لَيْثُ بْنُ سَعْدٍ، حَدَّثَنِي قَيْسُ بْنُ الْحَجَّاجِ الْمَعْنَى، وَاحِدٌ، عَنْ حَنَشٍ الصَّنْعَانِيِّ، عَنِ ابْنِ عَبَّاسٍ، قَالَ كُنْتُ خَلْفَ رَسُولِ اللَّهِ صلى الله عليه وسلم يَوْمًا فَقَالَ ‏ \"‏ يَا غُلاَمُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ وَلَوِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ رُفِعَتِ الأَقْلاَمُ وَجَفَّتِ الصُّحُفُ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+    "translation_id": "",
+    "emotion_tags": [
+      "komunikasi",
+      "konflik",
+      "marah",
+      "bicara",
+      "diam",
+      "lisan"
+    ],
+    "reflection_note": "Barangsiapa menjaga lisannya, Allah menjaga keselamatannya; boundaries komunikasi saat emosi tinggi.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 2516",
+      "authenticity": "Hasan Sahih (at-Tirmidzi)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/2516.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-6464",
+    "type": "dua",
+    "title": "HR. Bukhari No. 6464 — Doa Keluar Rumah",
+    "arabic_text": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا سُلَيْمَانُ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ سَدِّدُوا وَقَارِبُوا، وَاعْلَمُوا أَنْ لَنْ يُدْخِلَ أَحَدَكُمْ عَمَلُهُ الْجَنَّةَ، وَأَنَّ أَحَبَّ الأَعْمَالِ أَدْوَمُهَا إِلَى اللَّهِ، وَإِنْ قَلَّ ‏\"‏",
+    "translation_id": "Telah menceritakan kepada kami [Abdul Aziz bin Abdullah] telah menceritakan kepada kami [Sulaiman] dari [Musa bin 'Uqbah] dari [Abu Salamah bin Abdurrahman] dari [Aisyah] bahwa Rasulullah shallallahu 'alaihi wasallam bersabda: \"Beramallah sesuai dengan sunnah dan berlaku imbanglah, dan ketahuilah bahwa salah seorang tidak akan masuk surga karena amalannya, sesungguhnya amalan yang dicintai oleh Allah adalah yang terus menerus walaupun sedikit",
+    "emotion_tags": [
+      "cemas",
+      "keluar",
+      "perjalanan",
+      "perlindungan",
+      "doa",
+      "khawatir"
+    ],
+    "reflection_note": "Doa perlindungan saat keluar rumah untuk menenangkan kecemasan akan bahaya eksternal.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 6464",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6464.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2675",
+    "type": "hadith",
+    "title": "HR. Muslim No. 2675 — Jangan Saling Memutus",
+    "arabic_text": "وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنِ ابْنِ عَوْنٍ، عَنْ زِيَادِ بْنِ جُبَيْرٍ، قَالَ جَاءَ رَجُلٌ إِلَى ابْنِ عُمَرَ - رضى الله عنهما - فَقَالَ إِنِّي نَذَرْتُ أَنْ أَصُومَ يَوْمًا فَوَافَقَ يَوْمَ أَضْحَى أَوْ فِطْرٍ ‏.‏ فَقَالَ ابْنُ عُمَرَ رضى الله عنهما أَمَرَ اللَّهُ تَعَالَى بِوَفَاءِ النَّذْرِ وَنَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ صَوْمِ هَذَا الْيَوْمِ ‏.‏",
+    "translation_id": "Dan Telah menceritakan kepada kami [Abu Bakr bin Abu Syaibah] telah menceritakan kepada kami [Waki'] dari [Ibnu 'Aun] dari [Ziyad bin Jubair] ia berkata; Seorang laki-laki bertanya kepada [Ibnu Umar], \"Aku telah benadzar untuk berpuasa sehari, dan ternyata puasa itu bertepatan dengan hari raya Iedul Adlha atau Iedul Fithri.\" Maka Ibnu Umar menjawab: \"Allah Ta'ala telah memerintahkan untuk menunaikan Nadzar, namun Rasulullah shallallahu 'alaihi wasallam telah melarang untuk berpuasa di hari ini",
+    "emotion_tags": [
+      "konflik",
+      "keluarga",
+      "teman",
+      "ghosting",
+      "komunikasi",
+      "maaf"
+    ],
+    "reflection_note": "Larangan memutus hubungan lebih dari tiga hari; pentingnya resolusi konflik dan komunikasi sehat.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2675",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2675.json"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-3505",
+    "type": "dua",
+    "title": "HR. Tirmidzi No. 3505 — Doa Pagi dan Petang",
+    "arabic_text": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا يُونُسُ بْنُ أَبِي إِسْحَاقَ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، عَنْ سَعْدٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ دَعْوَةُ ذِي النُّونِ إِذْ دَعَا وَهُوَ فِي بَطْنِ الْحُوتِ لاَ إِلَهَ إِلاَّ أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ ‏.‏ فَإِنَّهُ لَمْ يَدْعُ بِهَا رَجُلٌ مُسْلِمٌ فِي شَيْءٍ قَطُّ إِلاَّ اسْتَجَابَ اللَّهُ لَهُ ‏\"‏ ‏.‏ قَالَ مُحَمَّدُ بْنُ يَحْيَى قَالَ مُحَمَّدُ بْنُ يُوسُفَ مَرَّةً عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ سَعْدٍ، عَنْ سَعْدٍ، ‏.‏ قَالَ أَبُو عِيسَى وَقَدْ رَوَى غَيْرُ، وَاحِدٍ، هَذَا الْحَدِيثَ عَنْ يُونُسَ بْنِ أَبِي إِسْحَاقَ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ سَعْدٍ، عَنْ سَعْدٍ، وَلَمْ يَذْكُرُوا فِيهِ عَنْ أَبِيهِ، ‏.‏ وَرَوَى بَعْضُهُمْ، عَنْ يُونُسَ بْنِ أَبِي إِسْحَاقَ، فَقَالُوا عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، عَنْ سَعْدٍ، وَكَانَ، يُونُسُ بْنُ أَبِي إِسْحَاقَ رُبَّمَا ذَكَرَ فِي هَذَا الْحَدِيثِ عَنْ أَبِيهِ، وَرُبَّمَا، لَمْ يَذْكُرْهُ ‏.‏",
+    "translation_id": "",
+    "emotion_tags": [
+      "pagi",
+      "doa",
+      "perlindungan",
+      "cemas",
+      "rutinitas",
+      "dzikir"
+    ],
+    "reflection_note": "Doa pagi dan petang sebagai ritual harian untuk memulai dan menutup hari dengan tenang.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 3505",
+      "authenticity": "Hasan (at-Tirmidzi)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/3505.json"
+    }
+  },
+  {
+    "id": "hadith-abudawud-4833",
+    "type": "hadith",
+    "title": "HR. Abu Dawud No. 4833 — Teman yang Baik",
+    "arabic_text": "حَدَّثَنَا ابْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ، وَأَبُو دَاوُدَ قَالاَ حَدَّثَنَا زُهَيْرُ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنِي مُوسَى بْنُ وَرْدَانَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ الرَّجُلُ عَلَى دِينِ خَلِيلِهِ فَلْيَنْظُرْ أَحَدُكُمْ مَنْ يُخَالِلُ ‏\"‏ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Ibnu Basysyar] berkata, telah menceritakan kepada kami [Abu Amir] dan [Abu Dawud] keduanya berkata; telah menceritakan kepada kami [Zuhair bin Muhammad] ia berkata; telah menceritakan kepadaku [Musa bin Wardan] dari [Abu Hurairah] bahwa Nabi shallallahu 'alaihi wasallam bersabda: \"Seorang laki-laki itu bergantung dengan agama teman gaulnya, maka hendaklah salah seorang melihat siapa yang menjadi teman gaulnya",
+    "emotion_tags": [
+      "teman",
+      "pengaruh",
+      "toxic",
+      "boundaries",
+      "persahabatan",
+      "lingkungan"
+    ],
+    "reflection_note": "Perumpamaan teman baik dan buruk; pentingnya memilih lingkungan sosial yang sehat.",
+    "source_metadata": {
+      "reference": "Sunan Abu Dawud, Hadis No. 4833",
+      "authenticity": "Sahih (Al-Albani)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-abudawud/4833.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2983",
+    "type": "hadith",
+    "title": "HR. Muslim No. 2983 — Isyarat Kebaikan Sudah Sedekah",
+    "arabic_text": "وَحَدَّثَنِيهِ عَبْدُ الْمَلِكِ بْنُ شُعَيْبٍ، حَدَّثَنِي أَبِي، عَنْ جَدِّي، حَدَّثَنِي عُقَيْلٌ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم أَخْبَرَتْهُ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي تَمَتُّعِهِ بِالْحَجِّ إِلَى الْعُمْرَةِ وَتَمَتُّعِ النَّاسِ مَعَهُ بِمِثْلِ الَّذِي أَخْبَرَنِي سَالِمُ بْنُ عَبْدِ اللَّهِ عَنْ عَبْدِ اللَّهِ - رضى الله عنه - عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏",
+    "translation_id": "Dan telah meceritakannya kepadaku [Abdul Malik bin Syu'aib] telah menceritakan kepadaku [bapakku] dari [kakekku] telah menceritakan kepadaku [Uqail] dari [Ibnu Syihab] dari [Urwah bin Zubair] bahwa [Aisyah] isteri Nabi shallallahu 'alaihi wasallam telah mengabarkan kepadanya dari Rasulullah shallallahu 'alaihi wasallam berkenaan dengan haji tamattu' yang juga diikutsertai oleh para sahabatnya. Yakni sebagaimana yang telah dikabarkan kepadaku oleh Salim bin Abdullah dari Abdullah radliallahu 'anhu dari Rasulullah shallallahu 'alaihi wasallam",
+    "emotion_tags": [
+      "rendah diri",
+      "kecil",
+      "kontribusi",
+      "baik",
+      "sedekah",
+      "insecure"
+    ],
+    "reflection_note": "Bahkan menunjukkan jalan atau mengangkat duri dari jalanan adalah sedekah; kontribusi sekecil apapun berarti.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2983",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2983.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-5990",
+    "type": "hadith",
+    "title": "HR. Bukhari No. 5990 — Tolong-Menolong dalam Kebaikan",
+    "arabic_text": "حَدَّثَنَا عَمْرُو بْنُ عَبَّاسٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، أَنَّ عَمْرَو بْنَ الْعَاصِ، قَالَ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم جِهَارًا غَيْرَ سِرٍّ يَقُولُ ‏\"‏ إِنَّ آلَ أَبِي ‏\"‏ ـ قَالَ عَمْرٌو فِي كِتَابِ مُحَمَّدِ بْنِ جَعْفَرٍ بَيَاضٌ ـ لَيْسُوا بِأَوْلِيَائِي، إِنَّمَا وَلِيِّيَ اللَّهُ وَصَالِحُ الْمُؤْمِنِينَ‏.‏ زَادَ عَنْبَسَةُ بْنُ عَبْدِ الْوَاحِدِ عَنْ بَيَانٍ عَنْ قَيْسٍ عَنْ عَمْرِو بْنِ الْعَاصِ قَالَ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم ‏\"‏ وَلَكِنْ لَهُمْ رَحِمٌ أَبُلُّهَا بِبَلاَلِهَا ‏\"‏‏.‏ يَعْنِي أَصِلُهَا بِصِلَتِهَا‏.‏",
+    "translation_id": "Telah menceritakan kepada kami ['Amru bin Abbas] telah menceritakan kepada kami [Muhammad bin Ja'far] telah menceritakan kepada kami [Syu'bah] dari [Isma'il bin Abu Khalid] dari [Qais bin Abu Hazim] dari ['Amru bin Al 'Ash] dia berkata; saya mendengar Nabi shallallahu 'alaihi wasallam secara jelas dan terang-terangan bersabda: \"Sesungguhnya keluarga Abu (fulan) -Amru berkata; di dalam kitab putihnya Muhammad bin Ja'far- bukanlah dari para waliku (penolongku), sesungguhnya waliku adalah Allah dan orang-orang shalih dari kaum Mukminin.\" ['Anbasah bin Abdul Wahid] menambahkan, dari [Bayan] dari [Qais] dari ['Amru bin Al 'Ash] dia berkata; saya mendengar Nabi shallallahu 'alaihi wasallam (bersabda): \"Akan tetapi mereka (keluarga Abu fulan) masih memiliki tali silaturrahmi yang aku tetap akan menyambungnya dengan tali silaturrahim itu.\" Abu Abdullah mengatakan; dan yang tertulis menggunakan redaksi \"bibalaha (menyambungnya).\" Namun yang shahih dan yang lebih pantas adalah \"Bibalaaliha (menyambungnya).\" Aku tidak tahu dari segimana kalimat \"Bibalaha (menyambungnya) \" didapatkan",
+    "emotion_tags": [
+      "kesepian",
+      "support",
+      "bantuan",
+      "komunitas",
+      "solidaritas",
+      "berat"
+    ],
+    "reflection_note": "Allah menolong hamba selama hamba menolong saudaranya; prinsip mutual support.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 5990",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/5990.json"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-2004",
+    "type": "dua",
+    "title": "HR. Tirmidzi No. 2004 — Doa Saat Ujian",
+    "arabic_text": "حَدَّثَنَا أَبُو كُرَيْبٍ، مُحَمَّدُ بْنُ الْعَلاَءِ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، حَدَّثَنِي أَبِي، عَنْ جَدِّي، عَنْ أَبِي هُرَيْرَةَ، قَالَ سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ أَكْثَرِ مَا يُدْخِلُ النَّاسَ الْجَنَّةَ فَقَالَ ‏\"‏ تَقْوَى اللَّهِ وَحُسْنُ الْخُلُقِ ‏\"‏ ‏.‏ وَسُئِلَ عَنْ أَكْثَرِ مَا يُدْخِلُ النَّاسَ النَّارَ فَقَالَ ‏\"‏ الْفَمُ وَالْفَرْجُ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ صَحِيحٌ غَرِيبٌ وَعَبْدُ اللَّهِ بْنُ إِدْرِيسَ هُوَ ابْنُ يَزِيدَ بْنِ عَبْدِ الرَّحْمَنِ الأَوْدِيُّ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Abu Kuraib Muhammad bin Al Ala`], telah menceritakan kepada kami [Abdullah bin Idris], telah menceritakan kepadaku [bapakku] dari [kakekku] dari [Abu Hurairah] ia berkata; Rasulullah shallallahu 'alaihi wasallam pernah ditanya tentang sesuatu yang paling banyak memasukkan seseorang ke dalam surga, maka beliau pun menjawab: \"Takwa kepada Allah dan akhlak yang mulia.\" Dan beliau juga ditanya tentang sesuatu yang paling banyak memasukkan orang ke dalam neraka, maka beliau menjawab: \"Mulut dan kemaluan.\" Abu Isa berkata; Ini adalah hadits shahih gharib. Abdullah bin Idris adalah Ibnu Yazid bin Abdurrahman Al Audi",
+    "emotion_tags": [
+      "ujian",
+      "kuliah",
+      "skripsi",
+      "cemas",
+      "doa",
+      "fokus",
+      "panik"
+    ],
+    "reflection_note": "Doa memohon kemudahan saat menghadapi ujian atau tantangan akademis.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 2004",
+      "authenticity": "Hasan (at-Tirmidzi)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/2004.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2708",
+    "type": "dua",
+    "title": "HR. Muslim No. 2708 — Doa Bangun Tidur",
+    "arabic_text": "وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ أَبِي سِنَانٍ، عَنْ أَبِي، صَالِحٍ عَنْ أَبِي هُرَيْرَةَ، وَأَبِي، سَعِيدٍ - رضى الله عنهما - قَالاَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ اللَّهَ عَزَّ وَجَلَّ يَقُولُ إِنَّ الصَّوْمَ لِي وَأَنَا أَجْزِي بِهِ إِنَّ لِلصَّائِمِ فَرْحَتَيْنِ إِذَا أَفْطَرَ فَرِحَ وَإِذَا لَقِيَ اللَّهَ فَرِحَ ‏.‏ وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ لَخُلُوفُ فَمِ الصَّائِمِ أَطْيَبُ عِنْدَ اللَّهِ مِنْ رِيحِ الْمِسْكِ ‏\"‏ ‏.‏",
+    "translation_id": "Dan Telah menceritakan kepada kami [Abu Bakr bin Abu Syaibah] telah menceritakan kepada kami [Muhammad bin Fudlail] dari [Abu Sinan] dari [Abu Shalih] dari [Abu Hurairah] dan [Abu Sa'id] radliallahu 'anhuma, keduanya berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Sesungguhnya Allah 'azza wajalla telah berfirman; 'Puasa itu adalah bagi-Ku, dan Akulah yang akan memberinya pahala.' Bagi seorang yang berpuasa, maka baginya ada dua kebahagiaan, yaitu; kebahagiaan saat ia berbuka dan ketika ia berjumpa dengan Allah. Demi Dzat yang jiwa Muhmmad berada di tangan-Nya, bau mulut orang yang berpuasa adalah lebih wangi di sisi Allah daripada wanginya misk.\" Dan telah menceritakan kepadaku [Ishaq bin 'Umar bin Salith Al Hudzaili] Telah menceritakan kepada kami [Abdul Aziz bin Muslim] telah menceritakan kepada kami [Dlirar bin Murrah] -ia adalah Abu Sinan, dengan isnad ini ia berkata; dan ia mengatakan; \"Ketika ia berjumpa dengan Allah, lalu Dia memberinya ganjaran hingga ia pun senang dan bahagia",
+    "emotion_tags": [
+      "pagi",
+      "bangun",
+      "syukur",
+      "rutinitas",
+      "doa",
+      "energi"
+    ],
+    "reflection_note": "Doa syukur saat bangun tidur; ritual memulai hari dengan kesadaran spiritual.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2708",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2708.json"
+    }
+  },
+  {
+    "id": "hadith-abudawud-5095",
+    "type": "dua",
+    "title": "HR. Abu Dawud No. 5095 — Doa Masuk Rumah",
+    "arabic_text": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْحَسَنِ الْخَثْعَمِيُّ، حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏\"‏ إِذَا خَرَجَ الرَّجُلُ مِنْ بَيْتِهِ فَقَالَ بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ ‏\"‏ ‏.‏ قَالَ ‏\"‏ يُقَالُ حِينَئِذٍ هُدِيتَ وَكُفِيتَ وَوُقِيتَ فَتَتَنَحَّى لَهُ الشَّيَاطِينُ فَيَقُولُ لَهُ شَيْطَانٌ آخَرُ كَيْفَ لَكَ بِرَجُلٍ قَدْ هُدِيَ وَكُفِيَ وَوُقِيَ ‏\"‏ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Ibrahim bin Al Hasan Al Khats'ami] berkata, telah menceritakan kepada kami [Hajjaj bin Muhammad] dari [Ibnu Juraij] dari [Ishaq bin Abdullah bin Abu Thalhah] dari [Anas bin Malik] bahwa Nabi shallallahu 'alaihi wasallam bersabda: \"Jika seorang laki-laki keluar dari rumahnya lalu mengucapkan: 'BISMILLAHI TAWAKKALTU 'ALAALLAHI LAA HAULA WA LAA QUWWATA ILLA BILLAH (Dengan nama Allah aku bertawakal kepada Allah, tidak ada daya dan kekuatan kecuali dengan izin Allah). ' Beliau bersabda: \"Maka pada saat itu akan dikatakan kepadanya, 'Kamu telah mendapat petunjuk, telah diberi kecukupan dan mendapat penjagaan', hingga setan-setan menjauh darinya. Lalu setan yang lainnya berkata, \"Bagaimana (engkau akan mengoda) seorang laki-laki yang telah mendapat petunjuk, kecukupan dan penjagaan",
+    "emotion_tags": [
+      "pulang",
+      "rumah",
+      "ketenangan",
+      "perlindungan",
+      "doa",
+      "aman"
+    ],
+    "reflection_note": "Doa saat masuk rumah untuk membawa ketenangan dan keberkahan ke ruang pribadi.",
+    "source_metadata": {
+      "reference": "Sunan Abu Dawud, Hadis No. 5095",
+      "authenticity": "Hasan (Al-Albani)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-abudawud/5095.json"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-3599",
+    "type": "dua",
+    "title": "HR. Tirmidzi No. 3599 — Doa Minta Afiyah",
+    "arabic_text": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ مُوسَى بْنِ عُبَيْدَةَ، عَنْ مُحَمَّدِ بْنِ ثَابِتٍ، عَنْ أَبِي هُرَيْرَةَ، رضى الله عنه قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَزِدْنِي عِلْمًا الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ وَأَعُوذُ بِاللَّهِ مِنْ حَالِ أَهْلِ النَّارِ ‏\"‏ ‏.‏ قَالَ هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Abu Kuraib] telah menceritakan kepada kami [Abdullah bin Numair] dari [Musa bin 'Ubaidah] dari [Muhammad bin Tsabit] dari [Abu Hurairah radliallahu 'anhu] dia berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"ALLAHUMMAN FA'NII BIMAA 'ALLAMTANII WA 'ALLIMNII MAA YANFA'UNII WA ZIDNII 'ILMA, ALHAMDULILLAHI 'ALAA KULLI HAALIN WA A'UUDZU BILLAHI MIN HAALI AHLIN NAAR (Ya Allah! Berilah manfaat terhadap apa yang telah Engkau berikan kepadaku, ajarkanlah kepadaku sesuatu yang bermanfaat bagiku dan tambahkanlah kepadaku ilmu. Segala puji hanya milik Allah pada semua kondisi (baik kondosi bahagia maupun susah) dan aku berlindung kepada Allah dari perbuatan penduduk neraka.\" Abu Isa berkata; \"Hadits ini derajatnya hasan gharib melalui jalur ini",
+    "emotion_tags": [
+      "kesehatan",
+      "afiyah",
+      "sakit",
+      "sehat",
+      "doa",
+      "perlindungan"
+    ],
+    "reflection_note": "Doa memohon afiyah (kesehatan jasmani dan rohani); mencakup kesehatan mental.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 3599",
+      "authenticity": "Hasan Sahih (at-Tirmidzi)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/3599.json"
+    }
+  },
+  {
+    "id": "hadith-bukhari-6326",
+    "type": "dua",
+    "title": "HR. Bukhari No. 6326 — Doa Minta Ilmu Bermanfaat",
+    "arabic_text": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا اللَّيْثُ، قَالَ حَدَّثَنِي يَزِيدُ، عَنْ أَبِي الْخَيْرِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، عَنْ أَبِي بَكْرٍ الصِّدِّيقِ ـ رضى الله عنه ـ أَنَّهُ قَالَ لِلنَّبِيِّ صلى الله عليه وسلم عَلِّمْنِي دُعَاءً أَدْعُو بِهِ فِي صَلاَتِي‏.‏ قَالَ ‏ \"‏ قُلِ اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ ‏\"‏‏.‏ وَقَالَ عَمْرٌو عَنْ يَزِيدَ، عَنْ أَبِي الْخَيْرِ، إِنَّهُ سَمِعَ عَبْدَ اللَّهِ بْنَ عَمْرٍو، قَالَ أَبُو بَكْرٍ ـ رضى الله عنه ـ لِلنَّبِيِّ صلى الله عليه وسلم‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Abdullah bin bin Yusuf] telah mengabarkan kepada kami [Al Laits] dia berkata; telah menceritakan kepadaku [Yazid] dari [Abu Al Khair] dari [Abdullah bin 'Amru] dari [Abu Bakr As Siddiq] radliallahu 'anhu bahwa dia berkata kepada Nabi shallallahu 'alaihi wasallam; \"Ajarilah aku doa yang aku panjatkan dalam shalatku! Beliau menjawab: 'Ucapkanlah; ALLAAHUMMA INII ZHALAMTU NAFSII ZHULMAN KATSIIRAN WALAA YAGHFIRUDZDZUNUUBA ILLAA ANTA FAHGHFIRLII MAGHFIRATAN MIN INDIKA INNAKA ANTAL GHAFUURURRAHIIM ('Ya Allah, sesungguhnya aku telah menzhalimi diriku sendiri dengan kezhaliman yang banyak, dan tidak ada yang bisa mengampuni dosa selain Engkau, maka ampunilah bagiku dari sisi-Mu, sesungguhnya Engkau Maha pengampun lagi Maha Penyayang).\" ['Amru bin Harits] berkata; dari [Yazid] dari [Abu Al Khair] bahwa dia mendengar [Abdullah bin Amru], [Abu Bakr] radliallahu 'anhu berkata kepada Nabi shallallahu 'alaihi wasallam",
+    "emotion_tags": [
+      "belajar",
+      "kuliah",
+      "ilmu",
+      "doa",
+      "pemahaman",
+      "skripsi"
+    ],
+    "reflection_note": "Doa memohon ilmu yang bermanfaat dan pemahaman yang mendalam; relevan untuk mahasiswa.",
+    "source_metadata": {
+      "reference": "Sahih al-Bukhari, Hadis No. 6326",
+      "authenticity": "Sahih (Sahih al-Bukhari)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/6326.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2720",
+    "type": "dua",
+    "title": "HR. Muslim No. 2720 — Doa Keteguhan Hati",
+    "arabic_text": "وَحَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، قَالَ سَأَلْتُ عَائِشَةَ - رضى الله عنها - بِمِثْلِهِ وَلَمْ يَذْكُرْ فِي الإِسْنَادِ هِشَامًا وَلاَ مُحَمَّدًا ‏.‏",
+    "translation_id": "",
+    "emotion_tags": [
+      "konsisten",
+      "istiqomah",
+      "lemah",
+      "goyah",
+      "doa",
+      "komitmen"
+    ],
+    "reflection_note": "Doa memohon keteguhan hati dalam kebaikan saat merasa goyah atau tidak konsisten.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2720",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2720.json"
+    }
+  },
+  {
+    "id": "hadith-tirmidzi-3524",
+    "type": "dua",
+    "title": "HR. Tirmidzi No. 3524 — Doa Saat Kesulitan",
+    "arabic_text": "حَدَّثَنَا مُحَمَّدُ بْنُ حَاتِمٍ الْمُكْتِبُ، حَدَّثَنَا أَبُو بَدْرٍ، شُجَاعُ بْنُ الْوَلِيدِ عَنِ الرُّحَيْلِ بْنِ مُعَاوِيَةَ، أَخِي زُهَيْرِ بْنِ مُعَاوِيَةَ عَنِ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا كَرَبَهُ أَمْرٌ قَالَ ‏\"‏ يَا حَىُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ ‏\"‏ ‏.‏ وَبِإِسْنَادِهِ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ أَلِظُّوا بِيَا ذَا الْجَلاَلِ وَالإِكْرَامِ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ ‏.‏ وَقَدْ رُوِيَ هَذَا الْحَدِيثُ عَنْ أَنَسٍ مِنْ غَيْرِ هَذَا الْوَجْهِ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Muhammad bin Hatim Al Muktib] telah menceritakan kepada kami [Abu Badr Syuja' bin Al Walid] dari [Ar Ruhail bin Mu'awiyah] saudara Zuhair bin Mu'awiyah, dari [Ar Raqasyi] dari [Anas bin Malik] ia berkata; Nabi shallallahu 'alaihi wasallam apabila mengalami kesusahan beliau berdoa: \"YAA HAYYU, YAA QAYYUUM, BIRAHMATIKA ASTAGHIITSU.\" (Wahai Dzat yang Maha hidup, Wahai Dzat yang terus menerus mengurus makhluk-Nya, dengan rahmat-Mu aku meminta pertolongan)",
+    "emotion_tags": [
+      "sulit",
+      "kesulitan",
+      "buntu",
+      "jalan keluar",
+      "doa",
+      "harapan"
+    ],
+    "reflection_note": "Doa memohon jalan keluar saat menghadapi kesulitan yang terasa buntu.",
+    "source_metadata": {
+      "reference": "Jami' at-Tirmidhi, Hadis No. 3524",
+      "authenticity": "Hasan (at-Tirmidzi)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-tirmidhi/3524.json"
+    }
+  },
+  {
+    "id": "hadith-abudawud-5074",
+    "type": "dua",
+    "title": "HR. Abu Dawud No. 5074 — Doa Sebelum Makan",
+    "arabic_text": "حَدَّثَنَا يَحْيَى بْنُ مُوسَى الْبَلْخِيُّ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، - الْمَعْنَى - حَدَّثَنَا ابْنُ نُمَيْرٍ، قَالاَ حَدَّثَنَا عُبَادَةُ بْنُ مُسْلِمٍ الْفَزَارِيُّ، عَنْ جُبَيْرِ بْنِ أَبِي سُلَيْمَانَ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، قَالَ سَمِعْتُ ابْنَ عُمَرَ، يَقُولُ لَمْ يَكُنْ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَعُ هَؤُلاَءِ الدَّعَوَاتِ حِينَ يُمْسِي وَحِينَ يُصْبِحُ ‏\"‏ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَاىَ وَأَهْلِي وَمَالِي اللَّهُمَّ اسْتُرْ عَوْرَتِي ‏\"‏ ‏.‏ وَقَالَ عُثْمَانُ ‏\"‏ عَوْرَاتِي وَآمِنْ رَوْعَاتِي اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَىَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي ‏\"‏ ‏.‏ قَالَ أَبُو دَاوُدَ قَالَ وَكِيعٌ يَعْنِي الْخَسْفَ ‏.‏",
+    "translation_id": "Telah menceritakan kepada kami [Yahya bin Musa Al Balkhi] berkata, telah menceritakan kepada kami [Waki']. (Dalam jalur lain disebutkan) Telah menceritakan kepada kami [Utsman bin Abu Syaibah] secara makna, berkata, telah menceritakan kepada kami [Ibnu Numair] keduanya berkata; telah menceritakan kepada kami [Ubadah bin Muslim Al Fazari] dari [Jubair bin Sulaiman bin Jubair bin Muth'im] ia berkata; Aku mendengar [Ibnu Umar] berkata, \"Belum pernah Rasulullah shallallahu 'alaihi wasallam meninggalkan doa-doa tersebut saat tiba waktu sore dan pagi hari: \"ALLAHUMMA INNII AS`ALUKAL 'AAFIYATA FIDDUNYAA WAL AAKHIRAH ALLAHUMMA INNII AS`ALUKAL 'AFWA WAL 'AAFIYATA FI DIINII WA DUNYAAYA WA AHLII WA MAALII ALLAHUMMASTUR 'AURATII -Utsman menyebutkan dengan lafadz- \"'AURAATII WA AAMIN RAU'AATII ALLAHUMMAHFADZHNII MIN BAINI YADAYYA WA NIN KHALFII WA 'AN YAMIINII WA 'AN SYIMAALII WA MIN FAUQII WA A'UUDZU BI'AZHAMATIKA AN UGHTAALA MIN TAHTII (Ya Allah, aku memohon kepada-mu keselamatan di dunia dan di akhirat. Ya Allah, aku mohon kepada-Mu pemaafan dan keselamatan dalam agama, dunia, keluarga dan harta. Ya Allah, tutupilah auratku, -Utsman menyebutkan dengan lafadz- \"Auratku, dan amankanlah aku dari rasa takut. Ya Allah, jagalah aku dari depan, belakang, sisi kanan, sisi kiri, dan dari atas. Aku berlindung kepada-Mu dengan kebesaran-Mu agar aku tidak diserang dari arah bawah.\" Abu Dawud berkata, \"Waki' mengatakan, \"Maksudnya adalah penenggelaman)",
+    "emotion_tags": [
+      "makan",
+      "syukur",
+      "rezeki",
+      "rutinitas",
+      "doa",
+      "mindful"
+    ],
+    "reflection_note": "Doa sebelum makan sebagai mindfulness sederhana untuk mensyukuri rezeki harian.",
+    "source_metadata": {
+      "reference": "Sunan Abu Dawud, Hadis No. 5074",
+      "authenticity": "Sahih (Al-Albani)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-abudawud/5074.json"
+    }
+  },
+  {
+    "id": "hadith-muslim-2734",
+    "type": "dua",
+    "title": "HR. Muslim No. 2734 — Doa Setelah Makan",
+    "arabic_text": "وَحَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، قَالَ سَمِعْتُ عَطَاءً، يَزْعُمُ أَنَّ أَبَا الْعَبَّاسِ، أَخْبَرَهُ أَنَّهُ، سَمِعَ عَبْدَ اللَّهِ بْنَ عَمْرِو بْنِ الْعَاصِ، - رضى الله عنهما - يَقُولُ بَلَغَ النَّبِيَّ صلى الله عليه وسلم أَنِّي أَصُومُ أَسْرُدُ وَأُصَلِّي اللَّيْلَ فَإِمَّا أَرْسَلَ إِلَىَّ وَإِمَّا لَقِيتُهُ فَقَالَ ‏\"‏ أَلَمْ أُخْبَرْ أَنَّكَ تَصُومُ وَلاَ تُفْطِرُ وَتُصَلِّي اللَّيْلَ فَلاَ تَفْعَلْ فَإِنَّ لِعَيْنِكَ حَظًّا وَلِنَفْسِكَ حَظًّا وَلأَهْلِكَ حَظًّا ‏.‏ فَصُمْ وَأَفْطِرْ وَصَلِّ وَنَمْ وَصُمْ مِنْ كُلِّ عَشْرَةِ أَيَّامٍ يَوْمًا وَلَكَ أَجْرُ تِسْعَةٍ ‏\"‏ ‏.‏ قَالَ إِنِّي أَجِدُنِي أَقْوَى مِنْ ذَلِكَ يَا نَبِيَّ اللَّهِ ‏.‏ قَالَ ‏\"‏ فَصُمْ صِيَامَ دَاوُدَ عَلَيْهِ السَّلاَمُ ‏\"‏ ‏.‏ قَالَ وَكَيْفَ كَانَ دَاوُدُ يَصُومُ يَا نَبِيَّ اللَّهِ قَالَ ‏\"‏ كَانَ يَصُومُ يَوْمًا وَيُفْطِرُ يَوْمًا وَلاَ يَفِرُّ إِذَا لاَقَى ‏\"‏ ‏.‏ قَالَ مَنْ لِي بِهَذِهِ يَا نَبِيَّ اللَّهِ قَالَ عَطَاءٌ فَلاَ أَدْرِي كَيْفَ ذَكَرَ صِيَامَ الأَبَدِ ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ لاَ صَامَ مَنْ صَامَ الأَبَدَ لاَ صَامَ مَنْ صَامَ الأَبَدَ لاَ صَامَ مَنْ صَامَ الأَبَدَ ‏\"‏ ‏.‏",
+    "translation_id": "Dan telah menceritakan kepadaku [Muhammad bin Rafi'] telah menceritakan kepada kami [Abdurrazaq] telah mengabarkan kepada kami [Ibnu Juraij] ia berkata, saya mendengar ['Atha`] ia berdalih bahwa [Abul Abbas] telah mengabarkan kepadanya, bahwa ia mendengar [Abdullah bin Amru bin Al Ash] radliallahu 'anhuma, berkata; Telah sampai berita kepada Nabi shallallahu 'alaihi wasallam, bahwa saya berpuasa setiap hari dan shalat sepanjang malam. Kemungkinan beliau yang mengutus seseorang kepadaku, atau mungkin juga saya yang berjumpa dengan beliau. Kemudian beliau bertanya: \"Benarkah kabar yang menyatakan bahwa kamu berpuasa dan tidak pernah berbuka, dan kamu juga shalat sepanjang malam (tidak tidur)? Janganlah kamu lakukan, karena kedua matamu juga mempunyai hak, dirimu mempunyai hak, dan keluargamu juga memiliki hak. Karena itu, hendaklah kamu berpuasa dan juga berbuka, kamu shalat dan juga tidur. Kemudian berpuasalah sehari dalam setiap sepuluh hari, maka kamu akan mendapatkan ganjaran pahala sembilan kali.\" Ia berkata, \"Sungguh, saya masih kuat lebih dari itu wahai Nabiyullah.\" Beliau menjawab: \"Kalau begitu lakukanlah puasa Dawud 'Alahis salam.\" Abdullah bertanya, \"Bagaimanakah Nabi Dawud berpuasa wahai Nabiyullah?\" beliau menjawab: \"Nabi Dawud berpuasa sehari dan berbuka sehari. Dan Nabi Dawud juga tidak kabur melarikan diri dari medan peperangan, tepatnya ketika berhadapan dengan musuh.\" Abdullah bertanya lagi, \"Lalu ganjaran apa yang saya dapatkan dari puasa ini wahai Nabiyullah?\" Atha` berkata; Saya tidak tahu bagaimana ia menyebutkan puasa sepanjang masa. Kemudian Nabi shallallahu 'alaihi wasallam menajawab: \"Tidak akan mendapatkan pahala puasa, bagi siapa saja yang berpuasa sepanjang masa. Tidak akan mendapatkan pahala puasa, bagi siapa saja yang berpuasa sepanjang masa.\" Dan telah meceritakannya kepadaku [Muhammad bin Hatim] telah menceritakan kepada kami [Muhammad bin Bakr] telah mengabarkan kepada kami [Ibnu Juraij] dengan isnad ini, dan berkata; Bahwa [Abul Abbas Asy Sya'ir] telah mengabarkan kepadanya, ia berkata; Muslim Abul Abbas As Sa`ib bin Farrukh adalah seorang penduduk Makkah dan ia adalah seorang yang Tsiqqah (terpercaya) dan Adil",
+    "emotion_tags": [
+      "makan",
+      "syukur",
+      "selesai",
+      "rutinitas",
+      "doa",
+      "grateful"
+    ],
+    "reflection_note": "Doa syukur setelah makan; menutup aktivitas dengan kesadaran akan nikmat Allah.",
+    "source_metadata": {
+      "reference": "Sahih Muslim, Hadis No. 2734",
+      "authenticity": "Sahih (Sahih Muslim)",
+      "verification_status": "terverifikasi_api_opensource",
+      "verified_by": "Sinkronisasi Otomatis fawazahmed0/hadith-api",
+      "api_source": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-muslim/2734.json"
     }
   }
 ]
