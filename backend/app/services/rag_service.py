@@ -22,12 +22,14 @@ class RagTadabburService:
     def __init__(self, corpus_path: Path | None = None) -> None:
         self.corpus_path = corpus_path or (DATA_DIR / "corpus.json")
         self.items: list[TadabburItem] = []
+        self._by_id: dict[str, TadabburItem] = {}
         self._doc_tokens: list[list[str]] = []
         self._idf: dict[str, float] = {}
         self.reload()
 
     def reload(self) -> None:
         self.items = self._load_corpus()
+        self._by_id = {item.id: item for item in self.items}
         self._doc_tokens = [
             _tokenize(
                 " ".join(
@@ -83,6 +85,9 @@ class RagTadabburService:
         if matched:
             return matched
         return self.items[:top_k]
+
+    def get_by_ids(self, item_ids: list[str]) -> list[TadabburItem]:
+        return [self._by_id[item_id] for item_id in item_ids if item_id in self._by_id]
 
 
 rag_service = RagTadabburService()

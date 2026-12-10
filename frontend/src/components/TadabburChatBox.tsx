@@ -13,13 +13,24 @@ import {
   RotateCcw,
   Send,
   Sparkles,
+  Trash2,
   User,
 } from "lucide-react";
-import { chatTadabbur } from "@/lib/api";
+import {
+  chatTadabbur,
+  clearTadabburHistory,
+  fetchTadabburHistory,
+} from "@/lib/api";
+import {
+  clearTadabburSessionCache,
+  loadTadabburSessionCache,
+  saveTadabburSessionCache,
+} from "@/lib/storage";
 import { useAuth } from "./AuthProvider";
 import {
   ChatMessage,
   HelpResource,
+  SavedTadabburMessage,
   TadabburChatResponse,
   TadabburItem,
 } from "@/lib/types";
@@ -102,16 +113,80 @@ interface TadabburChatBoxProps {
   initialQuery?: string | null;
 }
 
+function mapSavedMessage(item: SavedTadabburMessage): UiChatEntry {
+  return {
+    id: item.id,
+    role: item.role,
+    content: item.content,
+    generationMode: item.generation_mode ?? undefined,
+    sources: item.sources,
+    helpResources: item.help_resources,
+    stopSelfReflection: item.stop_self_reflection,
+    disclaimer: item.disclaimer ?? undefined,
+  };
+}
+
 export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const [messages, setMessages] = useState<UiChatEntry[]>([]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  const [historyLoading, setHistoryLoading] = useState(false);
+  const [historyReady, setHistoryReady] = useState(false);
   const [expandedSources, setExpandedSources] = useState<
     Record<string, boolean>
   >({});
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
   const autoTriggeredRef = useRef(false);
+
+  const scopeKey = user ? user.id : "guest";
+
+  useEffect(() => {
+    if (authLoading) return;
+    let active = true;
+    setHistoryReady(false);
+
+    const cached = loadTadabburSessionCache<UiChatEntry>(scopeKey);
+    if (cached.length > 0) {
+      setMessages(cached);
+    } else {
+      setMessages([]);
+    }
+
+    if (user) {
+      if (cached.length === 0) {
+        setHistoryLoading(true);
+      }
+      fetchTadabburHistory()
+        .then((resp) => {
+          if (!active) return;
+          const mapped = resp.messages.map(mapSavedMessage);
+          setMessages(mapped);
+          saveTadabburSessionCache(scopeKey, mapped);
+        })
+        .catch(() => {
+          // Pertahankan cache sesi jika sinkronisasi gagal sementara
+        })
+        .finally(() => {
+          if (active) {
+            setHistoryLoading(false);
+            setHistoryReady(true);
+          }
+        });
+    } else {
+      setHistoryLoading(false);
+      setHistoryReady(true);
+    }
+
+    return () => {
+      active = false;
+    };
+  }, [user, authLoading, scopeKey]);
+
+  useEffect(() => {
+    if (!historyReady) return;
+    saveTadabburSessionCache(scopeKey, messages);
+  }, [messages, historyReady, scopeKey]);
 
   useEffect(() => {
     if (messages.length > 0 || loading) {
@@ -140,7 +215,7 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
     setInput("");
     setLoading(true);
 
-    const apiHistory: ChatMessage[] = nextEntries.map((m) => ({
+    const apiHistory: ChatMessage[] = nextEntries.slice(-12).map((m) => ({
       role: m.role,
       content: m.content,
     }));
@@ -180,14 +255,14 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
   }
 
   useEffect(() => {
-    if (initialQuery && !autoTriggeredRef.current) {
+    if (historyReady && initialQuery && !autoTriggeredRef.current) {
       autoTriggeredRef.current = true;
       sendMessage(
         `Saya sedang merasa ${initialQuery}. Bisa bantu saran dan ayat/hadis penguatnya?`
       );
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [initialQuery]);
+  }, [historyReady, initialQuery]);
 
   function handleKeyDown(e: React.KeyboardEvent<HTMLTextAreaElement>) {
     if (e.key === "Enter" && !e.shiftKey) {
@@ -196,9 +271,17 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
     }
   }
 
-  function handleReset() {
+  async function handleReset() {
     setMessages([]);
     setInput("");
+    clearTadabburSessionCache(scopeKey);
+    if (user) {
+      try {
+        await clearTadabburHistory();
+      } catch {
+        // Abaikan error jaringan saat reset lokal
+      }
+    }
   }
 
   return (
@@ -224,10 +307,15 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
             <button
               type="button"
               onClick={handleReset}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-white/70 bg-white/55 px-3 py-1.5 text-xs font-medium text-[#1E2D2A] transition hover:bg-white/80"
+              title={user ? "Hapus riwayat percakapan akun & mulai baru" : "Mulai percakapan baru"}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-white/70 bg-white/55 px-3 py-1.5 text-xs font-medium text-[#1E2D2A] transition hover:bg-white/80 hover:text-rose-700"
             >
-              <RotateCcw className="h-3.5 w-3.5" strokeWidth={1.6} />
-              <span>Baru</span>
+              {user ? (
+                <Trash2 className="h-3.5 w-3.5" strokeWidth={1.6} />
+              ) : (
+                <RotateCcw className="h-3.5 w-3.5" strokeWidth={1.6} />
+              )}
+              <span>{user ? "Hapus Chat" : "Baru"}</span>
             </button>
           )}
         </div>
@@ -238,7 +326,16 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
         ref={scrollContainerRef}
         className="flex min-h-[380px] max-h-[540px] flex-col justify-between overflow-y-auto px-4 py-6 sm:px-7"
       >
-        {messages.length === 0 ? (
+        {messages.length === 0 && (authLoading || historyLoading) ? (
+          <div className="my-auto space-y-4 py-6 animate-pulse">
+            <div className="flex items-center justify-center gap-2 text-xs font-medium text-[#2C6E58]">
+              <Loader2 className="h-4 w-4 animate-spin" strokeWidth={1.8} />
+              <span>Memuat percakapan Tadabbur terakhirmu...</span>
+            </div>
+            <div className="mx-auto h-16 max-w-md rounded-2xl bg-white/55" />
+            <div className="mx-auto h-20 max-w-lg rounded-2xl bg-white/45" />
+          </div>
+        ) : messages.length === 0 ? (
           <div className="my-auto space-y-6 py-4 text-center">
             <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-3xl border border-[#C5A059]/45 bg-gradient-to-br from-white/85 via-[#E6F0EC]/70 to-[#E8D5B5]/50 shadow-glass">
               <MoonStar
@@ -467,6 +564,11 @@ export function TadabburChatBox({ initialQuery = null }: TadabburChatBoxProps) {
             <span className="hidden sm:inline">Kirim</span>
           </button>
         </div>
+        <p className="mt-2 text-[11px] text-[#4A5D58]">
+          {user
+            ? "Privasi (Amanah): Riwayat percakapan tersimpan privat untuk akunmu agar bisa dilanjutkan kapan saja, dan dapat dihapus lewat tombol Hapus Chat."
+            : "Mode Tamu: Percakapan bertahan selama kamu berpindah halaman di tab ini, dan otomatis bersih saat tab ditutup."}
+        </p>
       </form>
     </div>
   );

@@ -210,3 +210,21 @@ class SavedJournalEntry(BaseModel):
 class JournalHistoryResponse(BaseModel):
     entries: list[SavedJournalEntry]
     cumulative_status: Optional[CumulativeJournalStatus] = None
+
+
+class SavedTadabburMessage(BaseModel):
+    id: str
+    role: Literal["user", "assistant"]
+    content: str
+    created_at: str
+    generation_mode: Optional[
+        Literal["llm_api", "free_llm_api", "rag_composer_lokal", "safety_guardrail"]
+    ] = None
+    sources: list[TadabburItem] = Field(default_factory=list)
+    help_resources: list[HelpResource] = Field(default_factory=list)
+    stop_self_reflection: bool = False
+    disclaimer: Optional[str] = None
+
+
+class TadabburHistoryResponse(BaseModel):
+    messages: list[SavedTadabburMessage]

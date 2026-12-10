@@ -515,3 +515,58 @@ def test_postgres_sql_adaptation_and_production_guards(monkeypatch) -> None:
     monkeypatch.setattr(settings, "auth_secret_key", "")
     with pytest.raises(RuntimeError):
         _get_signing_secret()
+
+
+def test_tadabbur_chat_persistence_isolation_and_clear(monkeypatch) -> None:
+    monkeypatch.setattr(settings, "enable_free_keyless_llm", False)
+    monkeypatch.setattr(settings, "llm_api_key", "")
+
+    # Unauthenticated history endpoint requires login
+    assert client.get("/api/v1/tadabbur/history").status_code == 401
+
+    # User A registers & sends a chat message
+    client.post(
+        "/api/v1/auth/register",
+        json={
+            "display_name": "Nadia",
+            "email": "nadia@example.com",
+            "password": "NadiaPass123",
+        },
+    )
+    chat_resp = client.post(
+        "/api/v1/tadabbur/chat",
+        json={"messages": [{"role": "user", "content": "Saya merasa cemas soal masa depan."}]},
+    )
+    assert chat_resp.status_code == 200
+
+    hist_a = client.get("/api/v1/tadabbur/history")
+    assert hist_a.status_code == 200
+    msgs = hist_a.json()["messages"]
+    assert len(msgs) == 2
+    assert msgs[0]["role"] == "user"
+    assert msgs[1]["role"] == "assistant"
+    assert "Nadia" in msgs[1]["content"]
+    assert len(msgs[1]["sources"]) >= 1
+
+    # User B cannot see User A's chat history
+    client.post("/api/v1/auth/logout")
+    client.post(
+        "/api/v1/auth/register",
+        json={
+            "display_name": "Fajar",
+            "email": "fajar@example.com",
+            "password": "FajarPass123",
+        },
+    )
+    hist_b = client.get("/api/v1/tadabbur/history")
+    assert hist_b.status_code == 200
+    assert hist_b.json()["messages"] == []
+
+    # User A logs back in and clears chat history
+    client.post(
+        "/api/v1/auth/login",
+        json={"email": "nadia@example.com", "password": "NadiaPass123"},
+    )
+    del_resp = client.delete("/api/v1/tadabbur/history")
+    assert del_resp.status_code == 200
+    assert client.get("/api/v1/tadabbur/history").json()["messages"] == []

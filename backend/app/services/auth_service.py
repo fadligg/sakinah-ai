@@ -247,6 +247,7 @@ def update_user_preferences(
 
 def delete_user_account(user_id: str) -> None:
     with get_connection() as conn:
+        conn.execute("DELETE FROM tadabbur_messages WHERE user_id = ?", (user_id,))
         conn.execute("DELETE FROM journal_entries WHERE user_id = ?", (user_id,))
         conn.execute("DELETE FROM users WHERE id = ?", (user_id,))
         conn.commit()

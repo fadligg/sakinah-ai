@@ -56,3 +56,47 @@ export function clearTrackerLogs(): void {
     window.localStorage.removeItem(TRACKER_KEY);
   }
 }
+
+const TADABBUR_CACHE_PREFIX = "sakinah_tadabbur_cache_v1_";
+
+export function loadTadabburSessionCache<T>(scopeKey: string): T[] {
+  if (typeof window === "undefined" || typeof window.sessionStorage === "undefined") {
+    return [];
+  }
+  try {
+    const raw = window.sessionStorage.getItem(`${TADABBUR_CACHE_PREFIX}${scopeKey}`);
+    return raw ? (JSON.parse(raw) as T[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveTadabburSessionCache<T>(scopeKey: string, messages: T[]): void {
+  if (typeof window === "undefined" || typeof window.sessionStorage === "undefined") {
+    return;
+  }
+  try {
+    window.sessionStorage.setItem(
+      `${TADABBUR_CACHE_PREFIX}${scopeKey}`,
+      JSON.stringify(messages.slice(-30))
+    );
+  } catch {
+    // Abaikan jika kuota sessionStorage penuh
+  }
+}
+
+export function clearTadabburSessionCache(scopeKey?: string): void {
+  if (typeof window === "undefined" || typeof window.sessionStorage === "undefined") {
+    return;
+  }
+  if (scopeKey) {
+    window.sessionStorage.removeItem(`${TADABBUR_CACHE_PREFIX}${scopeKey}`);
+    return;
+  }
+  for (let i = window.sessionStorage.length - 1; i >= 0; i -= 1) {
+    const key = window.sessionStorage.key(i);
+    if (key && key.startsWith(TADABBUR_CACHE_PREFIX)) {
+      window.sessionStorage.removeItem(key);
+    }
+  }
+}

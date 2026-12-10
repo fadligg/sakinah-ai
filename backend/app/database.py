@@ -130,6 +130,28 @@ def init_db() -> None:
             ON journal_entries (user_id, created_at DESC);
             """
         )
+        db.execute(
+            """
+            CREATE TABLE IF NOT EXISTS tadabbur_messages (
+                id TEXT PRIMARY KEY,
+                user_id TEXT NOT NULL,
+                created_at TEXT NOT NULL,
+                role TEXT NOT NULL,
+                content TEXT NOT NULL,
+                generation_mode TEXT,
+                source_ids_json TEXT NOT NULL DEFAULT '[]',
+                stop_self_reflection INTEGER NOT NULL DEFAULT 0,
+                disclaimer TEXT,
+                FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE
+            );
+            """
+        )
+        db.execute(
+            """
+            CREATE INDEX IF NOT EXISTS idx_tadabbur_user_created
+            ON tadabbur_messages (user_id, created_at DESC);
+            """
+        )
         db.commit()
 
     if is_postgres_configured():

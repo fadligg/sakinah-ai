@@ -3,15 +3,21 @@ from app.config import settings
 from app.schemas import (
     TadabburChatRequest,
     TadabburChatResponse,
+    TadabburHistoryResponse,
     TadabburSearchRequest,
     TadabburSearchResponse,
     TadabburSyncResponse,
     UserPublic,
 )
-from app.services.auth_service import get_optional_current_user
+from app.services.auth_service import get_optional_current_user, require_current_user
 from app.services.opensource_rag_sync import sync_corpus_from_opensource_apis
 from app.services.rag_service import rag_service
 from app.services.tadabbur_chat_service import generate_tadabbur_chat_reply
+from app.services.tadabbur_store import (
+    clear_tadabbur_history,
+    list_tadabbur_history,
+    save_tadabbur_exchange,
+)
 
 router = APIRouter(prefix="/api/v1/tadabbur", tags=["Tadabbur RAG"])
 
@@ -24,12 +30,39 @@ async def chat_tadabbur(
     """
     Endpoint percakapan bergaya ChatGPT dengan dasar RAG Al-Qur'an & Hadis
     serta safety guardrails sebelum generasi teks.
+    Jika pengguna sudah masuk, percakapan disimpan privat ke akunnya.
     """
-    return await generate_tadabbur_chat_reply(
+    chat_resp = await generate_tadabbur_chat_reply(
         payload.messages,
         top_k=payload.top_k,
         display_name=current_user.display_name if current_user else None,
     )
+    if current_user is not None:
+        latest_user_msg = next(
+            (m.content for m in reversed(payload.messages) if m.role == "user"),
+            payload.messages[-1].content,
+        )
+        save_tadabbur_exchange(current_user.id, latest_user_msg, chat_resp)
+    return chat_resp
+
+
+@router.get("/history", response_model=TadabburHistoryResponse)
+def get_tadabbur_history(
+    current_user: UserPublic = Depends(require_current_user),
+) -> TadabburHistoryResponse:
+    """Mengambil riwayat percakapan Tadabbur privat milik akun pengguna."""
+    return TadabburHistoryResponse(
+        messages=list_tadabbur_history(current_user.id, limit=30)
+    )
+
+
+@router.delete("/history")
+def delete_tadabbur_history(
+    current_user: UserPublic = Depends(require_current_user),
+) -> dict[str, str]:
+    """Menghapus seluruh riwayat percakapan Tadabbur milik akun pengguna."""
+    clear_tadabbur_history(current_user.id)
+    return {"message": "Riwayat percakapan Tadabbur berhasil dihapus."}
 
 
 @router.post("/search", response_model=TadabburSearchResponse)

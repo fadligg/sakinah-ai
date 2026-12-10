@@ -125,6 +125,22 @@ export interface JournalHistoryResponse {
   cumulative_status?: CumulativeJournalStatus | null;
 }
 
+export interface SavedTadabburMessage {
+  id: string;
+  role: "user" | "assistant";
+  content: string;
+  created_at: string;
+  generation_mode?: TadabburChatResponse["generation_mode"] | null;
+  sources: TadabburItem[];
+  help_resources: HelpResource[];
+  stop_self_reflection: boolean;
+  disclaimer?: string | null;
+}
+
+export interface TadabburHistoryResponse {
+  messages: SavedTadabburMessage[];
+}
+
 export interface TrackerLogEntry {
   date: string;
   mood_score: number;

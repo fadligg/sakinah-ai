@@ -11,6 +11,7 @@ import {
   JournalHistoryResponse,
   JournalHistorySignal,
   TadabburChatResponse,
+  TadabburHistoryResponse,
   TadabburSearchResponse,
   UserProfile,
 } from "./types";
@@ -149,6 +150,29 @@ export async function chatTadabbur(
     throw new Error(`Gagal menghubungi layanan chat Tadabbur (${res.status})`);
   }
   return (await res.json()) as TadabburChatResponse;
+}
+
+export async function fetchTadabburHistory(): Promise<TadabburHistoryResponse> {
+  const res = await fetch(`${getApiBase()}/api/v1/tadabbur/history`, {
+    credentials: "include",
+    cache: "no-store",
+  });
+  if (!res.ok) {
+    throw new Error(`Gagal memuat riwayat chat Tadabbur (${res.status})`);
+  }
+  return (await res.json()) as TadabburHistoryResponse;
+}
+
+export async function clearTadabburHistory(): Promise<void> {
+  const res = await fetch(`${getApiBase()}/api/v1/tadabbur/history`, {
+    method: "DELETE",
+    credentials: "include",
+  });
+  if (!res.ok) {
+    throw new Error(
+      await extractErrorMessage(res, `Gagal menghapus riwayat chat (${res.status})`)
+    );
+  }
 }
 
 export async function analyzeJournal(

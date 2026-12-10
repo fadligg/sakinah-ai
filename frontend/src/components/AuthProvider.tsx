@@ -8,6 +8,7 @@ import {
   useState,
 } from "react";
 import { fetchCurrentUser, logoutUser } from "@/lib/api";
+import { clearTadabburSessionCache } from "@/lib/storage";
 import { UserProfile } from "@/lib/types";
 
 interface AuthContextValue {
@@ -36,6 +37,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   const logout = useCallback(async () => {
     await logoutUser();
+    clearTadabburSessionCache();
     setUser(null);
   }, []);
 
