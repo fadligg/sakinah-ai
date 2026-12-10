@@ -293,15 +293,20 @@ export default function JurnalPage() {
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<JournalAnalyzeResponse | null>(null);
   const [history, setHistory] = useState<JournalHistoryEntry[]>([]);
+  const [historyLoading, setHistoryLoading] = useState(true);
   const [accountCumulative, setAccountCumulative] =
     useState<CumulativeJournalStatus | null>(null);
 
   useEffect(() => {
-    if (authLoading) return;
+    if (authLoading) {
+      setHistoryLoading(true);
+      return;
+    }
     let active = true;
     setResult(null);
 
     if (user) {
+      setHistoryLoading(true);
       fetchMyJournalHistory()
         .then((data) => {
           if (!active) return;
@@ -312,10 +317,14 @@ export default function JurnalPage() {
           if (!active) return;
           setHistory([]);
           setAccountCumulative(null);
+        })
+        .finally(() => {
+          if (active) setHistoryLoading(false);
         });
     } else {
       setHistory(loadJournalHistory());
       setAccountCumulative(null);
+      setHistoryLoading(false);
     }
 
     return () => {
@@ -334,6 +343,7 @@ export default function JurnalPage() {
 
     setLoading(true);
     setError(null);
+    setResult(null);
     try {
       const recentSignals = user ? [] : buildRecentSignals(history, 6);
       const response = await analyzeJournal(
@@ -411,14 +421,21 @@ export default function JurnalPage() {
             />
             <span>Jurnal Refleksi AI &amp; Muhasabah</span>
           </div>
-          {user && (
-            <Link
-              href="/akun"
-              className="inline-flex items-center gap-1.5 rounded-full border border-[#2C6E58]/35 bg-[#2C6E58]/10 px-3.5 py-1 text-xs font-medium text-[#2C6E58] hover:bg-[#2C6E58]/15"
-            >
-              <ShieldCheck className="h-3.5 w-3.5" strokeWidth={1.7} />
-              <span>Akun Privat: {user.display_name} · Atur</span>
-            </Link>
+          {authLoading ? (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/70 bg-white/55 px-3.5 py-1 text-xs font-medium text-[#4A5D58]">
+              <Loader2 className="h-3.5 w-3.5 animate-spin text-[#2C6E58]" strokeWidth={1.8} />
+              <span>Memeriksa sesi akun...</span>
+            </span>
+          ) : (
+            user && (
+              <Link
+                href="/akun"
+                className="inline-flex items-center gap-1.5 rounded-full border border-[#2C6E58]/35 bg-[#2C6E58]/10 px-3.5 py-1 text-xs font-medium text-[#2C6E58] hover:bg-[#2C6E58]/15"
+              >
+                <ShieldCheck className="h-3.5 w-3.5" strokeWidth={1.7} />
+                <span>Akun Privat: {user.display_name} · Atur</span>
+              </Link>
+            )
           )}
         </div>
         <h1 className="font-display text-3xl font-semibold text-[#1E2D2A] sm:text-4xl">
@@ -538,6 +555,22 @@ export default function JurnalPage() {
           )}
         </button>
       </form>
+
+      {loading && (
+        <section className="glass-panel rounded-3xl p-6 sm:p-8 space-y-4 animate-pulse">
+          <div className="flex items-center gap-2.5 text-sm font-medium text-[#2C6E58]">
+            <Loader2 className="h-4 w-4 animate-spin" strokeWidth={1.8} />
+            <span>
+              Menyaring keamanan catatan dan menyusun refleksi Islami untukmu...
+            </span>
+          </div>
+          <div className="h-3 w-2/3 rounded-full bg-[#2C6E58]/15" />
+          <div className="grid gap-3 md:grid-cols-2">
+            <div className="h-20 rounded-2xl bg-white/55" />
+            <div className="h-20 rounded-2xl bg-white/55" />
+          </div>
+        </section>
+      )}
 
       {result && result.is_off_topic && (
         <section className="rounded-3xl border border-amber-300/80 bg-amber-50/75 p-6 backdrop-blur-lg shadow-glass sm:p-7 space-y-2.5">
@@ -736,7 +769,39 @@ export default function JurnalPage() {
         </section>
       )}
 
-      {history.length > 0 && (
+      {(authLoading || historyLoading) && (
+        <section className="space-y-4">
+          <div className="glass-panel rounded-3xl p-5 sm:p-6 space-y-4 animate-pulse">
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex items-center gap-2.5 text-xs font-medium text-[#2C6E58]">
+                <Loader2 className="h-4 w-4 animate-spin" strokeWidth={1.8} />
+                <span>Memuat status akumulasi &amp; riwayat jurnalmu...</span>
+              </div>
+              <div className="h-6 w-24 rounded-full bg-[#2C6E58]/15" />
+            </div>
+            <div className="grid grid-cols-4 gap-1.5">
+              <div className="h-2 rounded-full bg-[#1E2D2A]/15" />
+              <div className="h-2 rounded-full bg-[#1E2D2A]/10" />
+              <div className="h-2 rounded-full bg-[#1E2D2A]/10" />
+              <div className="h-2 rounded-full bg-[#1E2D2A]/10" />
+            </div>
+            <div className="h-10 rounded-2xl bg-white/50" />
+          </div>
+
+          <div className="grid gap-3 animate-pulse">
+            <div className="glass-panel rounded-2xl p-4 space-y-2">
+              <div className="h-3 w-44 rounded-full bg-[#1E2D2A]/15" />
+              <div className="h-4 w-5/6 rounded-full bg-[#1E2D2A]/10" />
+            </div>
+            <div className="glass-panel rounded-2xl p-4 space-y-2">
+              <div className="h-3 w-40 rounded-full bg-[#1E2D2A]/15" />
+              <div className="h-4 w-3/4 rounded-full bg-[#1E2D2A]/10" />
+            </div>
+          </div>
+        </section>
+      )}
+
+      {!authLoading && !historyLoading && history.length > 0 && (
         <section className="space-y-4">
           {(() => {
             const cumulative = user
